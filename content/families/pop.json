@@ -1,0 +1,1156 @@
+{
+  "id": "pop",
+  "name": "流行",
+  "en": "POP",
+  "epithet": "二十世纪最大声的公共记忆",
+  "tagline": "三分钟一首歌，把整个时代的青春、舞池和心事压缩进副歌。",
+  "era": "1920s — 至今",
+  "origin": "纽约 · 伦敦 · 斯德哥尔摩",
+  "intro": "流行音乐是工业、技术与欲望的合谋：一张唱片、一段副歌、一次电台轮播，就能让千万人同时哼唱。它常被轻视，却最诚实地记录了每个年代的身体如何摆动、年轻人如何相爱。从廷潘巷的乐谱工厂到斯德哥尔摩的录音棚，它始终是二十世纪最普及的公共语言。",
+  "manifesto": "让所有人都会唱，是最难的野心。",
+  "history": [
+    {
+      "year": "1920s–1940s",
+      "title": "廷潘巷与广播",
+      "text": "十九世纪末，纽约曼哈顿西 28 街的乐谱出版商在钢琴前反复试音，叮当琴声让这里得名 Tin Pan Alley；Irving Berlin、George Gershwin、Cole Porter 等职业词曲作者从写作间走出，按 32 小节 AABA 的标准曲公式批量写歌，再交给百老汇与好莱坞。1920 年代商业电台兴起，1927 年有声片《爵士歌王》面世，歌手的声音第一次随电波与胶片进入千家万户，乐谱与唱片销量成了最早的全民流行指标。麦克风又催生 Bing Crosby、Frank Sinatra 的轻声咬字，大乐队伴奏的传统流行由此定型，也为后来的摇滚、摩城与偶像工业留下“歌曲—歌手—发行”的基本模板。"
+    },
+    {
+      "year": "1950s",
+      "title": "摇滚改写青年市场",
+      "text": "战后美国婴儿潮一代长在郊区，口袋里的零花钱、晶体管收音机与 45 转单曲共同撑起一个全新的青少年市场。Sun、Chess 等独立厂牌把节奏布鲁斯与白人乡村乐、福音揉在一起，Elvis Presley、Chuck Berry、Little Richard 与 Bill Haley 的《Rock Around the Clock》、Alan Freed 的电台节目一起冲进主流，Top 40 榜单和电视舞台取代乐谱成为造星入口。歌曲开始按“代际”销售，青春、叛逆与舞会成了配方；这条血脉既养出布里尔大楼的女子组合，也为日后的流行摇滚、青少年流行与偶像男团预演了商业模式。"
+    },
+    {
+      "year": "1960s–1970s",
+      "title": "专辑与作者歌手",
+      "text": "1960 年代，The Beatles 用《Sgt. Pepper's Lonely Hearts Club Band》与 The Beach Boys 的《Pet Sounds》示范了唱片不只是单曲合集，而是有统一听觉世界的完整作品，专辑摇滚与 FM 电台随之壮大。Bob Dylan、Joni Mitchell、Carole King 等创作歌手把私人经验写进歌里，Woodstock 式的现场与反文化运动又让流行乐承担起时代宣言。同期 Moog 合成器进入录音室，Giorgio Moroder 与 Donna Summer 在慕尼黑用电声与四四拍把迪斯科推成全球舞池语言；这些实验随后流向合成器流行、新迪斯科与舞曲流行。"
+    },
+    {
+      "year": "1980s–1990s",
+      "title": "录影带与全球化",
+      "text": "1981 年 MTV 开播，音乐录影带把宣传从电台扩到电视：Michael Jackson 的《Thriller》、Madonna 的造型与 Whitney Houston 的嗓音借视觉工业横扫全球，歌手第一次必须同时是声音与形象。1982 年 CD 问世，1990 年代它把专辑销量推上历史峰值，随身听也把音乐变成通勤与健身的私人配乐。瑞典斯德哥尔摩的 Cheiron 录音棚里，Denniz Pop 与 Max Martin 像工业设计般打磨副歌，为 Backstreet Boys、Britney Spears 制造全球热单，斯德哥尔摩从此成为流行金曲的输出港，也提前写下青少年流行与舞曲流行的公式。"
+    },
+    {
+      "year": "2000s–至今",
+      "title": "流媒体与算法",
+      "text": "1999 年 Napster 让整张专辑在网络上免费流动，2001 年 iPod 与 2003 年 iTunes 单曲下载又把“拆开买一首歌”变成习惯，专辑不再是理所当然的单位。随后 YouTube、2008 年上线的 Spotify 与 2016 年上线的抖音、2017 年推出的海外版 TikTok 接管耳朵，播放列表和十五秒短视频取代电台 DJ：推荐算法偏好立刻抓人的前奏与副歌，歌曲被改写成适合循环、卡点与二创的结构。流媒体逐渐取代下载与实体唱片成为收入主柱，K-Pop、拉丁流行与 Hyperpop 借平台同步进入各国榜单，卧室制作人、瑞典写歌营与跨国采样在云端实时协作，流行成了算法、短视频与全球粉丝共同调参的游戏。"
+    }
+  ],
+  "dna": {
+    "bpm": "70–160",
+    "energy": 78,
+    "groove": 80,
+    "acoustic": 25,
+    "experiment": 50,
+    "dance": 85
+  },
+  "instruments": [
+    "人声",
+    "合成器",
+    "鼓机",
+    "电吉他",
+    "钢琴",
+    "贝斯"
+  ],
+  "keywords": [
+    "副歌钩子",
+    "三分钟结构",
+    "录音制作",
+    "偶像工业",
+    "榜单与电台"
+  ],
+  "didYouKnow": "瑞典制作人 Max Martin 从斯德哥尔摩 Cheiron 录音棚起步，为后街男孩、布兰妮、凯蒂·佩里等人写出二十多首公告牌冠军单曲，证明流行金曲可以像工业设计一样被反复打磨。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "别从'最伟大'听起，从你被短视频洗脑的那句副歌倒推：找到完整版，听主歌怎么蓄力、预副歌怎么抬升、鼓点在第几秒落下。"
+    },
+    {
+      "title": "再听什么",
+      "text": "沿着制作人听：Max Martin 的瑞典公式、Nile Rodgers 的吉他切分；再找同一首歌的 demo，对照成品听编曲改了哪里。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "traditional-pop",
+      "name": "传统流行",
+      "en": "Traditional Pop",
+      "branch": "经典与黄金年代",
+      "branchEn": "Classic & Golden Age",
+      "era": "1920s–1950s",
+      "origin": "纽约廷潘巷",
+      "bpm": "60–120",
+      "energy": 42,
+      "tagline": "乐队在舞池边，歌手对着麦克风讲心事。",
+      "description": "1920 至 1950 年代，纽约廷潘巷的出版商与百老汇剧场供应歌曲，大乐队和后来的小型爵士组合伴奏，辛纳屈、平·克劳斯贝、艾拉·菲茨杰拉德把'标准曲'唱成国民记忆。它讲究咬字与乐句，是麦克风普及后第一种以人声为中心的流行音乐。",
+      "traits": [
+        "标准曲",
+        "大乐队伴奏",
+        "咬字清晰",
+        "摇摆律动"
+      ],
+      "artists": [
+        "Frank Sinatra",
+        "Ella Fitzgerald",
+        "Bing Crosby"
+      ],
+      "why": "传统流行确立了'歌手—乐队—标准曲'的工业模式，也留下了美国歌曲集这份被爵士与流行反复翻唱的公共遗产。",
+      "track": {
+        "title": "Fly Me to the Moon",
+        "artist": "Frank Sinatra",
+        "year": 1964,
+        "note": "此曲 1954 年写成，1964 年辛纳屈与 Count Basie 乐团重录；听铜管与慵懒咬字如何踩着摇摆节奏对话。"
+      },
+      "also": [
+        {
+          "title": "I've Got You Under My Skin",
+          "artist": "Frank Sinatra",
+          "year": 1956
+        },
+        {
+          "title": "What a Wonderful World",
+          "artist": "Louis Armstrong",
+          "year": 1967
+        }
+      ]
+    },
+    {
+      "id": "tin-pan-alley",
+      "name": "叮砰巷",
+      "en": "Tin Pan Alley",
+      "branch": "经典与黄金年代",
+      "branchEn": "Classic & Golden Age",
+      "era": "1890s–1950s",
+      "origin": "纽约曼哈顿西 28 街",
+      "bpm": "60–140",
+      "energy": 48,
+      "tagline": "一排钢琴同时试音，把美国写成了畅销乐谱。",
+      "description": "1890 年代，纽约曼哈顿西 28 街聚集着乐谱出版商，推销员用钢琴反复弹奏新歌，叮当琴声让这里得名'叮砰巷'（又译廷潘巷）。欧文·柏林、乔治·格什温与科尔·波特从这里的写作间走出来，按'主歌—副歌'公式批量生产歌曲，再交给百老汇、电台与好莱坞唱遍全国。",
+      "traits": [
+        "乐谱工厂",
+        "主歌副歌",
+        "职业词曲作者",
+        "百老汇与电台"
+      ],
+      "artists": [
+        "Irving Berlin",
+        "George Gershwin",
+        "Cole Porter"
+      ],
+      "why": "叮砰巷把写歌变成一门分工明确的职业，确立了 32 小节 AABA 的标准曲结构；后来爵士乐手即兴所依据的曲目库，大半都是这条街上的产品。",
+      "track": {
+        "title": "Alexander's Ragtime Band",
+        "artist": "Irving Berlin",
+        "year": 1911,
+        "note": "柏林 1911 年的成名作；听'Come on and hear'的副歌把拉格泰姆节奏塞进进行曲，一遍就能跟唱。"
+      },
+      "also": [
+        {
+          "title": "Rhapsody in Blue",
+          "artist": "George Gershwin",
+          "year": 1924
+        },
+        {
+          "title": "Night and Day",
+          "artist": "Cole Porter",
+          "year": 1932
+        }
+      ]
+    },
+    {
+      "id": "pop-rock",
+      "name": "流行摇滚",
+      "en": "Pop Rock",
+      "branch": "经典与黄金年代",
+      "branchEn": "Classic & Golden Age",
+      "era": "1960s–至今",
+      "origin": "英国与美国",
+      "bpm": "90–140",
+      "energy": 72,
+      "tagline": "吉他声音够大，副歌还是甜得能上电台。",
+      "description": "1960 年代中后期，披头士、Elton John 与 Fleetwood Mac 证明了电吉他不仅能造反，也能托住糖果般的旋律。流行摇滚保留鼓组、贝斯与失真吉他的编制，却把重心放在记忆点、和声与制作光泽上；它既能出现在体育馆，也能塞进三分钟电台时段。",
+      "traits": [
+        "电吉他",
+        "鼓组编制",
+        "高记忆副歌",
+        "精良制作"
+      ],
+      "artists": [
+        "Elton John",
+        "Fleetwood Mac",
+        "Queen"
+      ],
+      "why": "流行摇滚把摇滚的音色与流行歌曲的结构焊在一起，让吉他音乐不必靠愤怒也能畅销；它定义了从 70 年代电台到 2000 年代千禧摇滚的'主流乐队'模样。",
+      "track": {
+        "title": "Don't Stop Me Now",
+        "artist": "Queen",
+        "year": 1978,
+        "note": "《Jazz》中的三分钟烟花；钢琴跳音与吉他狂奔，Freddie Mercury 叠出多层和声，副歌一路冲顶。"
+      },
+      "also": [
+        {
+          "title": "Rocket Man (I Think It's Going to Be a Long, Long Time)",
+          "artist": "Elton John",
+          "year": 1972
+        },
+        {
+          "title": "Go Your Own Way",
+          "artist": "Fleetwood Mac",
+          "year": 1977
+        }
+      ]
+    },
+    {
+      "id": "baroque-pop",
+      "name": "巴洛克流行",
+      "en": "Baroque Pop",
+      "branch": "经典与黄金年代",
+      "branchEn": "Classic & Golden Age",
+      "era": "1965–1970s",
+      "origin": "英国与美国",
+      "bpm": "70–120",
+      "energy": 50,
+      "tagline": "三分钟情歌里，藏着一支小型室内乐团。",
+      "description": "1960 年代中期，The Beach Boys 的 Brian Wilson、The Beatles 与 Left Banke 把弦乐四重奏、羽管键琴与圆号搬进流行录音。配器借自巴洛克室内乐，旋律却极简练，声响纤细忧郁；这种野心催生了艺术流行。",
+      "traits": [
+        "弦乐编配",
+        "羽管键琴",
+        "戏剧性旋律",
+        "精致和声"
+      ],
+      "artists": [
+        "The Beach Boys",
+        "The Left Banke",
+        "Scott Walker"
+      ],
+      "why": "它证明流行单曲也能拥有室内乐的编织密度，让编曲与旋律平起平坐；此后一整条'文艺流行'血脉，从独立乐队到创作歌手都受它启发。",
+      "track": {
+        "title": "God Only Knows",
+        "artist": "The Beach Boys",
+        "year": 1966,
+        "note": "《Pet Sounds》名曲；圆号像雾一样漫进来，Brian Wilson 的声部叠成卡农，结尾循环让歌悬在海上。"
+      },
+      "also": [
+        {
+          "title": "Walk Away Renée",
+          "artist": "The Left Banke",
+          "year": 1966
+        },
+        {
+          "title": "Eleanor Rigby",
+          "artist": "The Beatles",
+          "year": 1966
+        }
+      ]
+    },
+    {
+      "id": "sunshine-pop",
+      "name": "阳光流行",
+      "en": "Sunshine Pop",
+      "branch": "经典与黄金年代",
+      "branchEn": "Classic & Golden Age",
+      "era": "1965–1970s",
+      "origin": "美国加州",
+      "bpm": "100–140",
+      "energy": 64,
+      "tagline": "加州的日光、和声与管乐，把阴天都唱晴。",
+      "description": "1960 年代中期，洛杉矶的 The Mamas & the Papas、The 5th Dimension 与 The Association 用密集和声、颤音吉他、圆号与钟琴堆出明亮声响。它继承冲浪音乐与叮砰巷的旋律感，歌词却常藏着失恋与迷惘。",
+      "traits": [
+        "多人和声",
+        "圆号与钟琴",
+        "明亮制作",
+        "加州气息"
+      ],
+      "artists": [
+        "The Mamas & the Papas",
+        "The 5th Dimension",
+        "The Association"
+      ],
+      "why": "阳光流行把录音室当成乐器，用和声与管乐编出'听觉阳光'；后来的 Twee Pop 与独立流行反复借用了这种商业美学。",
+      "track": {
+        "title": "California Dreamin'",
+        "artist": "The Mamas & the Papas",
+        "year": 1965,
+        "note": "开场吉他琶音像车窗上的雨，男女和声在'California dreamin''处亮起，长笛把思乡推成金色。"
+      },
+      "also": [
+        {
+          "title": "Up, Up and Away",
+          "artist": "The 5th Dimension",
+          "year": 1967
+        },
+        {
+          "title": "Windy",
+          "artist": "The Association",
+          "year": 1967
+        }
+      ]
+    },
+    {
+      "id": "bubblegum-pop",
+      "name": "泡泡糖流行",
+      "en": "Bubblegum Pop",
+      "branch": "经典与黄金年代",
+      "branchEn": "Classic & Golden Age",
+      "era": "1968–1970s",
+      "origin": "美国与英国",
+      "bpm": "110–140",
+      "energy": 70,
+      "tagline": "甜得发腻、简单到三秒就能跟着唱。",
+      "description": "1968 年，制作人 Kasenetz、Katz 与 Don Kirshner 发现，给青少年电台炮制两三分钟的单曲比签下乐队更赚钱。The Archies 的《Sugar, Sugar》把泡泡糖流行做成了流水线生意：吉他简单、鼓点轻快，歌词只谈糖果与初恋。",
+      "traits": [
+        "制作人主导",
+        "糖果旋律",
+        "青少年电台",
+        "短小单曲"
+      ],
+      "artists": [
+        "The Archies",
+        "The Osmonds",
+        "The Partridge Family"
+      ],
+      "why": "泡泡糖流行把流行音乐的'工业属性'摊在阳光下：它不假装深刻，却精准命中青春期的甜与傻；它也是 90 年代末青少年流行偶像流水线的直接模板。",
+      "track": {
+        "title": "Sugar, Sugar",
+        "artist": "The Archies",
+        "year": 1969,
+        "note": "1969 年公告牌年度冠军；听'ba ba ba'的和声垫在副歌底下，鼓点像跳房子一样一格一格往前蹦。"
+      },
+      "also": [
+        {
+          "title": "I Want You Back",
+          "artist": "The Jackson 5",
+          "year": 1969
+        },
+        {
+          "title": "I Think I Love You",
+          "artist": "The Partridge Family",
+          "year": 1970
+        }
+      ]
+    },
+    {
+      "id": "synth-pop",
+      "name": "合成器流行",
+      "en": "Synth-Pop",
+      "branch": "合成器与舞池",
+      "branchEn": "Synth & Dancefloor",
+      "era": "1970s–1980s",
+      "origin": "英国",
+      "bpm": "90–140",
+      "energy": 70,
+      "tagline": "没有吉他，只有一排冷冰冰的键盘在发光。",
+      "description": "1970 年代末的英国，朋克把摇滚的三和弦掏空，廉价合成器与鼓机趁虚而入。从谢菲尔德的 Human League 到 Eurythmics、Depeche Mode，合成器流行用冰冷的电子音色包裹极简旋律，既适合跳舞，也适合独自在夜里听。",
+      "traits": [
+        "合成器音色",
+        "鼓机节拍",
+        "极简旋律",
+        "冷感浪漫"
+      ],
+      "artists": [
+        "Depeche Mode",
+        "Eurythmics",
+        "Pet Shop Boys"
+      ],
+      "why": "它让'不会弹吉他'的人也能做流行音乐，把电子设备变成主奏乐器，为 90 年代电音流行、00 年代独立电子与今天的复古合成器潮铺平道路。",
+      "track": {
+        "title": "Sweet Dreams (Are Made of This)",
+        "artist": "Eurythmics",
+        "year": 1983,
+        "note": "听开头的鼓机与贝斯 riff 如何一左一右站定，安妮·蓝妮克丝的中性嗓音在合成器长音上滑行，中间突然插入口琴独奏。"
+      },
+      "also": [
+        {
+          "title": "Just Can't Get Enough",
+          "artist": "Depeche Mode",
+          "year": 1981
+        },
+        {
+          "title": "Take On Me",
+          "artist": "a-ha",
+          "year": 1985
+        }
+      ]
+    },
+    {
+      "id": "dance-pop",
+      "name": "舞曲流行",
+      "en": "Dance-Pop",
+      "branch": "合成器与舞池",
+      "branchEn": "Synth & Dancefloor",
+      "era": "1980s–2000s",
+      "origin": "全球",
+      "bpm": "100–135",
+      "energy": 88,
+      "tagline": "副歌一落，整座体育馆同时离地三厘米。",
+      "description": "1980 年代，迪斯科的余温、MTV 的视觉工业和欧洲的鼓机文化合流，麦当娜、珍妮·杰克逊、凯莉·米洛把舞池逻辑塞进流行歌曲。它不讲复杂故事，只服务身体：四四拍的底鼓、预先设计好的 drop 和能在副歌齐唱的钩子，是全球夜店与电台的最大公约数。",
+      "traits": [
+        "四四拍底鼓",
+        "合成器骤降",
+        "俱乐部律动",
+        "高能量副歌"
+      ],
+      "artists": [
+        "Madonna",
+        "Britney Spears",
+        "Kylie Minogue"
+      ],
+      "why": "舞曲流行把俱乐部 DJ 的编排思维带进电台，让流行歌曲从'被听'变成'被跳'；今天流媒体时代的每一首夏日热单，都还在用它的结构。",
+      "track": {
+        "title": "Toxic",
+        "artist": "Britney Spears",
+        "year": 2003,
+        "note": "听开头高音弦乐与电子节拍的对撞；Bloodshy & Avant 把宝莱坞弦乐、冲浪吉他与欧陆迪斯科鼓点缝在一起。"
+      },
+      "also": [
+        {
+          "title": "Vogue",
+          "artist": "Madonna",
+          "year": 1990
+        },
+        {
+          "title": "Can't Get You Out of My Head",
+          "artist": "Kylie Minogue",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "new-wave",
+      "name": "新浪潮",
+      "en": "New Wave",
+      "branch": "合成器与舞池",
+      "branchEn": "Synth & Dancefloor",
+      "era": "1977–1980s",
+      "origin": "英国与美国",
+      "bpm": "100–170",
+      "energy": 76,
+      "tagline": "朋克的怒气，换上了合成器与新衬衫。",
+      "description": "1977 年英国朋克爆发后，Blondie、Talking Heads、Devo 与 The Cars 保留了短促、紧绷的能量，却加入合成器、放克贝斯与艺术学校式的怪趣味。新浪潮是朋克更时髦的兄弟，也是 MTV 第一代明星的摇篮；它分岔出合成器流行与新浪漫。",
+      "traits": [
+        "短促吉他",
+        "合成器点缀",
+        "放克贝斯",
+        "艺术学校美学"
+      ],
+      "artists": [
+        "Talking Heads",
+        "Blondie",
+        "Devo"
+      ],
+      "why": "新浪潮让朋克的 DIY 精神学会使用新机器与视觉造型，为合成器流行、MTV 时代与舞曲朋克复兴提供了模板；聪明和好跳可以同时成立。",
+      "track": {
+        "title": "Once in a Lifetime",
+        "artist": "Talking Heads",
+        "year": 1980,
+        "note": "《Remain in Light》核心曲；贝斯循环与非洲式鼓阵层层叠加，David Byrne 用布道般的口吻不断追问。"
+      },
+      "also": [
+        {
+          "title": "Heart of Glass",
+          "artist": "Blondie",
+          "year": 1978
+        },
+        {
+          "title": "Whip It",
+          "artist": "Devo",
+          "year": 1980
+        }
+      ]
+    },
+    {
+      "id": "electropop",
+      "name": "电音流行",
+      "en": "Electropop",
+      "branch": "合成器与舞池",
+      "branchEn": "Synth & Dancefloor",
+      "era": "2000s–2010s",
+      "origin": "英国与美国",
+      "bpm": "100–130",
+      "energy": 80,
+      "tagline": "合成器不再是复古道具，而是整首歌的骨架。",
+      "description": "2000 年代后期，La Roux、Little Boots 与 Lady Gaga 把 80 年代合成器流行的冷光重新擦亮，加进重低频、Auto-Tune 与俱乐部四四拍。2008 至 2010 年，电音流行接管榜单：它比舞曲流行更依赖合成器，也更直接。",
+      "traits": [
+        "重低频合成器",
+        "电气化人声",
+        "八十年代复刻",
+        "俱乐部节拍"
+      ],
+      "artists": [
+        "Lady Gaga",
+        "La Roux",
+        "Ellie Goulding"
+      ],
+      "why": "电音流行把 80 年代合成器音色带回主流榜单，证明电子制作可以既是怀旧也是未来；它是今天 Hyperpop 与卧室电子流行共同的直系前辈。",
+      "track": {
+        "title": "Just Dance",
+        "artist": "Lady Gaga",
+        "year": 2008,
+        "note": "Lady Gaga 的出道成名曲；听 RedOne 的合成器和弦像霓虹灯牌立起，她半唱半念，把夜店排队的心跳写进副歌。"
+      },
+      "also": [
+        {
+          "title": "Bulletproof",
+          "artist": "La Roux",
+          "year": 2009
+        },
+        {
+          "title": "Lights",
+          "artist": "Ellie Goulding",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "nu-disco",
+      "name": "新迪斯科",
+      "en": "Nu-Disco",
+      "branch": "合成器与舞池",
+      "branchEn": "Synth & Dancefloor",
+      "era": "2000s–2010s",
+      "origin": "英国与澳大利亚",
+      "bpm": "100–125",
+      "energy": 84,
+      "tagline": "迪斯科的镜面球，被电子制作人重新擦亮了。",
+      "description": "2000 年代，LCD Soundsystem 的 DFA 厂牌与 Hercules and Love Affair 把 70 年代迪斯科的贝斯线、弦乐与放克吉他拆开，用电子鼓机与滤波器重新拼装。它比原版更冷、更循环，后来逐渐与独立舞曲、合成器流行合流。",
+      "traits": [
+        "放克贝斯线",
+        "四四拍舞曲",
+        "滤波合成器",
+        "镜面球怀旧"
+      ],
+      "artists": [
+        "Hercules and Love Affair",
+        "LCD Soundsystem",
+        "Cut Copy"
+      ],
+      "why": "新迪斯科把迪斯科从'复古玩笑'里解救出来，让它重新成为地下俱乐部的严肃舞曲语言；今天复古舞池热单都站在它铺好的轨道上。",
+      "track": {
+        "title": "Blind",
+        "artist": "Hercules and Love Affair",
+        "year": 2008,
+        "note": "假声在铜管与迪斯科鼓点间飘，听贝斯踩着八分音符往前推，弦乐与牛铃把整首歌照成一间 1978 年的舞厅。"
+      },
+      "also": [
+        {
+          "title": "Daft Punk Is Playing at My House",
+          "artist": "LCD Soundsystem",
+          "year": 2005
+        },
+        {
+          "title": "Hearts on Fire",
+          "artist": "Cut Copy",
+          "year": 2008
+        }
+      ]
+    },
+    {
+      "id": "tropical-pop",
+      "name": "热带流行",
+      "en": "Tropical Pop",
+      "branch": "合成器与舞池",
+      "branchEn": "Synth & Dancefloor",
+      "era": "2010s",
+      "origin": "全球",
+      "bpm": "95–115",
+      "energy": 74,
+      "tagline": "把加勒比的海风，吹进电台的三分钟里。",
+      "description": "2010 年代中期，Kygo、Clean Bandit 与 Justin Bieber 的《Sorry》把钢鼓、马林巴、滑音吉他与四四拍电子节拍放进流行歌，营造出'在家也能听海'的度假感。轻电子音色让副歌更适合合唱，很快又因同质化退潮。",
+      "traits": [
+        "钢鼓音色",
+        "马林巴",
+        "夏日氛围",
+        "轻电子节拍"
+      ],
+      "artists": [
+        "Kygo",
+        "Clean Bandit",
+        "Justin Bieber"
+      ],
+      "why": "热带流行接住了 EDM 黄金期的余温，把舞曲解压成适合通勤、海滩与短视频的背景光线；它证明音色与气氛本身也能成为一首流行歌的卖点。",
+      "track": {
+        "title": "Sorry",
+        "artist": "Justin Bieber",
+        "year": 2015,
+        "note": "Skrillex 制作的转型单曲；听热带木琴与平滑合成器铺在四四拍上，假声把道歉唱成邀你去海滩的口哨。"
+      },
+      "also": [
+        {
+          "title": "Firestone",
+          "artist": "Kygo",
+          "year": 2014
+        },
+        {
+          "title": "Symphony (feat. Zara Larsson)",
+          "artist": "Clean Bandit",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "indie-pop",
+      "name": "独立流行",
+      "en": "Indie Pop",
+      "branch": "另类与独立",
+      "branchEn": "Alternative & Indie",
+      "era": "1980s–2000s",
+      "origin": "英国与美国",
+      "bpm": "90–150",
+      "energy": 62,
+      "tagline": "在地下室录的甜歌，反而比榜单更长寿。",
+      "description": "1980 年代，英国后朋克场景里长出一批反叛硬汉摇滚的乐队，重拾 60 年代旋律与铃鼓，靠低成本磁带和独立厂牌自给自足。C86 合辑与 Sarah Records 把它传到各国；2000 年代 Florence + The Machine 又唱得更戏剧化。",
+      "traits": [
+        "独立厂牌",
+        "DIY 录音",
+        "吉他流行",
+        "清新旋律"
+      ],
+      "artists": [
+        "The Pastels",
+        "Belle and Sebastian",
+        "Florence + The Machine"
+      ],
+      "why": "独立流行证明好旋律不需要大厂牌背书，它把'自己做、自己发'变成一种可持续的美学，是今天卧室流行与 Bandcamp 生态的直系祖先。",
+      "track": {
+        "title": "Dog Days Are Over",
+        "artist": "Florence + The Machine",
+        "year": 2008,
+        "note": "开场急促的竖琴扫弦像心跳加速，Florence Welch 的嗓音从低语一路冲到嘶喊；听鼓点如何在副歌把整首歌抬起来。"
+      },
+      "also": [
+        {
+          "title": "The State I Am In",
+          "artist": "Belle and Sebastian",
+          "year": 1996
+        },
+        {
+          "title": "Lloyd, I'm Ready to Be Heartbroken",
+          "artist": "Camera Obscura",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "dream-pop",
+      "name": "梦幻流行",
+      "en": "Dream Pop",
+      "branch": "另类与独立",
+      "branchEn": "Alternative & Indie",
+      "era": "1980s–2010s",
+      "origin": "英国与美国",
+      "bpm": "70–120",
+      "energy": 42,
+      "tagline": "声音蒙上一层雾，连失恋都变得很轻。",
+      "description": "1980 年代中后期，英国 Cocteau Twins 的吉他混响与 Liz Fraser 的无词吟唱定义了梦幻流行。它把音量开大，却把节奏放慢，用混响与人声叠层把歌词变成半透明质感；2010 年代 Beach House 让它成为独立青年的睡前仪式。",
+      "traits": [
+        "混响吉他",
+        "气声吟唱",
+        "慢速律动",
+        "朦胧层叠"
+      ],
+      "artists": [
+        "Cocteau Twins",
+        "Beach House",
+        "Mazzy Star"
+      ],
+      "why": "梦幻流行把'氛围'从背景推到前台，证明流行歌不必字字清晰也能直击情绪；它是今天氛围流行、自赏摇滚复兴与卧室电子流行的共同源头。",
+      "track": {
+        "title": "Space Song",
+        "artist": "Beach House",
+        "year": 2015,
+        "note": "听开头合成器琶音像老式幻灯片一格格亮起，Victoria Legrand 低沉的嗓音悬在混响里，副歌的吉他滑音缓缓下坠。"
+      },
+      "also": [
+        {
+          "title": "Cherry-Coloured Funk",
+          "artist": "Cocteau Twins",
+          "year": 1990
+        },
+        {
+          "title": "Fade into You",
+          "artist": "Mazzy Star",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "art-pop",
+      "name": "艺术流行",
+      "en": "Art Pop",
+      "branch": "另类与独立",
+      "branchEn": "Alternative & Indie",
+      "era": "1970s–1980s",
+      "origin": "英国",
+      "bpm": "70–150",
+      "energy": 58,
+      "tagline": "把美术馆、戏剧和舞步一起搬进流行歌。",
+      "description": "1970 年代，受华丽摇滚与德国电子实验影响，Brian Eno、Roxy Music 与 David Bowie 把流行歌当成观念艺术：造型、戏剧化唱腔与录音室实验都重要。1980 年代，Kate Bush 用文学典故与自制合成器把它推向更私密怪诞的高峰。",
+      "traits": [
+        "观念先行",
+        "戏剧化唱腔",
+        "录音室实验",
+        "视觉造型"
+      ],
+      "artists": [
+        "Kate Bush",
+        "David Bowie",
+        "Roxy Music"
+      ],
+      "why": "艺术流行证明流行乐可以同时是娱乐和观念艺术，它给后来所有'不按套路出牌'的女歌手与制作人留出了空间，也让录音室本身成为乐器。",
+      "track": {
+        "title": "Running Up That Hill (A Deal with God)",
+        "artist": "Kate Bush",
+        "year": 1985,
+        "note": "开场 Fairlight 合成器的鼓点像心跳，凯特·布什用假声与和声叠出交换灵魂的祈祷；听桥段突然安静下来再冲回副歌。"
+      },
+      "also": [
+        {
+          "title": "Heroes",
+          "artist": "David Bowie",
+          "year": 1977
+        },
+        {
+          "title": "More Than This",
+          "artist": "Roxy Music",
+          "year": 1982
+        }
+      ]
+    },
+    {
+      "id": "bedroom-pop",
+      "name": "卧室流行",
+      "en": "Bedroom Pop",
+      "branch": "另类与独立",
+      "branchEn": "Alternative & Indie",
+      "era": "2010s–至今",
+      "origin": "网络与卧室",
+      "bpm": "70–115",
+      "energy": 38,
+      "tagline": "一盏台灯加一支麦克风，卧室就是录音棚。",
+      "description": "2010 年代，录音软件变得便宜，Clairo、Rex Orange County 与 beabadoobee 在卧室里独自完成写歌、演奏、混音与封面。声音故意保留家用的松散：软鼓点、合唱效果器、低保真吉他与气声，上传网络后没有唱片公司也能被全世界听见。",
+      "traits": [
+        "居家录音",
+        "低保真质感",
+        "合唱效果器",
+        "卧室制作人"
+      ],
+      "artists": [
+        "Clairo",
+        "Rex Orange County",
+        "beabadoobee"
+      ],
+      "why": "卧室流行把录音棚的门票价格降到一台笔记本电脑，让'制作人就是歌手'成为常态；它把不完美、私密与松散变成审美，也重塑了唱片公司发现新人的方式。",
+      "track": {
+        "title": "Pretty Girl",
+        "artist": "Clairo",
+        "year": 2017,
+        "note": "在卧室用键盘与鼓机录出的成名曲；听廉价合成器琶音与松软鼓点托起歌声，'Pretty girl'像一句说给自己的悄悄话。"
+      },
+      "also": [
+        {
+          "title": "Sunflower",
+          "artist": "Rex Orange County",
+          "year": 2017
+        },
+        {
+          "title": "coffee",
+          "artist": "beabadoobee",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "twee-pop",
+      "name": "小清新流行",
+      "en": "Twee Pop",
+      "branch": "另类与独立",
+      "branchEn": "Alternative & Indie",
+      "era": "1986–1990s",
+      "origin": "英国",
+      "bpm": "100–160",
+      "energy": 58,
+      "tagline": "铃鼓、童声和笨拙的吉他，甜得很认真。",
+      "description": "1986 年，NME 的磁带合辑《C86》让弹不好失真吉他的乐队走红：Talulah Gosh、The Pastels 与 Shop Assistants 用清亮吉他、手鼓和天真和声，唱暗恋、自行车与下午茶；他们拒绝摇滚的男性气概，把脆弱与笨拙当成美德。",
+      "traits": [
+        "清亮吉他",
+        "手鼓铃鼓",
+        "天真和声",
+        "小厂牌"
+      ],
+      "artists": [
+        "The Pastels",
+        "Talulah Gosh",
+        "Belle and Sebastian"
+      ],
+      "why": "小清新流行把'不够酷'变成一种立场：温柔、幼稚与三分钟的小情绪也值得被认真录制；今天独立流行里那些脆弱的甜，几乎都能追到 C86 那盘磁带。",
+      "track": {
+        "title": "Beatnik Boy",
+        "artist": "Talulah Gosh",
+        "year": 1986,
+        "note": "1986 年出道单曲；听主唱天真到近乎走音的嗓音跟着手鼓跳，吉他只用几个和弦，像在操场上追着喜欢的人跑。"
+      },
+      "also": [
+        {
+          "title": "Atta Girl",
+          "artist": "Heavenly",
+          "year": 1993
+        },
+        {
+          "title": "Get Me Away from Here, I'm Dying",
+          "artist": "Belle and Sebastian",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "id": "noise-pop",
+      "name": "噪音流行",
+      "en": "Noise Pop",
+      "branch": "另类与独立",
+      "branchEn": "Alternative & Indie",
+      "era": "1980s–1990s",
+      "origin": "美国旧金山与纽约",
+      "bpm": "90–160",
+      "energy": 68,
+      "tagline": "把吉他失真开到最大，旋律却躲在后面发光。",
+      "description": "1980 年代中期，The Jesus and Mary Chain、Dinosaur Jr. 与 Sonic Youth 把噪音摇滚的失真墙和甜旋律拧在一起。它不像自赏那样把声音融成雾，而是让刺耳吉他、反馈与朗朗上口的副歌硬碰硬。",
+      "traits": [
+        "失真吉他",
+        "甜美旋律",
+        "反馈噪音",
+        "地下厂牌"
+      ],
+      "artists": [
+        "The Jesus and Mary Chain",
+        "Dinosaur Jr.",
+        "Yo La Tengo"
+      ],
+      "why": "噪音流行拒绝把'吵闹'与'好听'分成两派，证明扭曲的吉他线反而能让简单情歌更扎心；它滋养了自赏摇滚与 90 年代独立摇滚。",
+      "track": {
+        "title": "Just Like Honey",
+        "artist": "The Jesus and Mary Chain",
+        "year": 1985,
+        "note": "《Psychocandy》开篇；鼓点与模糊旋律裹在厚厚的吉他反馈里，像在漏电的舞厅里跳完最后一支慢歌。"
+      },
+      "also": [
+        {
+          "title": "Freak Scene",
+          "artist": "Dinosaur Jr.",
+          "year": 1988
+        },
+        {
+          "title": "Stockholm Syndrome",
+          "artist": "Yo La Tengo",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "teen-pop",
+      "name": "青少年流行",
+      "en": "Teen Pop",
+      "branch": "现代与网络",
+      "branchEn": "Modern & Internet",
+      "era": "1990s–2000s",
+      "origin": "美国",
+      "bpm": "90–130",
+      "energy": 78,
+      "tagline": "青春期的心事，被精确调成商业配方。",
+      "description": "1990 年代末，迪士尼与 Nickelodeon 的童星流水线、后街男孩与超级男孩的和声男团，以及布兰妮、克里斯蒂娜的少女偶像，把青春期的心动与叛逆包装成明亮、无公害的流行。它继承泡泡糖流行与摩城少年组合的传统，靠 MV 与青少年杂志完成全球同步。",
+      "traits": [
+        "偶像流水线",
+        "和声男团",
+        "青春叙事",
+        "高糖旋律"
+      ],
+      "artists": [
+        "Britney Spears",
+        "Backstreet Boys",
+        "*NSYNC"
+      ],
+      "why": "青少年流行把消费力尚弱的少年变成唱片业最大买家，也培养了一整代人的流行审美；它后来的每一次'复古回潮'，都是千禧年记忆的重播。",
+      "track": {
+        "title": "...Baby One More Time",
+        "artist": "Britney Spears",
+        "year": 1998,
+        "note": "三个钢琴重音开场，布兰妮一声'Oh baby baby'把歌点着；合成器贝斯托着甜美旋律，甜里藏着不安。"
+      },
+      "also": [
+        {
+          "title": "I Want It That Way",
+          "artist": "Backstreet Boys",
+          "year": 1999
+        },
+        {
+          "title": "Bye Bye Bye",
+          "artist": "*NSYNC",
+          "year": 2000
+        }
+      ]
+    },
+    {
+      "id": "hyperpop",
+      "name": "Hyperpop",
+      "en": "Hyperpop",
+      "branch": "现代与网络",
+      "branchEn": "Modern & Internet",
+      "era": "2010s–2020s",
+      "origin": "伦敦与网络",
+      "bpm": "130–180",
+      "energy": 95,
+      "tagline": "把音量、糖分和故障都调到爆表。",
+      "description": "2010 年代中后期，伦敦 PC Music 与网络音乐人把合成器流行、Trance、emo 压成高糖、高失真、高音调的过山车。A.G. Cook、SOPHIE 与 Charli xcx 故意扭曲商业流行的光泽，让人声像塑料一样发光又碎裂。",
+      "traits": [
+        "高音调人声",
+        "失真合成器",
+        "拼贴快剪",
+        "网络亚文化"
+      ],
+      "artists": [
+        "Charli xcx",
+        "SOPHIE",
+        "A.G. Cook"
+      ],
+      "why": "Hyperpop 是流媒体时代的加速主义：它把商业流行的套路推到荒诞的极端，再从中逼出真诚的情感，也重新定义了网络原住民的流行审美。",
+      "track": {
+        "title": "Unlock It (feat. Kim Petras and Jay Park)",
+        "artist": "Charli xcx",
+        "year": 2017,
+        "note": "出自《Pop 2》；A.G. Cook 把泡泡糖合成器、Auto-Tune 与韩语说唱剪成万花筒，副歌像弹珠机般弹跳。"
+      },
+      "also": [
+        {
+          "title": "Bipp",
+          "artist": "SOPHIE",
+          "year": 2013
+        },
+        {
+          "title": "money machine",
+          "artist": "100 gecs",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "id": "pop-rap",
+      "name": "流行说唱",
+      "en": "Pop Rap",
+      "branch": "现代与网络",
+      "branchEn": "Modern & Internet",
+      "era": "1980s–至今",
+      "origin": "美国",
+      "bpm": "80–120",
+      "energy": 82,
+      "tagline": "押韵踩着流行副歌，一起爬上公告牌。",
+      "description": "1980 年代末，Run-D.M.C. 与 LL Cool J 发现说唱可以配上流行钩子；1990 年代 MC Hammer 与 Will Smith 把副歌交给歌手，把说唱变成电台常客。它常被嘻哈原教旨主义者嫌弃'太甜'，却让说唱第一次成为全民舞池的语言。",
+      "traits": [
+        "说唱主歌",
+        "旋律副歌",
+        "电台友好",
+        "高制作预算"
+      ],
+      "artists": [
+        "MC Hammer",
+        "Will Smith",
+        "Drake"
+      ],
+      "why": "流行说唱把嘻哈的节奏感与流行歌曲的钩子焊在一起，拆掉了说唱与电台之间的墙；今天几乎每一首公告牌说唱热单，都还在用'主歌说、副歌唱'的结构。",
+      "track": {
+        "title": "U Can't Touch This",
+        "artist": "MC Hammer",
+        "year": 1990,
+        "note": "听'Stop! Hammer time!'把放克贝斯与舞步口号钉在一起，整段说唱都在服务这个全民模仿的钩子。"
+      },
+      "also": [
+        {
+          "title": "Gettin' Jiggy wit It",
+          "artist": "Will Smith",
+          "year": 1997
+        },
+        {
+          "title": "Hotline Bling",
+          "artist": "Drake",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "emo-pop",
+      "name": "情绪流行",
+      "en": "Emo Pop",
+      "branch": "现代与网络",
+      "branchEn": "Modern & Internet",
+      "era": "2000s–2010s",
+      "origin": "美国",
+      "bpm": "90–160",
+      "energy": 66,
+      "tagline": "把心跳和碎玻璃一起塞进副歌，然后大声唱。",
+      "description": "2000 年代，Fall Out Boy、Paramore 与 Panic! at the Disco 把情绪摇滚的自我剖白带进流行旋律：吉他仍有失真，鼓点仍然急促，副歌却大到能在体育馆万人大合唱。歌词爱写失恋、偏执与青春期的戏剧化自毁，近年又随短视频回潮。",
+      "traits": [
+        "戏剧化歌词",
+        "失真吉他",
+        "体育馆副歌",
+        "青春自白"
+      ],
+      "artists": [
+        "Fall Out Boy",
+        "Paramore",
+        "Olivia Rodrigo"
+      ],
+      "why": "情绪流行把'emo'从地下亚文化变成主流青春语言，让大声承认脆弱与心碎不再羞耻；它用最精良的流行制作包裹最失控的情绪，成为 Z 世代最共鸣的声音之一。",
+      "track": {
+        "title": "Sugar, We're Goin Down",
+        "artist": "Fall Out Boy",
+        "year": 2005,
+        "note": "听开场吉他切分像急促的门铃，主唱用略带鼻音的嗓音把俏皮话唱成求救，副歌一开就是全场大合唱。"
+      },
+      "also": [
+        {
+          "title": "Misery Business",
+          "artist": "Paramore",
+          "year": 2007
+        },
+        {
+          "title": "drivers license",
+          "artist": "Olivia Rodrigo",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "future-pop",
+      "name": "未来流行",
+      "en": "Future Pop",
+      "branch": "现代与网络",
+      "branchEn": "Modern & Internet",
+      "era": "2010s–至今",
+      "origin": "北欧与英国",
+      "bpm": "90–130",
+      "energy": 86,
+      "tagline": "北欧的冷冽合成器，拼出一张未来派情歌。",
+      "description": "2010 年代中后期，Max Martin 的团队、Alan Walker 与 Years & Years 把 EDM 的 drop、合成器流行与 R&B 人声组装成抛光的声音：大空间合成器、切片人声与冷而亮的低频，被流媒体平台标成 Future Pop。",
+      "traits": [
+        "切片人声",
+        "空间合成器",
+        "电子式骤降",
+        "北欧制作"
+      ],
+      "artists": [
+        "Alan Walker",
+        "Years & Years",
+        "Tove Lo"
+      ],
+      "why": "未来流行把 EDM 的冲击力与流行歌的情感结构压进三分钟，代表了流媒体时代'适合歌单循环'的制作美学，也是电子与榜单合流的新一站。",
+      "track": {
+        "title": "Faded",
+        "artist": "Alan Walker",
+        "year": 2015,
+        "note": "Alan Walker 的成名曲；钢琴前奏与空灵女声先收着走，切片人声被合成器托起，落进冷而亮的 drop。"
+      },
+      "also": [
+        {
+          "title": "King",
+          "artist": "Years & Years",
+          "year": 2015
+        },
+        {
+          "title": "Habits (Stay High)",
+          "artist": "Tove Lo",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "latin-pop",
+      "name": "拉丁流行",
+      "en": "Latin Pop",
+      "branch": "现代与网络",
+      "branchEn": "Modern & Internet",
+      "era": "1980s–至今",
+      "origin": "拉丁美洲与美国",
+      "bpm": "90–130",
+      "energy": 84,
+      "tagline": "西班牙语的卷舌音，踩着雷鬼顿与舞曲的节拍。",
+      "description": "1980 年代，Gloria Estefan、Ricky Martin 与 Luis Miguel 把拉丁情歌、萨尔萨与合成器舞曲带进英语电台。2010 年代后，Despacito 与 Bad Bunny 用雷鬼顿节奏统治全球榜单，拉丁流行不再只是异国情调。",
+      "traits": [
+        "西班牙语演唱",
+        "雷鬼顿律动",
+        "热情舞曲",
+        "吉他与人声"
+      ],
+      "artists": [
+        "Ricky Martin",
+        "Shakira",
+        "Bad Bunny"
+      ],
+      "why": "拉丁流行让西班牙语与拉丁节奏成为榜单的通用语，证明语言不是流媒体的墙；它把加勒比与拉美的舞曲血脉注入主流流行，是 21 世纪最大的跨文化音乐运动。",
+      "track": {
+        "title": "Livin' la Vida Loca",
+        "artist": "Ricky Martin",
+        "year": 1999,
+        "note": "1999 年的跨语言热单；铜管与吉他先把油门踩到底，Ricky Martin 一开口，迈阿密的夜风就灌进了主流电台。"
+      },
+      "also": [
+        {
+          "title": "Hips Don't Lie (feat. Wyclef Jean)",
+          "artist": "Shakira",
+          "year": 2006
+        },
+        {
+          "title": "Tití Me Preguntó",
+          "artist": "Bad Bunny",
+          "year": 2022
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "软摇滚",
+      "en": "Soft Rock",
+      "desc": "70 至 80 年代，Elton John、Fleetwood Mac 与 Chicago 把摇滚的失真调低，让钢琴、萨克斯与和声成为主角，专门占领深夜电台和副驾驶座。",
+      "track": "Fleetwood Mac — Dreams (1977)"
+    },
+    {
+      "name": "民谣流行",
+      "en": "Folk Pop",
+      "desc": "从 Peter, Paul and Mary 到 Mumford & Sons，民谣流行把原声吉他与叙事歌词套上流行和声与鼓组，让'拿木吉他唱歌'成为一代又一代人的榜单入口。",
+      "track": "Simon & Garfunkel — The Sound of Silence (1964)"
+    },
+    {
+      "name": "力量流行",
+      "en": "Power Pop",
+      "desc": "1960 年代末从 The Who 与 The Beatles 的硬朗旋律里长出来：短、响、吉他 riff 明确；从 Big Star 到 The Knack，它是被低估的'完美摇滚单曲'传统。",
+      "track": "The Knack — My Sharona (1979)"
+    },
+    {
+      "name": "布里尔大楼",
+      "en": "Brill Building",
+      "desc": "纽约百老汇 1619 号的布里尔大楼聚集了 Carole King、Gerry Goffin 等词曲作者，1960 年代初为女子组合与偶像炮制出无数精致单曲，是叮砰巷最后的黄金章节。",
+      "track": "The Shirelles — Will You Love Me Tomorrow (1960)"
+    },
+    {
+      "name": "精致流行",
+      "en": "Sophisti-Pop",
+      "desc": "1980 年代中后期，英国的 Sade、Prefab Sprout 等把爵士和声、萨克斯与光滑合成器放进流行歌，讲究编曲与穿着的'成人感'，是高级深夜电台的代名词。",
+      "track": "Sade — Smooth Operator (1984)"
+    },
+    {
+      "name": "合成器浪潮流行",
+      "en": "Synthwave Pop",
+      "desc": "2010 年代从电影配乐、复古电子游戏与 80 年代合成器流行里长出的怀旧风格，霓虹色合成器铺底、门限混响军鼓与驱动贝斯搭起'想象中的 1984 年'。",
+      "track": "Kavinsky — Nightcall (2010)"
+    },
+    {
+      "name": "独立舞曲",
+      "en": "Indie Dance",
+      "desc": "2000 年代中后期，LCD Soundsystem、Hot Chip 与 Cut Copy 把朋克、放克与电子舞曲带进独立厂牌与摇滚俱乐部，既能跳舞又保留乐队的粗糙感。",
+      "track": "Hot Chip — Over and Over (2006)"
+    },
+    {
+      "name": "女子组合",
+      "en": "Girl Group",
+      "desc": "1960 年代，The Ronettes、The Supremes 与 The Shangri-Las 用叠声和声、戏剧化编曲与统一造型，把少女心事唱成流行工业的黄金产品。",
+      "track": "The Ronettes — Be My Baby (1963)"
+    }
+  ]
+}

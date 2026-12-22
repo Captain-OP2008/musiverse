@@ -1,0 +1,1156 @@
+{
+  "id": "hiphop",
+  "name": "嘻哈",
+  "en": "HIP-HOP",
+  "epithet": "从布朗克斯街角长出的全球母语",
+  "tagline": "没有乐器，只有两张唱片、一支麦克风和一颗不肯闭嘴的心。",
+  "era": "1970s — 至今",
+  "origin": "美国纽约 · 布朗克斯",
+  "intro": "1970 年代，布朗克斯的街区派对上，DJ 把唱片里的间奏拉长，MC 在节拍上喊话，嘻哈就这样从最便宜的设备里长出来。它把街头的不满、炫耀与幽默写成押韵的编年史，四十年间从纽约地下变成全球最大的青年文化，也彻底改写了流行音乐的制作方式与说话方式。",
+  "manifesto": "韵脚是我们唯一带得走的房产。",
+  "history": [
+    {
+      "year": "1973",
+      "title": "一场派对改写街头",
+      "text": "1973 年 8 月 11 日，DJ Kool Herc 在布朗克斯 Sedgwick 大道 1520 号的社区活动室办了一场返校派对：他用两台唱机轮流接上放克与灵魂乐唱片里最躁的鼓点间奏，把短短几秒的 break 拉成整夜的舞池。Coke La Rock 等人在麦克风前负责炒热气氛，最早的 MC 与 B-boy 就此同台。这种只取间奏、反复延长的玩法，连同 Grandmaster Flash 的快速切点、Grand Wizard Theodore 的搓盘与 Afrika Bambaataa 的唱片挖掘，奠定了采样与混音的想象起点，也让老派嘻哈、电音嘻哈乃至后来的碎拍与 Trap 都能追溯到这条街。"
+    },
+    {
+      "year": "1979",
+      "title": "押韵被录进唱片",
+      "text": "1979 年，新泽西的 Sugar Hill 厂牌把派对押韵录成唱片：Sugarhill Gang 的《Rapper's Delight》借来 Chic《Good Times》的贝斯线，以三位 MC 接龙的方式冲进全美排行榜，让嘻哈第一次被唱片工业看见；同年 Fatback Band 的《King Tim III》也常被乐迷视作更早的录音室说唱单曲。三年后，Grandmaster Flash and the Furious Five 的《The Message》用冷硬的合成器与鼓机写下贫民窟的焦虑与愤怒。前者证明街头韵脚可以卖钱，后者证明它也能严肃地讲述城市现实，嘻哈由此从派对余兴走向独立艺术，并为意识说唱与黄金时代的写实传统开了路。"
+    },
+    {
+      "year": "1980s",
+      "title": "采样器改写版图",
+      "text": "1980 年代中后期，E-mu SP-1200 与 Akai MPC 等采样器把一间卧室变成录音棚，制作人不必再雇一整支乐队，就能把爵士、放克与灵魂乐唱片切碎重组。皇后区的 Run-D.M.C. 以鼓机配硬摇滚吉他，1986 年与 Aerosmith 合作的《Walk This Way》把说唱推入主流；Rakim 用复杂的内部韵把作词变成技艺；Public Enemy 则与制作团队 Bomb Squad 一起，用警报、噪音与密集采样砌成政治宣言。同期 Beastie Boys 的《Paul's Boutique》与 De La Soul 的《3 Feet High and Rising》证明采样拼贴可以像万花筒般繁复，黄金时代由此成形，也催生了爵士说唱、意识说唱与地下嘻哈对唱片的无尽挖掘。"
+    },
+    {
+      "year": "1990s",
+      "title": "东西海岸的战争与加冕",
+      "text": "1990 年代，嘻哈的版图裂成鲜明的两极：Dr. Dre 在 Death Row 厂牌推出《The Chronic》，用放克贝斯与高音合成器把西海岸 G-Funk 推上电台，Snoop Dogg 与 Warren G 接棒；东海岸则以 Wu-Tang Clan、Nas 与 Mobb Deep 的冷峻 boom-bap 硬核抗衡，Bad Boy 与 Death Row 的商业对垒把对立越炒越热。两大阵营的唱片商战与媒体炒作最终演成 Tupac 与 Biggie 的悲剧，1996 与 1997 年两位巨星的陨落让整个行业震动。同一时期，嘻哈成长为美国最畅销的音乐类型之一，南方的脏南说唱与孟菲斯地下磁带也在暗处积蓄力量。"
+    },
+    {
+      "year": "2000s–至今",
+      "title": "流媒体时代的全球霸权",
+      "text": "2000 年代，Napster、混音带与后来的 YouTube、MySpace 让说唱歌手绕过厂牌直接抵达听众；Kanye West 在《The Blueprint》与首张专辑《The College Dropout》里把灵魂乐采样升华为华丽的主旋律，改写主流审美。2010 年代，亚特兰大的 Trap 凭借 808 低音、碎镲与三连音说唱统治流媒体，Migos、Future 与 Gucci Mane 成为时代面孔。与此同时，芝加哥的 Drill 沿 YouTube 传到伦敦、纽约与拉各斯，在各地长出本土口音；云说唱、Lo-fi 与情绪说唱则从网络社群溢出，嘻哈最终成为全球青年的共同母语。"
+    }
+  ],
+  "dna": {
+    "bpm": "65–180",
+    "energy": 80,
+    "groove": 92,
+    "acoustic": 10,
+    "experiment": 64,
+    "dance": 82
+  },
+  "instruments": [
+    "唱盘",
+    "采样器",
+    "鼓机",
+    "麦克风",
+    "808 低音",
+    "合成器"
+  ],
+  "keywords": [
+    "韵脚",
+    "采样",
+    "节拍",
+    "自由说唱",
+    "街头叙事"
+  ],
+  "didYouKnow": "嘻哈通常以 1973 年 8 月 11 日 DJ Kool Herc 在布朗克斯 Sedgwick 大道 1520 号的返校派对为起点；他用两台唱机和一张唱片，把鼓点间奏反复接长，让舞池跳了一整夜。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "从节奏直白的单曲入门：Sugarhill Gang、Run-D.M.C. 与 Dr. Dre，跟着点头，再留意说唱者如何抢前半拍或拖后半拍。"
+    },
+    {
+      "title": "再听什么",
+      "text": "深入：听 Public Enemy 的拼贴、Mobb Deep 的冷钢琴、Nujabes 的爵士切片，和 Migos 用三连音拆出碎钻。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "old-school",
+      "name": "老派嘻哈",
+      "en": "Old School Hip-Hop",
+      "branch": "起源与黄金年代",
+      "branchEn": "Roots & Golden Age",
+      "era": "1970s–1980s",
+      "origin": "纽约布朗克斯",
+      "bpm": "90–120",
+      "energy": 77,
+      "tagline": "派对还没散，麦克风刚刚举起。",
+      "description": "1970 年代纽约布朗克斯的街区派对上，DJ 用两台唱机切出放克与迪斯科的鼓点间奏，MC 负责炒热气氛，这就是最早的嘻哈。老派嘻哈押韵直白、爱喊口号，充满即兴与接龙，常伴着斗舞；与后来把歌词当文学写的新派说唱相比，它更像一场所有人都是主角的集体狂欢。",
+      "traits": [
+        "迪斯科律动",
+        "派对喊麦",
+        "简单押韵",
+        "唱盘切点"
+      ],
+      "artists": [
+        "DJ Kool Herc",
+        "Grandmaster Flash",
+        "The Sugarhill Gang"
+      ],
+      "why": "它把街区派对里最临时的快乐固定成一种艺术形式：没有这些只靠两台唱机和一副嗓子的夜晚，就没有后来所有把采样、押韵与现场煽动当作语言的嘻哈。",
+      "track": {
+        "title": "Rapper's Delight",
+        "artist": "The Sugarhill Gang",
+        "year": 1979,
+        "note": "它原样借来 Chic《Good Times》的贝斯线，三位 MC 轮流接龙；这是最早打进主流排行榜的嘻哈单曲之一。"
+      },
+      "also": [
+        {
+          "title": "The Message",
+          "artist": "Grandmaster Flash and the Furious Five",
+          "year": 1982
+        },
+        {
+          "title": "Planet Rock",
+          "artist": "Afrika Bambaataa & Soulsonic Force",
+          "year": 1982
+        }
+      ]
+    },
+    {
+      "id": "electro-hip-hop",
+      "name": "电音嘻哈",
+      "en": "Electro Hip-Hop",
+      "branch": "起源与黄金年代",
+      "branchEn": "Roots & Golden Age",
+      "era": "1980s",
+      "origin": "美国纽约 · 洛杉矶",
+      "bpm": "110–135",
+      "energy": 85,
+      "tagline": "鼓机、声码器与机器人舞的街头未来。",
+      "description": "1980 年代初，纽约的 Afrika Bambaataa 把欧洲电子乐的脉冲接上放克鼓点，让嘻哈第一次听起来像未来。TR-808 鼓机、声码器与冰冷合成器取代采样循环，它比迈阿密贝斯更冷、更机械，是机器人舞的标配，也预告了电子与嘻哈的合流。",
+      "traits": [
+        "鼓机节拍",
+        "声码器",
+        "合成器旋律",
+        "街舞律动"
+      ],
+      "artists": [
+        "Afrika Bambaataa",
+        "Newcleus",
+        "The Egyptian Lover"
+      ],
+      "why": "它让嘻哈在采样之外学会直接操控机器，把欧洲电子乐的未来主义翻译成街头语言，也预告了后来底特律科技舞曲与整个电子嘻哈的合流。",
+      "track": {
+        "title": "Jam On It",
+        "artist": "Newcleus",
+        "year": 1984,
+        "note": "808 鼓机一路紧咬，人声与机器人腔轮流报出舞步口令，副歌一响起就像整条街同时按下开始键。"
+      },
+      "also": [
+        {
+          "title": "Egypt, Egypt",
+          "artist": "The Egyptian Lover",
+          "year": 1984
+        },
+        {
+          "title": "Play at Your Own Risk",
+          "artist": "Planet Patrol",
+          "year": 1982
+        }
+      ]
+    },
+    {
+      "id": "golden-age",
+      "name": "黄金时代",
+      "en": "Golden Age",
+      "branch": "起源与黄金年代",
+      "branchEn": "Roots & Golden Age",
+      "era": "1980s–1990s",
+      "origin": "纽约",
+      "bpm": "85–110",
+      "energy": 83,
+      "tagline": "采样器是画笔，街头是史诗的开篇。",
+      "description": "1980 年代中后期到 90 年代中期，纽约嘻哈进入创作井喷：采样器让制作人把爵士、放克与灵魂乐切片重组成密集鼓点。Rakim 把押韵写得更复杂，Public Enemy 用噪音墙写出政治宣言；歌词转向种族与权力，专辑第一次被当作完整作品细听。",
+      "traits": [
+        "密集采样",
+        "硬核鼓点",
+        "复杂押韵",
+        "社会批判"
+      ],
+      "artists": [
+        "Public Enemy",
+        "Eric B. & Rakim",
+        "A Tribe Called Quest"
+      ],
+      "why": "它确立了'制作人是作者'的现代嘻哈范式，把一张唱片变成可以反复拆解的文本，也是后来每一个在卧室里挖采样的人都要回去的圣经。",
+      "track": {
+        "title": "Fight the Power",
+        "artist": "Public Enemy",
+        "year": 1989,
+        "note": "Bomb Squad 把警报、搓盘与噪音叠成声墙，Chuck D 的嗓音像紧急广播；抗议歌曲从此有了攻击性。"
+      },
+      "also": [
+        {
+          "title": "Paid in Full",
+          "artist": "Eric B. & Rakim",
+          "year": 1987
+        },
+        {
+          "title": "Can I Kick It?",
+          "artist": "A Tribe Called Quest",
+          "year": 1990
+        }
+      ]
+    },
+    {
+      "id": "conscious-rap",
+      "name": "意识说唱",
+      "en": "Conscious Rap",
+      "branch": "起源与黄金年代",
+      "branchEn": "Roots & Golden Age",
+      "era": "1980s–至今",
+      "origin": "美国纽约",
+      "bpm": "85–100",
+      "energy": 68,
+      "tagline": "把麦克风当讲台，让每句押韵都带着立场。",
+      "description": "1980 年代中后期，纽约的 KRS-One 与 Public Enemy 把歌词从派对转向种族、贫困与权力，在歌里讲黑人历史与自我教育。它沿用 boom-bap 鼓点，却以说教与密集信息为核心，90 年代由 Mos Def 与 The Roots 接棒。",
+      "traits": [
+        "社会议题",
+        "说教口吻",
+        "密集押韵",
+        "政治立场"
+      ],
+      "artists": [
+        "Boogie Down Productions",
+        "Public Enemy",
+        "Mos Def"
+      ],
+      "why": "意识说唱把押韵变成论证，证明嘻哈既能跳舞也能上课；它让一代年轻人从歌词里读到被教科书删掉的历史，也让“说唱歌手是公共知识分子”成为可能。",
+      "track": {
+        "title": "My Philosophy",
+        "artist": "Boogie Down Productions",
+        "year": 1988,
+        "note": "他在放克采样上不紧不慢地讲课，从哲学、历史讲到自我认知，副歌一喊“My philosophy”，说教也有了铿锵的节奏。"
+      },
+      "also": [
+        {
+          "title": "Respiration",
+          "artist": "Black Star feat. Common",
+          "year": 1999
+        },
+        {
+          "title": "Sound of da Police",
+          "artist": "KRS-One",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "jazz-rap",
+      "name": "爵士说唱",
+      "en": "Jazz Rap",
+      "branch": "起源与黄金年代",
+      "branchEn": "Roots & Golden Age",
+      "era": "1980s–1990s",
+      "origin": "纽约",
+      "bpm": "80–100",
+      "energy": 62,
+      "tagline": "在爵士唱片的缝隙里，讲街头的诗。",
+      "description": "1980 年代末，纽约的 A Tribe Called Quest 与 Gang Starr 把爵士与灵魂乐唱片切碎，铺成温暖有弹性的节拍；1990 年代 The Roots 等乐队带来现场贝斯、小号采样和松弛的押韵，在硬核说唱当道的年代留下一块会呼吸的角落。",
+      "traits": [
+        "爵士采样",
+        "松弛律动",
+        "内省歌词",
+        "现场贝斯"
+      ],
+      "artists": [
+        "A Tribe Called Quest",
+        "Gang Starr",
+        "Pete Rock & CL Smooth"
+      ],
+      "why": "它证明嘻哈不只有战场，也有书房与客厅：采样不只是拼贴，更是对黑人音乐传统的致敬与再作曲，也让后来的 lo-fi 与 chillhop 有了自己的谱系。",
+      "track": {
+        "title": "They Reminisce Over You (T.R.O.Y.)",
+        "artist": "Pete Rock & CL Smooth",
+        "year": 1992,
+        "note": "钢琴被 Pete Rock 切成温柔的循环，鼓点松而留白；CL Smooth 用平实口吻悼念挚友，悲伤不煽情，反而更重。"
+      },
+      "also": [
+        {
+          "title": "Electric Relaxation",
+          "artist": "A Tribe Called Quest",
+          "year": 1993
+        },
+        {
+          "title": "Mass Appeal",
+          "artist": "Gang Starr",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "miami-bass",
+      "name": "迈阿密贝斯",
+      "en": "Miami Bass",
+      "branch": "起源与黄金年代",
+      "branchEn": "Roots & Golden Age",
+      "era": "1980s–1990s",
+      "origin": "美国迈阿密",
+      "bpm": "125–140",
+      "energy": 86,
+      "tagline": "低音炮震碎后备箱，派对口号一呼百应。",
+      "description": "1980 年代中期，迈阿密的 2 Live Crew 把嘻哈调成低音机器：128 拍上下的鼓机、轰鸣低音和露骨口号，就是 Miami Bass。1990 年代，Tag Team 的《Whoomp! (There It Is)》带它进主流，影响了 Crunk。",
+      "traits": [
+        "轰鸣低音",
+        "高速鼓机",
+        "洗脑口号",
+        "派对露骨"
+      ],
+      "artists": [
+        "2 Live Crew",
+        "DJ Magic Mike",
+        "Tag Team"
+      ],
+      "why": "迈阿密贝斯把嘻哈与电子舞曲的界限交给低音炮裁决：它证明重复、速度和身体的反应比复杂叙事更有用，也把南方派对音乐那种无所顾忌的生命力带进了主流。",
+      "track": {
+        "title": "Whoomp! (There It Is)",
+        "artist": "Tag Team",
+        "year": 1993,
+        "note": "合成器号角和一声“Whoomp!”之后，808 低音像推土机碾过；整首歌没有技巧炫耀，只有一个让全场跟着喊的钩子。"
+      },
+      "also": [
+        {
+          "title": "Me So Horny",
+          "artist": "2 Live Crew",
+          "year": 1989
+        },
+        {
+          "title": "C'mon N' Ride It (The Train)",
+          "artist": "Quad City DJ's",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "id": "gangsta-rap",
+      "name": "帮匪说唱",
+      "en": "Gangsta Rap",
+      "branch": "东西海岸与帮匪",
+      "branchEn": "Coasts & Gangsta",
+      "era": "1980s–1990s",
+      "origin": "洛杉矶与康普顿",
+      "bpm": "85–105",
+      "energy": 88,
+      "tagline": "把警笛、枪声与街区档案录成唱片。",
+      "description": "1980 年代中后期，洛杉矶中南部的帮派文化被卷进唱片工业：Ice-T 与 N.W.A 把警察暴力、帮派火并与贫穷写成第一人称纪实，康普顿从此闻名世界。它比黄金时代更慢更重，808 鼓机配阴冷合成器与放克采样，用粗砺的语言换来畅销，也招来警察与政客的围剿。",
+      "traits": [
+        "街头纪实",
+        "帮派叙事",
+        "808 鼓机",
+        "放克采样"
+      ],
+      "artists": [
+        "N.W.A",
+        "Ice-T",
+        "Geto Boys"
+      ],
+      "why": "它把嘻哈从派对带进冲突现场，用第一人称的暴力与恐惧撕开美国城市的裂口；无论喜不喜欢，后来所有'匪帮'标签与脏话争议都从这里开始。",
+      "track": {
+        "title": "Straight Outta Compton",
+        "artist": "N.W.A",
+        "year": 1988,
+        "note": "开头一声嘶吼之后，鼓机与放克采样像心跳一样碾过来；Ice Cube 短促却致命的 verse，把康普顿写成了战报。"
+      },
+      "also": [
+        {
+          "title": "6 'N the Mornin'",
+          "artist": "Ice-T",
+          "year": 1986
+        },
+        {
+          "title": "Mind Playing Tricks on Me",
+          "artist": "Geto Boys",
+          "year": 1991
+        }
+      ]
+    },
+    {
+      "id": "g-funk",
+      "name": "西海岸 G-Funk",
+      "en": "G-Funk",
+      "branch": "东西海岸与帮匪",
+      "branchEn": "Coasts & Gangsta",
+      "era": "1990s",
+      "origin": "洛杉矶",
+      "bpm": "90–100",
+      "energy": 74,
+      "tagline": "高音合成器像夕阳，低音在棕榈树下滑行。",
+      "description": "1992 年 Dr. Dre 的《The Chronic》把西海岸嘻哈定型：缓慢的放克贝斯、高亢的 Moog 合成器旋律与取样的放克吉他，配上 Snoop Dogg 慵懒的拖腔，像低趴车在洛杉矶夕阳里慢慢晃。它比东海岸松弛，也更享乐，主导九十年代前半段的电台。",
+      "traits": [
+        "放克贝斯",
+        "高音合成器",
+        "慵懒拖腔",
+        "慢速巡航"
+      ],
+      "artists": [
+        "Dr. Dre",
+        "Snoop Dogg",
+        "Warren G"
+      ],
+      "why": "它把嘻哈从纽约街角搬到加州公路，让放克音乐的律动以另一种速度复活，并证明西海岸可以用旋律与氛围，而不只是火力，赢下整个九十年代。",
+      "track": {
+        "title": "Nuthin' but a 'G' Thang",
+        "artist": "Dr. Dre feat. Snoop Dogg",
+        "year": 1992,
+        "note": "放克吉他滑音被拉长，Snoop 的拖腔像刚睡醒，鼓点慢得看得见阳光；Dr. Dre 把采样与现场乐手叠出更慵懒的律动。"
+      },
+      "also": [
+        {
+          "title": "Regulate",
+          "artist": "Warren G & Nate Dogg",
+          "year": 1994
+        },
+        {
+          "title": "California Love",
+          "artist": "2Pac feat. Dr. Dre & Roger Troutman",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "east-coast-hardcore",
+      "name": "东海岸硬核",
+      "en": "East Coast Hardcore",
+      "branch": "东西海岸与帮匪",
+      "branchEn": "Coasts & Gangsta",
+      "era": "1990s",
+      "origin": "纽约皇后桥",
+      "bpm": "80–100",
+      "energy": 85,
+      "tagline": "皇后桥的冬天，鼓点比雪更冷。",
+      "description": "1990 年代，纽约皇后桥的公共住房项目走出了 Nas 与 Mobb Deep。东海岸硬核延续 boom-bap 的厚重鼓点，却把采样换成阴冷钢琴与雷声，押韵带着威胁与偏执，歌词写毒品、贫困与生存，和同期阳光松弛的 G-Funk 形成刺目的对照。",
+      "traits": [
+        "冷峻钢琴",
+        "厚重鼓点",
+        "威胁式押韵",
+        "街头偏执"
+      ],
+      "artists": [
+        "Mobb Deep",
+        "Nas",
+        "Wu-Tang Clan"
+      ],
+      "why": "它把纽约的寒冷、拥挤与不安压进鼓点里，证明不需要西海岸的阳光和旋律，一段黑白钢琴采样也能让整座城市跟着点头。",
+      "track": {
+        "title": "Shook Ones, Pt. II",
+        "artist": "Mobb Deep",
+        "year": 1995,
+        "note": "冷钢琴被切碎，贝斯压得很低：Havoc 的鼓又干又重，Prodigy 用近乎耳语的嗓音念出开场白，像皇后桥楼梯间的警告。"
+      },
+      "also": [
+        {
+          "title": "N.Y. State of Mind",
+          "artist": "Nas",
+          "year": 1994
+        },
+        {
+          "title": "C.R.E.A.M.",
+          "artist": "Wu-Tang Clan",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "mafioso-rap",
+      "name": "黑手党说唱",
+      "en": "Mafioso Rap",
+      "branch": "东西海岸与帮匪",
+      "branchEn": "Coasts & Gangsta",
+      "era": "1990s",
+      "origin": "美国纽约",
+      "bpm": "85–95",
+      "energy": 76,
+      "tagline": "把黑帮片搬进唱片：雪茄、香槟与冷血韵脚。",
+      "description": "1990 年代中期，纽约说唱迷上《教父》与《疤面煞星》：Raekwon 与 Nas 把街头叙事换成黑手党史诗，用雪茄、香槟与家族背叛重新包装帮匪生活。RZA 用丝绸般的老灵魂采样铺底，让这种题材升级为冷峻的黑帮电影。",
+      "traits": [
+        "黑帮电影意象",
+        "奢华叙事",
+        "灵魂乐采样",
+        "冷峻押韵"
+      ],
+      "artists": [
+        "Raekwon",
+        "Kool G Rap",
+        "Nas"
+      ],
+      "why": "黑手党说唱给帮匪题材套上电影的结构与美学：它把犯罪写成关于野心、忠诚与阶级跃迁的寓言，也让东海岸在 G-Funk 的阳光下守住阴郁而华丽的叙事传统。",
+      "track": {
+        "title": "Ice Cream",
+        "artist": "Raekwon feat. Ghostface Killah, Method Man & Cappadonna",
+        "year": 1995,
+        "note": "RZA 的老灵魂采样甜得发腻，四位说唱者却把最下流的比喻说得优雅从容，黑帮片的华丽感全藏在这份反差里。"
+      },
+      "also": [
+        {
+          "title": "The Message",
+          "artist": "Nas",
+          "year": 1996
+        },
+        {
+          "title": "Dead Presidents II",
+          "artist": "Jay-Z",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "id": "memphis-rap",
+      "name": "孟菲斯说唱",
+      "en": "Memphis Rap",
+      "branch": "东西海岸与帮匪",
+      "branchEn": "Coasts & Gangsta",
+      "era": "1990s",
+      "origin": "美国孟菲斯",
+      "bpm": "70–90",
+      "energy": 70,
+      "tagline": "磁带里的地下孟菲斯，把阴暗与失真留给未来。",
+      "description": "1990 年代初，孟菲斯的卧室录音室把鼓机调到最暗：Three 6 Mafia 用失真 808、尖锐踩镲与恐怖片采样，在廉价磁带上录出粗粝说唱。它当年只在南方口耳相传，三十年后却成了 Phonk 与 Trap 反复挖掘的采样金矿。",
+      "traits": [
+        "低保真磁带",
+        "失真低音",
+        "恐怖意象",
+        "高速踩镲"
+      ],
+      "artists": [
+        "Three 6 Mafia",
+        "Tommy Wright III",
+        "8Ball & MJG"
+      ],
+      "why": "孟菲斯说唱是南部地下最阴暗的底片：它证明没有预算也能造出独一无二的声响，并把失真的恐怖感埋进后来 Phonk、Trap 与无数卧室制作人的血统里。",
+      "track": {
+        "title": "Tear Da Club Up '97",
+        "artist": "Three 6 Mafia",
+        "year": 1997,
+        "note": "尖锐踩镲乱窜，失真 808 像闷雷滚过舞池，Juicy J 与 DJ Paul 用近乎嘶吼的号令把南部的疯狂刻进主流。"
+      },
+      "also": [
+        {
+          "title": "Space Age Pimpin'",
+          "artist": "8Ball & MJG",
+          "year": 1995
+        },
+        {
+          "title": "Chickenhead",
+          "artist": "Project Pat",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "dirty-south",
+      "name": "脏南说唱",
+      "en": "Dirty South",
+      "branch": "东西海岸与帮匪",
+      "branchEn": "Coasts & Gangsta",
+      "era": "1990s–2000s",
+      "origin": "美国亚特兰大 · 新奥尔良",
+      "bpm": "70–100",
+      "energy": 84,
+      "tagline": "南方的口音与 808，慢慢摇晃着接管电台。",
+      "description": "1990 年代中后期，亚特兰大的 OutKast 与新奥尔良的 Cash Money 让南方说唱摆脱东西海岸的影子。“Dirty South” 本是带点自嘲的称呼，后来成了招牌：更慢的拍子、更重的 808、放克采样与拖长的南方口音，为 Trap 铺好地基。",
+      "traits": [
+        "南方口音",
+        "放克采样",
+        "缓慢重拍",
+        "街区炫耀"
+      ],
+      "artists": [
+        "OutKast",
+        "UGK",
+        "Ludacris"
+      ],
+      "why": "脏南说唱把美国南方的节奏感、口音和生意经一起带进主流，结束了东西海岸的双寡头时代；没有它，亚特兰大后来统治流媒体的事根本不会发生。",
+      "track": {
+        "title": "Player's Ball",
+        "artist": "OutKast",
+        "year": 1993,
+        "note": "圣诞铃声般的合成器下，André 3000 与 Big Boi 一唱一和，把南方街头的慵懒与骄傲第一次送进全美电台。"
+      },
+      "also": [
+        {
+          "title": "Back That Azz Up",
+          "artist": "Juvenile",
+          "year": 1998
+        },
+        {
+          "title": "Int'l Players Anthem (I Choose You)",
+          "artist": "UGK feat. OutKast",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "crunk",
+      "name": "旷克",
+      "en": "Crunk",
+      "branch": "南部与陷阱",
+      "branchEn": "South & Trap",
+      "era": "1990s–2000s",
+      "origin": "美国孟菲斯 · 亚特兰大",
+      "bpm": "130–160",
+      "energy": 90,
+      "tagline": "把音量拧到爆表，喊到整间夜店一起跳起来。",
+      "description": "1990 年代末，孟菲斯与亚特兰大的俱乐部把南部说唱推向最亢奋的一端：Lil Jon 的喊麦、尖利合成器、轰鸣 808 与拍手军鼓，配上反复嘶喊的口号，就是 Crunk。它成了夜店与高中走廊的共同语言，2003 年前后借《Get Low》冲上主流。",
+      "traits": [
+        "喊麦合唱",
+        "锯齿合成器",
+        "拍手军鼓",
+        "狂欢能量"
+      ],
+      "artists": [
+        "Lil Jon & The East Side Boyz",
+        "Three 6 Mafia",
+        "Ying Yang Twins"
+      ],
+      "why": "Crunk 是 2000 年代夜店最赤裸的肾上腺素：它把喊口号、跺脚和简单到人人能跟的节拍做到极致，也让南部的能量压过东西海岸，成为流行榜的默认音量。",
+      "track": {
+        "title": "Get Low",
+        "artist": "Lil Jon & The East Side Boyz feat. Ying Yang Twins",
+        "year": 2002,
+        "note": "三连音口号一响起，锯齿合成器与 808 同时压下；它几乎没有旋律，却能让整间夜店在同一个拍点上蹲下再跳起。"
+      },
+      "also": [
+        {
+          "title": "Knuck If You Buck",
+          "artist": "Crime Mob",
+          "year": 2004
+        },
+        {
+          "title": "Salt Shaker",
+          "artist": "Ying Yang Twins feat. Lil Jon & The East Side Boyz",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "id": "snap",
+      "name": "响指说唱",
+      "en": "Snap",
+      "branch": "南部与陷阱",
+      "branchEn": "South & Trap",
+      "era": "2000s",
+      "origin": "美国亚特兰大",
+      "bpm": "70–100",
+      "energy": 78,
+      "tagline": "响指一打，舞步一踩，南部的节拍轻得会飞。",
+      "description": "2000 年代中期，亚特兰大的 Snap 把音量调低、速度放慢：D4L、Dem Franchize Boyz 与 Cherish 用清脆的响指、童谣般的口号和稀疏的 808 配专门舞步。它没有 Crunk 的攻击性却更洗脑，靠 MySpace 传遍全美。",
+      "traits": [
+        "响指节拍",
+        "简单口号",
+        "极简 808",
+        "舞步至上"
+      ],
+      "artists": [
+        "D4L",
+        "Dem Franchize Boyz",
+        "Cherish"
+      ],
+      "why": "Snap 把嘻哈做减法：不用复杂采样，只靠一串响指和一句谁都能学会的副歌就能占领电台；它也标志着 MySpace 时代的到来，舞步和梗比专辑更重要。",
+      "track": {
+        "title": "Laffy Taffy",
+        "artist": "D4L",
+        "year": 2005,
+        "note": "响指与稀疏鼓点空出大片留白，三人用近乎无厘头的糖果比喻反复念诵，副歌黏在脑子里，一整个学期都甩不掉。"
+      },
+      "also": [
+        {
+          "title": "Lean wit It, Rock wit It",
+          "artist": "Dem Franchize Boyz",
+          "year": 2005
+        },
+        {
+          "title": "Do It to It",
+          "artist": "Cherish feat. Sean Paul of YoungBloodZ",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "trap",
+      "name": "陷阱音乐",
+      "en": "Trap",
+      "branch": "南部与陷阱",
+      "branchEn": "South & Trap",
+      "era": "2000s–2010s",
+      "origin": "亚特兰大",
+      "bpm": "130–150",
+      "energy": 81,
+      "tagline": "808 轰鸣，碎镲如雨，三连音像子弹上膛。",
+      "description": "2000 年代，亚特兰大把 'trap'（藏毒的房子）变成曲风名：T.I. 与 Gucci Mane 用 TR-808 的轰鸣低音、细碎踩镲和阴森采样，搭出半速节拍。2010 年代 Migos 把三连音说唱推向主流，陷阱音乐统治流媒体，渗入流行与各地方言说唱。",
+      "traits": [
+        "808 低音",
+        "碎镲滚奏",
+        "三连音",
+        "阴暗合成器"
+      ],
+      "artists": [
+        "T.I.",
+        "Gucci Mane",
+        "Migos"
+      ],
+      "why": "它把南部说唱最黑暗的生存故事，变成一种能在夜店、耳机和短视频里通吃的声响；今天的流行音乐若没有 808 与碎镲，几乎无法想象。",
+      "track": {
+        "title": "Bad and Boujee",
+        "artist": "Migos feat. Lil Uzi Vert",
+        "year": 2016,
+        "note": "808 低音缓慢滚动，踩镲碎成一片雨，Migos 三人把三连音当成接力棒，Offset 与 Quavo 的断句像跳格子。"
+      },
+      "also": [
+        {
+          "title": "Mask Off",
+          "artist": "Future",
+          "year": 2017
+        },
+        {
+          "title": "SICKO MODE",
+          "artist": "Travis Scott",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "drill",
+      "name": "钻头说唱",
+      "en": "Drill",
+      "branch": "南部与陷阱",
+      "branchEn": "South & Trap",
+      "era": "2010s",
+      "origin": "美国芝加哥",
+      "bpm": "120–140",
+      "energy": 84,
+      "tagline": "芝加哥南区的阴云，把 808 滑成一声叹息。",
+      "description": "2010 年代初，芝加哥南区的 Chief Keef 绕过电台，把粗糙录音丢上 YouTube：小调合成器、滑音 808 与冰冷踩镲成为 Drill 的骨架。歌词绕着街区仇杀与生存打转，Lil Durk 等人把它带向更多听众，也让它漂洋过海变成英国钻头。",
+      "traits": [
+        "滑音低音",
+        "阴暗合成器",
+        "三连音说唱",
+        "街头对立"
+      ],
+      "artists": [
+        "Chief Keef",
+        "Lil Durk",
+        "Young Chop"
+      ],
+      "why": "Drill 把芝加哥的暴力与青春拍成低成本的网络连续剧：声音粗糙却极具辨识度，在 YouTube 时代重新定义“地下成名”，成为全球化最快的说唱方言。",
+      "track": {
+        "title": "I Don't Like",
+        "artist": "Chief Keef feat. Lil Reese",
+        "year": 2012,
+        "note": "阴森的三音合成器循环接着滑音 808，Chief Keef 的嗓音懒散得近乎冷漠，像在楼梯间里说话，平静里透着寒意。"
+      },
+      "also": [
+        {
+          "title": "Love Sosa",
+          "artist": "Chief Keef",
+          "year": 2012
+        },
+        {
+          "title": "Dis Ain't What U Want",
+          "artist": "Lil Durk",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "uk-drill",
+      "name": "英国钻头",
+      "en": "UK Drill",
+      "branch": "南部与陷阱",
+      "branchEn": "South & Trap",
+      "era": "2010s",
+      "origin": "英国伦敦南部",
+      "bpm": "138–145",
+      "energy": 82,
+      "tagline": "泰晤士河南岸的冷雨，把芝加哥的鼓点冻得更硬。",
+      "description": "2010 年代中期，伦敦南部少年接过芝加哥 Drill：140 拍上下，滑音 808 更干，旋律换成冷调铃音与弦乐。67 与 Headie One 用浓重伦敦俚语和急促断句唱街头对立，作品从 YouTube 流出，再经 Central Cee 推向国际。",
+      "traits": [
+        "滑音低音",
+        "冷调铃音",
+        "伦敦俚语",
+        "急促断句"
+      ],
+      "artists": [
+        "67",
+        "Headie One",
+        "Central Cee"
+      ],
+      "why": "英国钻头不是简单翻唱，而是一次本地化改造：它把芝加哥的阴郁换成伦敦南部的湿冷，把犯罪叙事唱成方言诗，并让英国说唱在 grime 之后第二次大举出口。",
+      "track": {
+        "title": "Doja",
+        "artist": "Central Cee",
+        "year": 2022,
+        "note": "铃铛般的旋律盖在滑音 808 上，Central Cee 用半念半唱的轻佻口吻炫耀又自嘲，副歌的停顿像在街头刹住脚步。"
+      },
+      "also": [
+        {
+          "title": "Let's Lurk",
+          "artist": "67 feat. Giggs",
+          "year": 2016
+        },
+        {
+          "title": "Ain't It Different",
+          "artist": "Headie One feat. AJ Tracey & Stormzy",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "id": "rage",
+      "name": "Rage",
+      "en": "Rage",
+      "branch": "南部与陷阱",
+      "branchEn": "South & Trap",
+      "era": "2010s–2020s",
+      "origin": "美国亚特兰大",
+      "bpm": "140–170",
+      "energy": 96,
+      "tagline": "把 808 推到失真，让说唱变成朋克现场。",
+      "description": "2010 年代末，Playboi Carti 把亚特兰大 Trap 推向朋克式的极端：失真到刺耳的 808、亢奋的合成器旋律、近乎尖叫的假声与嘶吼。这股声浪经 Ken Carson 与 Yeat 放大，现场变成 mosh pit，让嘻哈重新长出破坏欲。",
+      "traits": [
+        "失真低音",
+        "狂暴合成器",
+        "嘶喊唱腔",
+        "朋克能量"
+      ],
+      "artists": [
+        "Playboi Carti",
+        "Trippie Redd",
+        "Ken Carson"
+      ],
+      "why": "Rage 把朋克摇滚和 Trap 的过量美学搅在一起，让说唱从“酷”变成“炸”；它证明在流媒体时代，音色的攻击性就足以撑起一个流派，而不必依赖叙事。",
+      "track": {
+        "title": "Stop Breathing",
+        "artist": "Playboi Carti",
+        "year": 2020,
+        "note": "失真的 808 一上来就像音箱烧坏，Carti 用近乎癫狂的假声反复嘶喊，整首歌没有缓冲，只剩不断叠加的亢奋与噪音。"
+      },
+      "also": [
+        {
+          "title": "Miss The Rage",
+          "artist": "Trippie Redd feat. Playboi Carti",
+          "year": 2021
+        },
+        {
+          "title": "Gët Busy",
+          "artist": "Yeat",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "abstract-hip-hop",
+      "name": "抽象嘻哈",
+      "en": "Abstract Hip-Hop",
+      "branch": "另类与网络",
+      "branchEn": "Alternative & Internet",
+      "era": "1990s–2000s",
+      "origin": "美国洛杉矶 · 纽约",
+      "bpm": "75–100",
+      "energy": 58,
+      "tagline": "押韵像意识流，节拍像拼错的梦。",
+      "description": "1990 年代初，洛杉矶的 Freestyle Fellowship 把即兴说唱写成跳跃的爵士诗；纽约的 Company Flow 用失衡鼓点与噪音把地下说唱推向实验。他们不关心榜单与街头火并，只在意词语的音响与错位。后来 MF DOOM 把这条路走成传统。",
+      "traits": [
+        "意识流押韵",
+        "冷门采样",
+        "爵士拼贴",
+        "错位节拍"
+      ],
+      "artists": [
+        "Freestyle Fellowship",
+        "Company Flow",
+        "Madvillain"
+      ],
+      "why": "抽象嘻哈把说唱从“说了什么”推向“怎么说”：它证明押韵可以像萨克斯独奏一样自由，节拍可以像抽象画一样不守透视，为后来的实验说唱与网络地下圈留出飞地。",
+      "track": {
+        "title": "Accordion",
+        "artist": "Madvillain",
+        "year": 2004,
+        "note": "Madlib 把一段手风琴采样压成漂浮的迷雾，MF DOOM 用松弛的押韵穿行其中，每个词都像谜语，却适合跟着点头。"
+      },
+      "also": [
+        {
+          "title": "Drop",
+          "artist": "The Pharcyde",
+          "year": 1995
+        },
+        {
+          "title": "8 Steps to Perfection",
+          "artist": "Company Flow",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "underground-hip-hop",
+      "name": "地下嘻哈",
+      "en": "Underground Hip-Hop",
+      "branch": "另类与网络",
+      "branchEn": "Alternative & Internet",
+      "era": "1990s–至今",
+      "origin": "美国纽约 · 洛杉矶",
+      "bpm": "80–100",
+      "energy": 76,
+      "tagline": "不进榜单的唱片，在唱片店与论坛里口耳相传。",
+      "description": "1990 年代后期，主流嘻哈忙着拍 MV，Rawkus 与 Rhymesayers 等独立厂牌靠唱片店和邮购磁带建起地下通道：Black Star 与 Company Flow 用密集押韵换来小众忠诚，由 Griselda 与 Billy Woods 延续。",
+      "traits": [
+        "独立厂牌",
+        "地下发行",
+        "硬核歌词",
+        "反商业化"
+      ],
+      "artists": [
+        "Company Flow",
+        "Black Star",
+        "Aesop Rock"
+      ],
+      "why": "地下嘻哈守住了文化里最像“圈子”的部分：说唱不只有榜单和代言，还有一群人为一张只在独立唱片店流通的十二英寸单曲较真，而这种较真养活了实验与意识说唱。",
+      "track": {
+        "title": "Definition",
+        "artist": "Black Star",
+        "year": 1998,
+        "note": "Mos Def 与 Talib Kweli 在招牌节拍上你来我往，一个慵懒一个锋利，押韵里全是知识、尊严与街头机敏。"
+      },
+      "also": [
+        {
+          "title": "Pigeon",
+          "artist": "Cannibal Ox",
+          "year": 2001
+        },
+        {
+          "title": "None Shall Pass",
+          "artist": "Aesop Rock",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "cloud-rap",
+      "name": "云说唱",
+      "en": "Cloud Rap",
+      "branch": "另类与网络",
+      "branchEn": "Alternative & Internet",
+      "era": "2010s",
+      "origin": "美国亚特兰大 · 网络",
+      "bpm": "60–80",
+      "energy": 48,
+      "tagline": "合成器飘在云端，人声像隔着一层雾。",
+      "description": "2000 年代末，Lil B 和 Clams Casino 把说唱泡进混响：缓慢的鼓点、漂浮的合成器、拉伸的人声，像梦里录下来的。A$AP Rocky 的《Peso》把它带进主流。它靠氛围而非攻击性，启发了 emo rap 与 SoundCloud 一代。",
+      "traits": [
+        "空灵合成器",
+        "大量混响",
+        "缓慢节拍",
+        "朦胧人声"
+      ],
+      "artists": [
+        "Lil B",
+        "Clams Casino",
+        "A$AP Rocky"
+      ],
+      "why": "云说唱把嘻哈的速度降下来、空间拉大，让节拍不再是进攻的武器，而是包裹身体的雾气；它是网络时代第一种先在网上成型、再被主流追认的嘻哈风格。",
+      "track": {
+        "title": "Peso",
+        "artist": "A$AP Rocky",
+        "year": 2011,
+        "note": "Clams Casino 的合成器像慢慢散开的云，低音轻得几乎往下坠；Rocky 半梦半醒地念着哈莱姆，凶狠被泡成忧郁。"
+      },
+      "also": [
+        {
+          "title": "Wonton Soup",
+          "artist": "Lil B",
+          "year": 2010
+        },
+        {
+          "title": "Palace",
+          "artist": "A$AP Rocky",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "lofi-hip-hop",
+      "name": "Lo-fi 嘻哈",
+      "en": "Lo-fi Hip-Hop",
+      "branch": "另类与网络",
+      "branchEn": "Alternative & Internet",
+      "era": "2000s–2010s",
+      "origin": "日本与全球网络",
+      "bpm": "70–90",
+      "energy": 40,
+      "tagline": "耳机里的雨天，书桌前的避难所。",
+      "description": "2000 年代，Nujabes 把爵士唱片磨成沙哑的颗粒，J Dilla 让鼓点故意'迟到'一点；这些手法在 2010 年代的 YouTube 直播里汇成 lo-fi hip hop：底噪、磁带颤动与循环钢琴，和女孩写作业的动画，成了一代人学习与失眠的背景音。",
+      "traits": [
+        "磁带底噪",
+        "爵士钢琴",
+        "故意失谐",
+        "循环节拍"
+      ],
+      "artists": [
+        "Nujabes",
+        "J Dilla",
+        "Tomppabeats"
+      ],
+      "why": "它把嘻哈的节奏放慢、做旧，让节拍退回卧室与书桌，证明最安静的音乐也能安慰人；没有它，今天流媒体上数十亿次播放的'学习歌单'根本不会存在。",
+      "track": {
+        "title": "Feather",
+        "artist": "Nujabes feat. Cise Starr & Akin",
+        "year": 2005,
+        "note": "钢琴采样像从旧收音机漏出来，鼓点故意拖在拍子后面；Nujabes 把爵士、嘻哈和透明的忧伤叠在一起，多年后仍像刚下过雨。"
+      },
+      "also": [
+        {
+          "title": "Aruarian Dance",
+          "artist": "Nujabes",
+          "year": 2004
+        },
+        {
+          "title": "Time: The Donut of the Heart",
+          "artist": "J Dilla",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "emo-rap",
+      "name": "情绪说唱",
+      "en": "Emo Rap",
+      "branch": "另类与网络",
+      "branchEn": "Alternative & Internet",
+      "era": "2010s",
+      "origin": "美国洛杉矶 · 网络",
+      "bpm": "70–90",
+      "energy": 66,
+      "tagline": "把心碎接上失真吉他，在凌晨三点公放。",
+      "description": "2010 年代中期，SoundCloud 上的年轻人把 emo 与流行朋克的吉他采样、自动调音和说唱缝在一起。Lil Peep 唱药物与失恋，XXXTentacion 用崩溃的旋律记录抑郁，Juice WRLD 把心碎写成体育馆式副歌。他们只要真实到刺耳。",
+      "traits": [
+        "吉他采样",
+        "旋律演唱",
+        "抑郁主题",
+        "自动调音"
+      ],
+      "artists": [
+        "Lil Peep",
+        "Juice WRLD",
+        "XXXTentacion"
+      ],
+      "why": "情绪说唱拆掉了嘻哈“必须强硬”的面具：它让失真吉他、哭腔和服药后的麻木成为一整代人的共同语言，也把 SoundCloud 变成全球青年的情绪档案室。",
+      "track": {
+        "title": "Lucid Dreams",
+        "artist": "Juice WRLD",
+        "year": 2018,
+        "note": "Sting 的吉他动机被拉成慢拍的忧伤底色，Juice WRLD 用半唱半念的旋律反复咀嚼同一个名字，心碎被拖得很长。"
+      },
+      "also": [
+        {
+          "title": "Awful Things",
+          "artist": "Lil Peep feat. Lil Tracy",
+          "year": 2017
+        },
+        {
+          "title": "Sad!",
+          "artist": "XXXTentacion",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "experimental-hip-hop",
+      "name": "实验嘻哈",
+      "en": "Experimental Hip-Hop",
+      "branch": "另类与网络",
+      "branchEn": "Alternative & Internet",
+      "era": "2000s–2010s",
+      "origin": "美国 · 英国",
+      "bpm": "60–160",
+      "energy": 74,
+      "tagline": "把说唱拆开，再装成一台会尖叫的机器。",
+      "description": "Dälek 先把工业噪音与迷幻音墙塞进嘻哈；2010 年代，Death Grips 用硬核朋克的鼓、撕碎的采样和狂暴鼓点把说唱变成行为艺术。JPEGMAFIA 与 Danny Brown 又把噪音与电子故障推远，共识是：不让节拍和押韵待在舒服处。",
+      "traits": [
+        "工业噪音",
+        "电子故障",
+        "朋克攻击性",
+        "非常规结构"
+      ],
+      "artists": [
+        "Death Grips",
+        "JPEGMAFIA",
+        "Danny Brown"
+      ],
+      "why": "实验嘻哈是嘻哈的实验室与出气口：它把噪音、朋克和电子乐不安分的部分引进来，证明采样和押韵没有边界；今天任何听起来“不像说唱”的说唱，都从这里借过工具。",
+      "track": {
+        "title": "Guillotine (It Goes Yah)",
+        "artist": "Death Grips",
+        "year": 2011,
+        "note": "采样像坏掉的广播在尖叫，鼓点又重又干，MC Ride 用嘶哑的嗓音反复念诵死亡与加冕，整首歌像一场失控的街头布道。"
+      },
+      "also": [
+        {
+          "title": "1539 N. Calvert",
+          "artist": "JPEGMAFIA",
+          "year": 2018
+        },
+        {
+          "title": "Ain't It Funny",
+          "artist": "Danny Brown",
+          "year": 2016
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "Hyphy",
+      "en": "Hyphy",
+      "desc": "2000 年代中期湾区的派对说唱：蹦跳的合成器、碎拍与“go dumb”舞步，代表是 E-40。",
+      "track": "E-40 feat. Keak da Sneak — Tell Me When to Go (2006)"
+    },
+    {
+      "name": "Chopped and Screwed",
+      "en": "Chopped and Screwed",
+      "desc": "1990 年代休斯顿：把唱片降速、切碎、重复，做成黏稠迷幻的慢速说唱，后由 Swishahouse 推向主流。",
+      "track": "DJ Screw — June 27th (1996)"
+    },
+    {
+      "name": "恐怖核",
+      "en": "Horrorcore",
+      "desc": "把恐怖片与连环杀手写进说唱，氛围阴森；从孟菲斯地下传到 Gravediggaz 等团队，成了猎奇亚文化。",
+      "track": "Gravediggaz — Diary of a Madman (1994)"
+    },
+    {
+      "name": "福音说唱",
+      "en": "Gospel Rap",
+      "desc": "把教会福音、合唱与信仰见证放进嘻哈节拍，从八十年代街头传教做到 Kanye West 的福音热单。",
+      "track": "Kanye West — Jesus Walks (2004)"
+    },
+    {
+      "name": "Nerdcore",
+      "en": "Nerdcore",
+      "desc": "极客文化与说唱的交叉：漫画、编程与游戏成为韵脚，MC Frontalot 把它做成了网络亚文化。",
+      "track": "MC Frontalot — Nerdcore Rising (2005)"
+    },
+    {
+      "name": "Mumble Rap",
+      "en": "Mumble Rap",
+      "desc": "2010 年代中后期，旋律压过咬字，含混哼唱配上洗脑的 808，Lil Pump 与 Future 是代表。",
+      "track": "Lil Pump — Gucci Gang (2017)"
+    },
+    {
+      "name": "奇卡诺说唱",
+      "en": "Chicano Rap",
+      "desc": "墨西哥裔社区的说唱：西英双语混用，放克与拉丁节奏打底，代表有 Kid Frost、Cypress Hill。",
+      "track": "Cypress Hill — Insane in the Brain (1993)"
+    },
+    {
+      "name": "Boom Bap",
+      "en": "Boom Bap",
+      "desc": "以“boom-bap”命名的东岸节拍：沉重底鼓、采样切片与留白，从 Big Daddy Kane 延续至今。",
+      "track": "Big Daddy Kane — Ain't No Half-Steppin' (1988)"
+    }
+  ]
+}

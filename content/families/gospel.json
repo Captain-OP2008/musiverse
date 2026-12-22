@@ -1,0 +1,1156 @@
+{
+  "id": "gospel",
+  "name": "福音与圣乐",
+  "en": "GOSPEL & SACRED",
+  "epithet": "把信仰唱成可以触摸的光",
+  "tagline": "从种植园灵歌到体育场敬拜，福音把苦难、盼望与狂欢唱成同一种声音。",
+  "era": "1900s — 至今",
+  "origin": "美国非裔教会 · 全球",
+  "intro": "福音与圣乐是非洲裔美国人在教会里炼出的声音，也是全球基督徒共享的歌本。它从种植园的灵歌与帐篷复兴会的圣诗出发，在芝加哥的风琴与合唱里长成现代福音，又借摇滚、流行、嘻哈与雷鬼不断换装。无论语言与节奏怎样变化，领唱与回应的呼吸、从叹息到欢呼的转折，始终是它最核心的脉搏。",
+  "manifesto": "把眼泪唱成合唱，把明天交给歌声。",
+  "history": [
+    {
+      "year": "1800s–1900s",
+      "title": "灵歌、帐篷与圣诗",
+      "text": "被贩卖到美国南方的非洲人把故土的呼应唱法与英语圣诗揉在一起，在种植园与秘密聚会里唱出灵歌；歌词常借《约书亚记》与约旦河暗指逃亡与自由。十九世纪初的第二次大觉醒运动带来露天帐篷复兴会，白人循道宗与浸信会的圣诗借着形状音符歌本在乡间扩散，一八四四年出版的《神圣竖琴》让会众能围坐成方形、无伴奏地唱出四部开放和声。一八七一年，田纳西州菲斯克大学的 Fisk Jubilee Singers 为筹款巡演，把灵歌从田野与教堂带上音乐厅舞台，后来录下《Swing Low, Sweet Chariot》等唱片；同一时期，南方黑人教会与白人福音派各自积累的圣诗曲目，为二十世纪福音的爆发备好了旋律与歌词的公共粮仓。"
+    },
+    {
+      "year": "1930s–1950s",
+      "title": "多西与福音黄金时代",
+      "text": "一九三二年，芝加哥蓝调钢琴手 Thomas A. Dorsey 在妻儿相继离世后写下《Take My Hand, Precious Lord》，随后把蓝调节奏与爵士和声带进教会，在 Pilgrim Baptist Church 组建福音合唱团，被称为“福音音乐之父”。他与 Mahalia Jackson 把福音从礼拜赞美诗变成可单独聆听、录制与售卖的歌曲；一九四七年，Jackson 录下 W. Herbert Brewster 的《Move On Up a Little Higher》，据称卖出数百万张，成为首张全国畅销的黑人福音单曲。同期，Golden Gate Quartet、The Soul Stirrers 借电台与巡演扩大听众，Clara Ward 与 The Caravans 等女声团体也在剧场与唱片里站稳脚跟。"
+    },
+    {
+      "year": "1950s–1960s",
+      "title": "从教会走向世界",
+      "text": "五十年代起，福音培养的嗓音开始改写美国流行乐：The Soul Stirrers 的领唱 Sam Cooke 在 1957 年以《You Send Me》登上流行榜，Aretha Franklin 从底特律新伯特利浸信会走出，把福音的呼喊带进大西洋唱片；Mahalia Jackson 则在 1963 年华盛顿大游行前唱出《I Been ’Buked and I Been Scorned》，让灵歌成为民权运动的道德背景。一九六七年，Edwin Hawkins 把十八世纪圣诗《Oh Happy Day》改成带放克节奏的合唱，单曲在一九六九年冲进流行榜前五；一九七二年，Aretha Franklin 在洛杉矶新圣殿传道浸信会录下《Amazing Grace》现场专辑，与 James Cleveland 及南方加州社区合唱团把教堂的狂热封进唱片。"
+    },
+    {
+      "year": "1970s–1990s",
+      "title": "当代福音与嘻哈节拍",
+      "text": "七十年代，Andraé Crouch & The Disciples 把爵士和声、放克贝斯与合成器写进《Take Me Back》《My Tribute》，Walter Hawkins 与 Love Center Choir 用现场录音把礼拜的狂喜推向市场。八十年代，Fred Hammond 等把都市节奏与男声和声带进福音，与主流 R&B 同步换拍。一九九三年，Kirk Franklin & The Family 以《The Reason Why We Sing》让圣经故事与街头语言同台；一九九七年，他与 God's Property 合作的《Stomp》把说唱、鼓机与铜管采样焊在一起，宣告福音嘻哈登场。Yolanda Adams 与 Marvin Sapp 接续，把当代福音唱成流行语言。"
+    },
+    {
+      "year": "1990s–至今",
+      "title": "敬拜浪潮与全球福音",
+      "text": "九十年代起，Contemporary Christian Music 工业走向成熟：dc Talk 的《Jesus Freak》（1995）把另类摇滚带进基督教电台；同时，澳洲 Hillsong 的《Shout to the Lord》把敬拜歌曲做成全球教会通用的副歌。两千年后，流媒体让福音版图全球化：哥伦比亚的 Alex Campos、西语世界的 Marcos Witt 让西语敬拜传遍美洲，韩国的 Markers、J-US 与 Anointing 在青年特会里把韩语歌词唱成乐队编制，尼日利亚的 Sinach 在 2015 年唱出《Way Maker》，随后被 Michael W. Smith、Leeland 等翻唱。Kanye West 的《Jesus Is King》则让福音美学在 2019 年再次进入主流嘻哈视野。"
+    }
+  ],
+  "dna": {
+    "bpm": "60–140",
+    "energy": 78,
+    "groove": 84,
+    "acoustic": 58,
+    "experiment": 46,
+    "dance": 56
+  },
+  "instruments": [
+    "哈蒙德风琴",
+    "钢琴",
+    "福音合唱团",
+    "贝斯",
+    "爵士鼓",
+    "电吉他"
+  ],
+  "keywords": [
+    "领唱呼应",
+    "教堂风琴",
+    "合唱和声",
+    "信仰见证",
+    "跨界融合"
+  ],
+  "didYouKnow": "《Oh Happy Day》原本是十八世纪牧师 Philip Doddridge 写的圣诗，一九六七年被加州奥克兰的 Edwin Hawkins 改成带放克节奏的合唱；一九六九年单曲发行后冲上美国流行榜第四名，让一间教会青年诗班的声音传遍世界。",
+  "listenGuide": [
+    {
+      "title": "先听人声",
+      "text": "从 Mahalia Jackson 的《Move On Up a Little Higher》开始，听她如何把圣诗唱成带蓝调颤音的独白；再听 Aretha Franklin 的《Amazing Grace》，让风琴、合唱与领唱把你按进礼拜现场的长椅。"
+    },
+    {
+      "title": "再听脉络",
+      "text": "接着按四条支线走：灵歌与圣诗听根源，黄金时代福音听风琴与女声，摇滚与流行听信仰换上电吉他，最后到非洲、拉丁与韩国，听同一种祈祷长出不同口音。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "spirituals",
+      "name": "灵歌",
+      "en": "Spirituals",
+      "branch": "根源与传统",
+      "branchEn": "Roots & Tradition",
+      "era": "1700s–1900s",
+      "origin": "美国南方 · 非裔社群",
+      "bpm": "60–90",
+      "energy": 44,
+      "tagline": "没有乐器，被奴役者把自由唱进和声。",
+      "description": "灵歌诞生于美国南方的种植园与非裔教会，把非洲呼应唱法、五声音阶与英语圣诗揉成无伴奏合唱，歌词常借约旦河与摩西暗指逃亡和自由。一八七一年 Fisk Jubilee Singers 巡演把它带进音乐厅，二十世纪又成为福音、布鲁斯与爵士共同的源头。",
+      "traits": [
+        "无伴奏合唱",
+        "五声音阶",
+        "领唱呼应",
+        "双关歌词"
+      ],
+      "artists": [
+        "Fisk Jubilee Singers",
+        "Marian Anderson",
+        "Odetta"
+      ],
+      "why": "灵歌是美国黑人音乐的地基：在没有乐器与自由的年代，它把非洲的呼吸、圣诗的和声与求生的暗号藏进同一首歌，后来所有福音与灵魂乐都在这里找到源头。",
+      "track": {
+        "title": "Swing Low, Sweet Chariot",
+        "artist": "Fisk Jubilee Singers",
+        "year": 1909,
+        "note": "四个男声不带伴奏，领唱先翻过约旦河，其余三声像马车般接住；结尾渐弱，像被天使轻轻接走。"
+      },
+      "also": [
+        {
+          "title": "He's Got the Whole World in His Hands",
+          "artist": "Marian Anderson",
+          "year": 1952
+        },
+        {
+          "title": "Sometimes I Feel Like a Motherless Child",
+          "artist": "Odetta",
+          "year": 1960
+        }
+      ]
+    },
+    {
+      "id": "traditional-gospel",
+      "name": "传统福音",
+      "en": "Traditional Gospel",
+      "branch": "根源与传统",
+      "branchEn": "Roots & Tradition",
+      "era": "1920s–1960s",
+      "origin": "芝加哥 · 美国南方",
+      "bpm": "60–100",
+      "energy": 58,
+      "tagline": "风琴一踩，礼拜堂的慢火就烧起来了。",
+      "description": "传统福音在二三十年代的芝加哥成形，Thomas Dorsey 把蓝调与爵士和声带进教会，Mahalia Jackson 等歌手把它唱成唱片。它以哈蒙德风琴、钢琴、女声领唱与合唱对答为核心，比灵歌更器乐化，也更重礼拜现场的呼吸。",
+      "traits": [
+        "哈蒙德风琴",
+        "钢琴伴奏",
+        "女声领唱",
+        "合唱对答"
+      ],
+      "artists": [
+        "Mahalia Jackson",
+        "Rev. James Cleveland",
+        "Albertina Walker"
+      ],
+      "why": "传统福音把蓝调的忧伤与教会的狂喜装进风琴和钢琴，让信仰成为领唱者与合唱团的对话；没有它，后来的灵魂乐、R&B 与当代福音都少了那口最深的气。",
+      "track": {
+        "title": "Move On Up a Little Higher",
+        "artist": "Mahalia Jackson",
+        "year": 1947,
+        "note": "Mahalia Jackson 从低语一路推到高音，像沿楼梯走向天堂；风琴与钢琴只轻轻托底，把空间留给她的呼吸与停顿。"
+      },
+      "also": [
+        {
+          "title": "Take My Hand, Precious Lord",
+          "artist": "Mahalia Jackson",
+          "year": 1956
+        },
+        {
+          "title": "I Don't Feel Noways Tired",
+          "artist": "Rev. James Cleveland & The Salem Inspirational Choir",
+          "year": 1978
+        }
+      ]
+    },
+    {
+      "id": "gospel-quartet",
+      "name": "福音四重唱",
+      "en": "Gospel Quartet",
+      "branch": "根源与传统",
+      "branchEn": "Roots & Tradition",
+      "era": "1920s–1960s",
+      "origin": "美国南方 · 芝加哥",
+      "bpm": "70–140",
+      "energy": 68,
+      "tagline": "四条嗓子拧成一支铜管乐队。",
+      "description": "福音四重唱在二十年代南方教会与广播里成型，四个男声用口技模仿火车与号角。Golden Gate Quartet 把 jubilee 唱得轻快俏皮，The Soul Stirrers 在 Sam Cooke 加入后把领唱变成高音独白，后来的组合则把它带进迪斯科。",
+      "traits": [
+        "四声部和声",
+        "男高音领唱",
+        "低音吟唱",
+        "节奏口技"
+      ],
+      "artists": [
+        "The Soul Stirrers",
+        "Golden Gate Quartet",
+        "The Mighty Clouds of Joy"
+      ],
+      "why": "四重唱证明人声本身就是乐队：和声、低音与口技撑起教堂，戏剧性也交到领唱手里。Sam Cooke 从这里走向灵魂乐，后来的 R&B 男团都欠它一笔。",
+      "track": {
+        "title": "Touch the Hem of His Garment",
+        "artist": "The Soul Stirrers feat. Sam Cooke",
+        "year": 1956,
+        "note": "Sam Cooke 的领唱柔软得像在耳边恳求，三个和声声部在身后轻轻托举；没有炫技的高音，只有克制到发烫的信仰。"
+      },
+      "also": [
+        {
+          "title": "Golden Gate Gospel Train",
+          "artist": "Golden Gate Quartet",
+          "year": 1937
+        },
+        {
+          "title": "Mighty High",
+          "artist": "The Mighty Clouds of Joy",
+          "year": 1975
+        }
+      ]
+    },
+    {
+      "id": "gospel-choir",
+      "name": "福音合唱团",
+      "en": "Gospel Choir",
+      "branch": "根源与传统",
+      "branchEn": "Roots & Tradition",
+      "era": "1930s–至今",
+      "origin": "芝加哥 · 旧金山 · 美国",
+      "bpm": "70–150",
+      "energy": 82,
+      "tagline": "几十条嗓子一起开口，教堂的墙都在震。",
+      "description": "福音合唱团从三十年代芝加哥唱诗班长成独立门类，把几十位歌者的和声与领唱即兴叠成一体。Edwin Hawkins Singers 用《Oh Happy Day》把它送进流行榜，Richard Smallwood 与 Vision 用现场录音留下会众齐声的压迫感。",
+      "traits": [
+        "大型编制",
+        "领唱对答",
+        "厚重和声",
+        "现场录音"
+      ],
+      "artists": [
+        "Edwin Hawkins Singers",
+        "Richard Smallwood & Vision",
+        "Hezekiah Walker & The Love Fellowship Choir"
+      ],
+      "why": "合唱团把个人见证变成集体声浪：一人领唱，几十人接住，再大的悲伤也会被和声托起。它既是教会的主日音乐，也是流行乐里最直接、最不容置疑的“一起唱”。",
+      "track": {
+        "title": "Oh Happy Day",
+        "artist": "Edwin Hawkins Singers",
+        "year": 1968,
+        "note": "Dorothy Morrison 的领唱带着灵魂乐式呼喊，钢琴前奏弹出拉丁切分；四十多人的合唱一进来，整间教堂都亮了。"
+      },
+      "also": [
+        {
+          "title": "Total Praise",
+          "artist": "Richard Smallwood with Vision",
+          "year": 1996
+        },
+        {
+          "title": "I Need You to Survive",
+          "artist": "Hezekiah Walker & The Love Fellowship Choir",
+          "year": 2002
+        }
+      ]
+    },
+    {
+      "id": "sacred-harp",
+      "name": "神圣竖琴",
+      "en": "Sacred Harp",
+      "branch": "根源与传统",
+      "branchEn": "Roots & Tradition",
+      "era": "1844–至今",
+      "origin": "美国南方乡村",
+      "bpm": "60–100",
+      "energy": 50,
+      "tagline": "没有风琴，只有方形围坐与粗粝的四部和声。",
+      "description": "一八四四年在佐治亚出版的《The Sacred Harp》用方形、三角与菱形符头标记音高，让没受过训练的信徒也能唱出四部开放和声。歌者围成方形、面对面轮流领唱，无伴奏的声响粗粝洪亮；它比教堂圣诗更强调会众共同发声，也比福音更少个人炫技。",
+      "traits": [
+        "形状音符",
+        "无伴奏",
+        "方形围坐",
+        "开放和声"
+      ],
+      "artists": [
+        "Sacred Harp Singers at Liberty Church",
+        "Word of Mouth Chorus",
+        "The Alabama Sacred Harp Singers"
+      ],
+      "why": "神圣竖琴把“人人都是歌手”写进谱子：没有明星与管风琴，只有围坐的人互相听、互相顶住音高。它保存了南方古老的集体唱法，也让今天听见未被驯化的信仰之声。",
+      "track": {
+        "title": "Idumea",
+        "artist": "Sacred Harp Singers at Liberty Church",
+        "year": 2003,
+        "note": "领唱一开口，四部和声像松木梁一样架起来；高音尖利、低音浑厚，歌词唱着审判与复活，粗粝得像没有打磨过的石头。"
+      },
+      "also": [
+        {
+          "title": "Wondrous Love",
+          "artist": "Word of Mouth Chorus",
+          "year": 1979
+        },
+        {
+          "title": "Antioch",
+          "artist": "The Alabama Sacred Harp Singers",
+          "year": 1960
+        }
+      ]
+    },
+    {
+      "id": "hymn",
+      "name": "圣诗",
+      "en": "Hymn",
+      "branch": "根源与传统",
+      "branchEn": "Roots & Tradition",
+      "era": "1700s–至今",
+      "origin": "英国 · 美国",
+      "bpm": "60–90",
+      "energy": 38,
+      "tagline": "几百人同唱一首老调，时间忽然慢下来。",
+      "description": "圣诗是英语世界最公共的信仰歌本：从十八世纪以撒·华兹与卫斯理兄弟的赞美诗，到《Amazing Grace》《How Great Thou Art》这类跨宗派金曲，会众在管风琴或钢琴伴奏下齐唱四部旋律。它比灵歌与福音更庄重，却是后者取之不尽的曲调母库。",
+      "traits": [
+        "会众齐唱",
+        "管风琴",
+        "四部和声",
+        "庄重旋律"
+      ],
+      "artists": [
+        "Judy Collins",
+        "Elvis Presley",
+        "Tennessee Ernie Ford"
+      ],
+      "why": "圣诗是福音的公共母语：它把神学、诗与旋律编成普通人记得住的句子，让一代代人在婚丧与节日里同唱。没有这些老调，灵歌、福音与当代敬拜都会失去最深的根。",
+      "track": {
+        "title": "Amazing Grace",
+        "artist": "Judy Collins",
+        "year": 1970,
+        "note": "Judy Collins 几乎不用颤音，只让清亮的声音贴着旋律走；合唱与管弦乐缓缓铺开，把布道所里的老调唱成山谷回声。"
+      },
+      "also": [
+        {
+          "title": "How Great Thou Art",
+          "artist": "Elvis Presley",
+          "year": 1967
+        },
+        {
+          "title": "The Old Rugged Cross",
+          "artist": "Tennessee Ernie Ford",
+          "year": 1956
+        }
+      ]
+    },
+    {
+      "id": "golden-age-gospel",
+      "name": "黄金时代福音",
+      "en": "Golden Age Gospel",
+      "branch": "黑人福音与当代",
+      "branchEn": "Black Gospel & Contemporary",
+      "era": "1940s–1960s",
+      "origin": "芝加哥 · 底特律 · 费城",
+      "bpm": "65–130",
+      "energy": 68,
+      "tagline": "剧院、电台与百万唱片，福音有了自己的明星。",
+      "description": "二战后到六十年代，唱片工业把福音推向黄金时代：Mahalia Jackson、Clara Ward Singers 与 The Caravans 用女声领唱与风琴把礼拜唱进剧院，Savoy、Apollo 等厂牌把单曲卖到百万张。它比战前更精致、更明星化。",
+      "traits": [
+        "女声领唱",
+        "剧院巡演",
+        "钢琴风琴",
+        "合唱对答"
+      ],
+      "artists": [
+        "Mahalia Jackson",
+        "The Ward Singers",
+        "The Caravans"
+      ],
+      "why": "黄金时代让福音第一次拥有全国明星与百万唱片：女歌手用高音、假声与即兴把教堂的狂喜带上剧院，也证明黑人教会的声音能独立撑起唱片市场，不必等流行乐收编。",
+      "track": {
+        "title": "How I Got Over",
+        "artist": "Mahalia Jackson",
+        "year": 1951,
+        "note": "Mahalia 从低音起步，逐句往上攀，把“How I Got Over”唱成会众的胜利；风琴像整座教堂在呼吸。"
+      },
+      "also": [
+        {
+          "title": "Surely God Is Able",
+          "artist": "The Ward Singers",
+          "year": 1950
+        },
+        {
+          "title": "Mary Don't You Weep",
+          "artist": "The Caravans",
+          "year": 1958
+        }
+      ]
+    },
+    {
+      "id": "contemporary-gospel",
+      "name": "当代福音",
+      "en": "Contemporary Gospel",
+      "branch": "黑人福音与当代",
+      "branchEn": "Black Gospel & Contemporary",
+      "era": "1970s–至今",
+      "origin": "洛杉矶 · 芝加哥 · 底特律",
+      "bpm": "65–130",
+      "energy": 74,
+      "tagline": "合成器与现场合唱，把福音推向都市深夜。",
+      "description": "七十年代，Andraé Crouch 与 Walter Hawkins 把合成器、放克贝斯带进教会；九十年代后，Kirk Franklin 与 Marvin Sapp 让当代福音与 R&B 同步换拍。它保留现场领唱与合唱，却用都市化制作把福音唱成流行语言。",
+      "traits": [
+        "合成器",
+        "放克贝斯",
+        "现场领唱",
+        "都市制作"
+      ],
+      "artists": [
+        "Marvin Sapp",
+        "Tasha Cobbs Leonard",
+        "Donnie McClurkin"
+      ],
+      "why": "当代福音证明教会音乐不必远离流行：它把合成器、R&B 鼓机与嘻哈节奏请进圣所，却保留现场领唱和会众接唱的那口气，让信仰在都市与体育场里同样有说服力。",
+      "track": {
+        "title": "Never Would Have Made It",
+        "artist": "Marvin Sapp",
+        "year": 2007,
+        "note": "Marvin Sapp 念出失去与撑不下去的时刻，把副歌交给会众；没有复杂和弦，只有一句反复攀升的告白，越唱越像见证。"
+      },
+      "also": [
+        {
+          "title": "Break Every Chain",
+          "artist": "Tasha Cobbs Leonard",
+          "year": 2012
+        },
+        {
+          "title": "We Fall Down",
+          "artist": "Donnie McClurkin",
+          "year": 2000
+        }
+      ]
+    },
+    {
+      "id": "praise-worship",
+      "name": "赞美敬拜",
+      "en": "Praise & Worship",
+      "branch": "黑人福音与当代",
+      "branchEn": "Black Gospel & Contemporary",
+      "era": "1980s–至今",
+      "origin": "澳大利亚 · 美国 · 英国",
+      "bpm": "65–140",
+      "energy": 72,
+      "tagline": "把复杂神学收成一句副歌，让整座体育馆接唱。",
+      "description": "八十年代起，澳洲 Hillsong、美国 Integrity 与 Passion 把教会敬拜写成简单、可循环跟唱的现代歌曲：主歌铺陈、副歌抬高、桥段反复，让不会读谱的人也能加入。它强调会众参与而非表演，与领唱炫技的福音不同，它把话筒交给整个房间。",
+      "traits": [
+        "会众合唱",
+        "简单副歌",
+        "循环和弦",
+        "现场敬拜"
+      ],
+      "artists": [
+        "Chris Tomlin",
+        "Darlene Zschech",
+        "Hillsong UNITED"
+      ],
+      "why": "赞美敬拜让神学变成人人能唱的旋律：它不靠复杂转音，而用循环和弦与不断抬高的副歌，把陌生人变成合唱团。今天全球教会的主日歌单，大半都沿着它的写法展开。",
+      "track": {
+        "title": "How Great Is Our God",
+        "artist": "Chris Tomlin",
+        "year": 2004,
+        "note": "钢琴与木吉他铺开，副歌升调，全场像潮水漫上来；桥段反复的“How great is our God”，会众接管全场。"
+      },
+      "also": [
+        {
+          "title": "Shout to the Lord",
+          "artist": "Darlene Zschech",
+          "year": 1994
+        },
+        {
+          "title": "Oceans (Where Feet May Fail)",
+          "artist": "Hillsong UNITED",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "gospel-hip-hop",
+      "name": "福音嘻哈",
+      "en": "Gospel Hip-Hop",
+      "branch": "黑人福音与当代",
+      "branchEn": "Black Gospel & Contemporary",
+      "era": "1990s–至今",
+      "origin": "得克萨斯 · 美国",
+      "bpm": "80–140",
+      "energy": 84,
+      "tagline": "鼓机一响，圣经故事踩着街头拍子进场。",
+      "description": "九十年代，Kirk Franklin 把说唱、鼓机与合唱团放进一首歌，《Stomp》让福音嘻哈进入主流；Lecrae 把信仰写进 trap，Kanye West 的《Jesus Is King》在 2019 年带回流行中心。它用街头节奏说话，却保留福音宣告。",
+      "traits": [
+        "说唱念白",
+        "鼓机节拍",
+        "合唱采样",
+        "信仰宣告"
+      ],
+      "artists": [
+        "Kirk Franklin",
+        "Lecrae",
+        "Kanye West"
+      ],
+      "why": "福音嘻哈把讲道变成押韵、把见证变成街头叙事，让教会的声音进入嘻哈青年文化。它证明福音不必停在风琴后面，也可以踩着 808 与采样，在耳机里传讲信仰。",
+      "track": {
+        "title": "Stomp",
+        "artist": "God's Property & Kirk Franklin",
+        "year": 1997,
+        "note": "鼓机与铜管采样一落地，Nu Nation 合唱团立刻把副歌抬起来；说唱段落像讲道一样越念越急，最后变成一场教堂派对。"
+      },
+      "also": [
+        {
+          "title": "I'll Find You",
+          "artist": "Lecrae feat. Tori Kelly",
+          "year": 2017
+        },
+        {
+          "title": "Ultralight Beam",
+          "artist": "Kanye West",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "gospel-rnb",
+      "name": "福音 R&B",
+      "en": "Gospel R&B",
+      "branch": "黑人福音与当代",
+      "branchEn": "Black Gospel & Contemporary",
+      "era": "1980s–至今",
+      "origin": "底特律 · 洛杉矶",
+      "bpm": "60–105",
+      "energy": 58,
+      "tagline": "丝滑和声与慢板鼓机，把情歌的质感交给信仰。",
+      "description": "八十年代，Winans 家族把灵魂乐与 R&B 和声带进福音，Whitney Houston 让教会诗班与流行制作同台；2000 年，Mary Mary 用《Shackles (Praise You)》的鼓机冲上流行榜。它比传统福音更丝滑，却仍以信仰为核心。",
+      "traits": [
+        "丝滑和声",
+        "慢板鼓机",
+        "流行钩子",
+        "信仰情歌"
+      ],
+      "artists": [
+        "Mary Mary",
+        "Yolanda Adams",
+        "BeBe & CeCe Winans"
+      ],
+      "why": "福音 R&B 把教堂和声带到卧室耳机与深夜电台：它不靠喊叫，而用丝滑转音、鼓机和旋律钩子，把信仰唱成亲密的陪伴，也为后来的福音流行打开制作思路。",
+      "track": {
+        "title": "Shackles (Praise You)",
+        "artist": "Mary Mary",
+        "year": 2000,
+        "note": "鼓机与贝斯给出两步摇摆，Mary Mary 的和声像在耳边击掌；副歌反复唱“I'm free”，把见证唱成上口旋律。"
+      },
+      "also": [
+        {
+          "title": "I Love the Lord",
+          "artist": "Whitney Houston feat. The Georgia Mass Choir",
+          "year": 1996
+        },
+        {
+          "title": "Open My Heart",
+          "artist": "Yolanda Adams",
+          "year": 1999
+        }
+      ]
+    },
+    {
+      "id": "gospel-jazz",
+      "name": "福音爵士",
+      "en": "Gospel Jazz",
+      "branch": "黑人福音与当代",
+      "branchEn": "Black Gospel & Contemporary",
+      "era": "1940s–至今",
+      "origin": "纽约 · 芝加哥 · 新奥尔良",
+      "bpm": "60–130",
+      "energy": 55,
+      "tagline": "蓝调音阶一拐弯，圣歌走进了爵士俱乐部。",
+      "description": "从 Sister Rosetta Tharpe 的吉他福音、Duke Ellington 与 Mahalia Jackson 的《Come Sunday》，到 Kirk Whalum 的福音爵士，它把蓝调音阶与即兴带进圣歌，保留狂喜，用复杂和声走进音乐厅。",
+      "traits": [
+        "爵士即兴",
+        "蓝调音阶",
+        "铜管编制",
+        "摇摆律动"
+      ],
+      "artists": [
+        "Duke Ellington",
+        "Sister Rosetta Tharpe",
+        "Kirk Whalum"
+      ],
+      "why": "福音爵士是两种被压迫者音乐在都市夜里的相遇：福音给出狂喜与见证，爵士给出和声与即兴的自由。它让圣歌脱离歌词，在管乐与钢琴的对话里继续布道。",
+      "track": {
+        "title": "Come Sunday",
+        "artist": "Duke Ellington & Mahalia Jackson",
+        "year": 1958,
+        "note": "铜管先铺开暮色，Mahalia Jackson 的嗓音像从教堂后门走进来；没有急促的拍子，只有蓝调音阶里升起的安慰。"
+      },
+      "also": [
+        {
+          "title": "Up Above My Head I Hear Music in the Air",
+          "artist": "Sister Rosetta Tharpe & Marie Knight",
+          "year": 1948
+        },
+        {
+          "title": "Better Git It in Your Soul",
+          "artist": "Charles Mingus",
+          "year": 1959
+        }
+      ]
+    },
+    {
+      "id": "contemporary-christian",
+      "name": "当代基督教音乐",
+      "en": "CCM",
+      "branch": "摇滚与流行",
+      "branchEn": "Rock & Pop",
+      "era": "1970s–至今",
+      "origin": "美国 · 纳什维尔",
+      "bpm": "70–140",
+      "energy": 62,
+      "tagline": "嬉皮士的耶稣音乐，长成纳什维尔的信仰工业。",
+      "description": "六十年代末的“耶稣音乐”把民谣摇滚带进教会，七十年代末纳什维尔厂牌把它整理成当代基督教音乐工业。Amy Grant 以一九八二年的《El Shaddai》打破福音与流行的边界，此后的 CCM 长成全球最大的信仰流行市场；它更成人抒情，也更依赖电台与榜单。",
+      "traits": [
+        "信仰流行",
+        "成人抒情",
+        "纳什维尔制作",
+        "跨界电台"
+      ],
+      "artists": [
+        "Amy Grant",
+        "Michael W. Smith",
+        "MercyMe"
+      ],
+      "why": "CCM 把教会音乐从宗派赞美诗推进唱片工业：它用流行旋律、吉他与制作，让信仰进入主流电台和体育馆。全球敬拜音乐的商业规模与制作标准，多由它打下底稿。",
+      "track": {
+        "title": "El Shaddai",
+        "artist": "Amy Grant",
+        "year": 1982,
+        "note": "Amy Grant 用耳语的声线唱出希伯来神名，原声吉他与弦乐铺开；副歌靠旋律几次抬升，把古老圣名唱成电台里的祈祷。"
+      },
+      "also": [
+        {
+          "title": "Great Is the Lord",
+          "artist": "Michael W. Smith",
+          "year": 1983
+        },
+        {
+          "title": "I Can Only Imagine",
+          "artist": "MercyMe",
+          "year": 1999
+        }
+      ]
+    },
+    {
+      "id": "christian-rock",
+      "name": "基督摇滚",
+      "en": "Christian Rock",
+      "branch": "摇滚与流行",
+      "branchEn": "Rock & Pop",
+      "era": "1970s–至今",
+      "origin": "美国 · 澳大利亚",
+      "bpm": "80–160",
+      "energy": 80,
+      "tagline": "把失真踏板踩到底，让吉他替信仰呐喊。",
+      "description": "七十年代，Petra 把电吉他和摇滚鼓带进教会；九十年代，dc Talk 与 Jars of Clay 改写基督教榜，Switchfoot 在 2003 年跨入主流，Skillet 又加上更重的失真和体育场副歌。它比 CCM 更响，却仍把歌词留给信仰。",
+      "traits": [
+        "失真吉他",
+        "现场鼓组",
+        "信仰歌词",
+        "体育场副歌"
+      ],
+      "artists": [
+        "Switchfoot",
+        "Jars of Clay",
+        "Skillet"
+      ],
+      "why": "基督摇滚让教会音乐拥有电吉他的音量与青年的身体感：它不把信仰藏进钢琴，而让鼓、贝斯与失真追问怀疑、恩典与成长。没有它，基督教音乐的版图会小得多。",
+      "track": {
+        "title": "Meant to Live",
+        "artist": "Switchfoot",
+        "year": 2003,
+        "note": "Jon Foreman 的嗓音被吉他墙推着，鼓点像在跑一场长跑；副歌反复追问“我们难道只为这些而活”，唱成青春的不甘。"
+      },
+      "also": [
+        {
+          "title": "Flood",
+          "artist": "Jars of Clay",
+          "year": 1995
+        },
+        {
+          "title": "Monster",
+          "artist": "Skillet",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "christian-pop",
+      "name": "基督流行",
+      "en": "Christian Pop",
+      "branch": "摇滚与流行",
+      "branchEn": "Rock & Pop",
+      "era": "1980s–至今",
+      "origin": "美国 · 纳什维尔",
+      "bpm": "75–130",
+      "energy": 64,
+      "tagline": "把见证写进流行副歌，让电台替信仰扩音。",
+      "description": "基督流行把信仰写进电台友好的主歌—副歌结构：2000 年代 MercyMe 用现代流行摇滚把它推向百万销量，随后 for KING & COUNTRY 与 Lauren Daigle 又加上体育场鼓点。它比 CCM 更重榜单，歌词常从个人挣扎切入。",
+      "traits": [
+        "流行副歌",
+        "精致制作",
+        "电台友好",
+        "个人见证"
+      ],
+      "artists": [
+        "Casting Crowns",
+        "for KING & COUNTRY",
+        "Lauren Daigle"
+      ],
+      "why": "基督流行是信仰音乐与主流电台的翻译器：它把神学化成三分钟的个人故事，用光泽制作与上口副歌，让不熟悉教会的人听见恩典。它不够粗粝，却扩展福音边界。",
+      "track": {
+        "title": "Who Am I",
+        "artist": "Casting Crowns",
+        "year": 2003,
+        "note": "Mark Hall 用略带沙哑的嗓音数算自己的渺小，鼓与吉他到副歌才放开；那句“我是谁，你竟顾念我”唱得既谦卑又踏实。"
+      },
+      "also": [
+        {
+          "title": "Fix My Eyes",
+          "artist": "for KING & COUNTRY",
+          "year": 2014
+        },
+        {
+          "title": "Trust in You",
+          "artist": "Lauren Daigle",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "christian-metal",
+      "name": "基督金属",
+      "en": "Christian Metal",
+      "branch": "摇滚与流行",
+      "branchEn": "Rock & Pop",
+      "era": "1980s–至今",
+      "origin": "美国加州 · 佛罗里达",
+      "bpm": "100–180",
+      "energy": 94,
+      "tagline": "黄黑条纹、双吉他扫拨，把重金属带进教会。",
+      "description": "八十年代，Stryper 用黄黑条纹、双吉他扫拨和高音唱腔把重金属带进教会，被称白色金属；九十年代末起，Underoath 与 August Burns Red 转向金属核与后硬核，用嘶吼与 breakdown 表达信仰争战。它比基督摇滚更重更快，更少温柔。",
+      "traits": [
+        "双吉他扫拨",
+        "高音唱腔",
+        "金属核嘶吼",
+        "信仰争战"
+      ],
+      "artists": [
+        "Stryper",
+        "Underoath",
+        "August Burns Red"
+      ],
+      "why": "基督金属把重金属的愤怒、速度与戏剧性交给恩典与争战，让觉得教会音乐太软的青年找到自己的声音。它也在世俗金属版图里赢得尊重，证明信仰不只属于原声吉他。",
+      "track": {
+        "title": "To Hell with the Devil",
+        "artist": "Stryper",
+        "year": 1986,
+        "note": "双吉他像两把剑对扫，Michael Sweet 的高音从失真墙里冲上来；副歌却明亮，像把属灵争战唱成体育场圣歌。"
+      },
+      "also": [
+        {
+          "title": "Writing on the Walls",
+          "artist": "Underoath",
+          "year": 2006
+        },
+        {
+          "title": "White Washed",
+          "artist": "August Burns Red",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "christian-punk",
+      "name": "基督朋克",
+      "en": "Christian Punk",
+      "branch": "摇滚与流行",
+      "branchEn": "Rock & Pop",
+      "era": "1980s–2000s",
+      "origin": "南加州 · 美国",
+      "bpm": "110–180",
+      "energy": 88,
+      "tagline": "三分钟、三个和弦，把信仰唱成滑板场的汗。",
+      "description": "八十年代，硬核与滑板朋克场景里，基督徒乐队在车库和教会地下室演出；九十年代，Tooth & Nail 厂牌聚起 MxPx、Five Iron Frenzy 与 Relient K，把快节奏、青春烦恼和信仰写进流行朋克。它比基督摇滚更短促，满是汗水和合唱。",
+      "traits": [
+        "快速鼓点",
+        "失真和弦",
+        "青春合唱",
+        "滑板文化"
+      ],
+      "artists": [
+        "Relient K",
+        "MxPx",
+        "Five Iron Frenzy"
+      ],
+      "why": "基督朋克像教会音乐里的车库乐队：三个和弦、快速鼓点和想喊出来的嗓子，把信仰唱成青少年的日常。神圣与吵闹并不矛盾，另类青年在朋克现场找到归属。",
+      "track": {
+        "title": "Be My Escape",
+        "artist": "Relient K",
+        "year": 2004,
+        "note": "钢琴弹出焦躁前奏，鼓一进来变成流行朋克；Matt Thiessen 用鼻音少年嗓喊着想逃离自己，副歌却把出口指向信仰。"
+      },
+      "also": [
+        {
+          "title": "Punk Rawk Show",
+          "artist": "MxPx",
+          "year": 1995
+        },
+        {
+          "title": "Every New Day",
+          "artist": "Five Iron Frenzy",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "worship-pop",
+      "name": "敬拜流行",
+      "en": "Worship Pop",
+      "branch": "摇滚与流行",
+      "branchEn": "Rock & Pop",
+      "era": "2010s–至今",
+      "origin": "澳大利亚 · 美国",
+      "bpm": "70–130",
+      "energy": 76,
+      "tagline": "合成器与电子鼓，让敬拜听起来像流行单曲。",
+      "description": "2010 年代，Hillsong Young & Free 与 Elevation Worship 把合成器、电子鼓和大合唱带进敬拜；Cory Asbury 的《Reckless Love》在流媒体走红。它比赞美敬拜更重制作与氛围，也更明确地服务会众齐唱。",
+      "traits": [
+        "合成器铺底",
+        "电子鼓",
+        "大合唱",
+        "流行制作"
+      ],
+      "artists": [
+        "Cory Asbury",
+        "Hillsong Young & Free",
+        "Elevation Worship"
+      ],
+      "why": "敬拜流行用合成器、电子鼓与流行结构，让敬拜歌既能在万人体育馆齐唱，也能在耳机里循环。它把会众合唱送进流媒体时代，让敬拜不再只是教会内部的功能音乐。",
+      "track": {
+        "title": "Reckless Love",
+        "artist": "Cory Asbury",
+        "year": 2017,
+        "note": "钢琴与合成器围出安静，Cory Asbury 用沙哑嗓音唱出“鲁莽的爱”；副歌逐层加上鼓与和声，像整个房间站起来。"
+      },
+      "also": [
+        {
+          "title": "Wake",
+          "artist": "Hillsong Young & Free",
+          "year": 2013
+        },
+        {
+          "title": "Jireh",
+          "artist": "Elevation Worship & Maverick City Music",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "southern-gospel",
+      "name": "南方福音",
+      "en": "Southern Gospel",
+      "branch": "全球福音",
+      "branchEn": "Global Gospel",
+      "era": "1900s–至今",
+      "origin": "美国东南部 · 纳什维尔",
+      "bpm": "70–150",
+      "energy": 66,
+      "tagline": "钢琴与男声四重唱，唱出南方白人的天堂。",
+      "description": "南方福音从十九世纪末的帐篷复兴会与形状音符歌本里长出来，二十世纪由 Blackwood Brothers 与 Gaither 家族等做成四重唱和家庭合唱的产业。它保留乡村叙事、钢琴与男声和声，歌词常写天堂、母亲与悔改，与黑人福音的切分节奏形成对照。",
+      "traits": [
+        "男声四重唱",
+        "家庭合唱",
+        "乡村叙事",
+        "钢琴伴奏"
+      ],
+      "artists": [
+        "The Bill Gaither Trio",
+        "Gold City",
+        "The Statler Brothers"
+      ],
+      "why": "南方福音是白人福音的黄金时代：乡村叙事、四重唱和家庭和声走进礼堂与电视，让“天堂”与“母亲”成为共同记忆。它与黑人福音互为镜像，构成福音的两条根。",
+      "track": {
+        "title": "Because He Lives",
+        "artist": "The Bill Gaither Trio",
+        "year": 1971,
+        "note": "Bill Gaither 的钢琴与三人合唱铺开，副歌没有炫技高音，却靠一句“因为祂活着，我能面对明天”让礼堂松一口气。"
+      },
+      "also": [
+        {
+          "title": "Midnight Cry",
+          "artist": "Gold City",
+          "year": 1987
+        },
+        {
+          "title": "He Touched Me",
+          "artist": "Elvis Presley",
+          "year": 1972
+        }
+      ]
+    },
+    {
+      "id": "latin-gospel",
+      "name": "拉丁福音",
+      "en": "Latin Gospel",
+      "branch": "全球福音",
+      "branchEn": "Global Gospel",
+      "era": "1980s–至今",
+      "origin": "墨西哥 · 波多黎各 · 哥伦比亚",
+      "bpm": "70–140",
+      "energy": 70,
+      "tagline": "吉他、手鼓与西语合唱，唱热整个拉丁大陆。",
+      "description": "八十年代起，拉丁美洲的五旬节教会把摇滚乐队、手鼓与刮瓜带进敬拜；Marcos Witt 在九十年代用西语敬拜歌传遍大陆，Alex Campos 与 Juan Luis Guerra 又把民谣、巴恰塔与梅伦格融进信仰写作。它比英美敬拜更热情，也更适合会众齐唱。",
+      "traits": [
+        "西语敬拜",
+        "拉丁打击乐",
+        "吉他驱动",
+        "会众合唱"
+      ],
+      "artists": [
+        "Alex Campos",
+        "Marcos Witt",
+        "Juan Luis Guerra"
+      ],
+      "why": "拉丁福音让敬拜不再只讲英语：吉他、手鼓与拉丁旋律进入教会，让西语世界的信仰既能在体育馆齐唱，也能在家庭弹唱。本土化不是翻译歌词，而是换一套节奏与口音。",
+      "track": {
+        "title": "Al Taller del Maestro",
+        "artist": "Alex Campos",
+        "year": 2002,
+        "note": "木吉他拨出安静循环，Alex Campos 用沙哑嗓音唱出“在师傅的工作坊里”；副歌加上鼓与和声，像工坊被阳光填满。"
+      },
+      "also": [
+        {
+          "title": "Para Ti",
+          "artist": "Juan Luis Guerra 4.40",
+          "year": 2004
+        },
+        {
+          "title": "Temprano Yo Te Buscaré",
+          "artist": "Marcos Witt",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "african-gospel",
+      "name": "非洲福音",
+      "en": "African Gospel",
+      "branch": "全球福音",
+      "branchEn": "Global Gospel",
+      "era": "1980s–至今",
+      "origin": "尼日利亚 · 加纳 · 南非",
+      "bpm": "70–150",
+      "energy": 82,
+      "tagline": "本土语言加鼓机，非洲把赞美唱成全球出口。",
+      "description": "非洲福音把本土语言、highlife、Afrobeats 与五旬节敬拜传统结合：Sinach 与 Nathaniel Bassey、Joe Mettle 让赞美诗长出非洲的律动。Sinach 的《Way Maker》后来被全球教会翻唱，成为非洲福音的出口。",
+      "traits": [
+        "本土语言",
+        "鼓机律动",
+        "呼喊和声",
+        "会众齐唱"
+      ],
+      "artists": [
+        "Sinach",
+        "Nathaniel Bassey",
+        "Joe Mettle"
+      ],
+      "why": "非洲福音让敬拜听见非洲口音：不照搬英美模板，而把 highlife、Afrobeats 与本土语言放进教会。重心在移动，赞美正从拉各斯传向世界。",
+      "track": {
+        "title": "Way Maker",
+        "artist": "Sinach",
+        "year": 2015,
+        "note": "Sinach 在缓慢合成器与鼓点里反复唱出“Way Maker”，把宣告唱成累积；副歌和声抬高，像教会从等待走进确信。"
+      },
+      "also": [
+        {
+          "title": "Imela",
+          "artist": "Nathaniel Bassey feat. Enitan Adaba",
+          "year": 2012
+        },
+        {
+          "title": "Bo Noo Ni",
+          "artist": "Joe Mettle feat. Luigi Maclean",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "k-gospel",
+      "name": "韩语福音",
+      "en": "K-Gospel",
+      "branch": "全球福音",
+      "branchEn": "Global Gospel",
+      "era": "1980s–至今",
+      "origin": "韩国首尔",
+      "bpm": "65–135",
+      "energy": 68,
+      "tagline": "韩语歌词加乐队编制，把晨祷唱成青年特会。",
+      "description": "韩国教会在二十世纪后半叶迅速增长，大型教会诗班与八十年代本土 CCM 培养了庞大的敬拜市场；Markers、J-US 与 Anointing 把韩语歌词、乐队编制与诗班和声带进大学与青年特会。它比英美敬拜更重集体晨祷，也更明确地服务于教会。",
+      "traits": [
+        "韩语歌词",
+        "敬拜乐队",
+        "诗班和声",
+        "青年特会"
+      ],
+      "artists": [
+        "Markers",
+        "J-US",
+        "Anointing"
+      ],
+      "why": "K-Gospel 是韩国教会给敬拜的答案：它把乐队、诗班和声与韩语祈祷放进现场录音，让年轻人愿意在周四晚上回到教会，也让本土敬拜长成完整产业。",
+      "track": {
+        "title": "Like a Mountain Is the Lord (Live)",
+        "artist": "Markers",
+        "year": 2012,
+        "note": "电吉他与合成器在开阔的现场声场里铺开，会众齐唱像远处的山脊；副歌反复唱“主像山一样仍在原处”，把不安唱成笃定。"
+      },
+      "also": [
+        {
+          "title": "Psalm139",
+          "artist": "J-US",
+          "year": 2013
+        },
+        {
+          "title": "Only Jesus (Live)",
+          "artist": "Anointing",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "gospel-reggae",
+      "name": "福音雷鬼",
+      "en": "Gospel Reggae",
+      "branch": "全球福音",
+      "branchEn": "Global Gospel",
+      "era": "1990s–至今",
+      "origin": "牙买加 · 美国 · 加勒比",
+      "bpm": "65–100",
+      "energy": 66,
+      "tagline": "一降到底鼓配反拍吉他，把拉斯塔法里唱给基督。",
+      "description": "九十年代，牙买加歌手 Papa San 与 Stitchie 在信仰转折后转向福音，洛杉矶的 Christafari 则把雷鬼节奏带进教会青年营会。它保留一降到底鼓、反拍吉他、沉重贝斯，把歌词从“巴比伦”改成救赎与见证；比主流福音更松弛，也更直接地指向基督。",
+      "traits": [
+        "反拍吉他",
+        "雷鬼低音",
+        "一降到底鼓",
+        "信仰呼召"
+      ],
+      "artists": [
+        "Christafari",
+        "Papa San",
+        "Stitchie"
+      ],
+      "why": "福音雷鬼把节奏还给信仰：它不要求信徒放下舞步，而让雷鬼低音与反拍继续摇晃，把歌词换成救赎与见证。福音可以长在牙买加街头，而不只是被翻译成另一种口音。",
+      "track": {
+        "title": "Lord I Lift Your Name on High",
+        "artist": "Christafari",
+        "year": 1993,
+        "note": "铜管般的键盘与反拍吉他跳起来，Christafari 用带雷鬼口音的合唱把敬拜金曲唱成海滩篝火；贝斯一沉，身体跟着晃。"
+      },
+      "also": [
+        {
+          "title": "Victory",
+          "artist": "Papa San",
+          "year": 1999
+        },
+        {
+          "title": "Gospel Reggae",
+          "artist": "Stitchie",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "gospel-country",
+      "name": "福音乡村",
+      "en": "Gospel Country",
+      "branch": "全球福音",
+      "branchEn": "Global Gospel",
+      "era": "1920s–至今",
+      "origin": "美国阿巴拉契亚 · 纳什维尔",
+      "bpm": "65–120",
+      "energy": 50,
+      "tagline": "钢棒吉他、乡音与老圣诗，在尘土里等天亮。",
+      "description": "福音乡村从阿巴拉契亚的帐篷复兴与乡村电台里长出来：吉他、钢棒吉他、家庭和声讲悔改、天堂与母亲。Hank Williams 在一九四八年唱红《I Saw the Light》，Willie Nelson 用《Uncloudy Day》把酒吧与教堂缝在一起。",
+      "traits": [
+        "钢棒吉他",
+        "乡村和声",
+        "叙事歌词",
+        "福音复兴"
+      ],
+      "artists": [
+        "Hank Williams",
+        "Willie Nelson",
+        "Johnny Cash"
+      ],
+      "why": "福音乡村是教堂长椅与卡车收音机的声音：它用钢棒吉他、乡音与叙事歌，把悔改和天堂唱成听得懂的故事。福音不只在黑人教会的风琴里，也在阿巴拉契亚的帐篷里。",
+      "track": {
+        "title": "I Saw the Light",
+        "artist": "Hank Williams",
+        "year": 1948,
+        "note": "fiddle 与钢棒吉他拉出舞步，Hank Williams 用鼻音唱；他唱看见亮光、不再彷徨，快乐里带着悔改的轻松。"
+      },
+      "also": [
+        {
+          "title": "Uncloudy Day",
+          "artist": "Willie Nelson",
+          "year": 1976
+        },
+        {
+          "title": "The Man Comes Around",
+          "artist": "Johnny Cash",
+          "year": 2002
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "形状音符歌唱",
+      "en": "Shape-note Singing",
+      "desc": "用方形、三角与菱形符头标记音高的会众歌唱法；十九世纪南方歌本让它普及，无伴奏四部歌声粗粝洪亮。",
+      "track": "Sweet Prospect — Word of Mouth Chorus (1979)"
+    },
+    {
+      "name": "帐篷复兴",
+      "en": "Tent Revival",
+      "desc": "十九世纪末至二十世纪中叶美国南方的帆布大帐篷布道会；布道、哭泣与即兴合唱，是福音走向大众的露天温床。",
+      "track": "This Train — Sister Rosetta Tharpe (1939)"
+    },
+    {
+      "name": "耶稣音乐",
+      "en": "Jesus Music",
+      "desc": "六十年代末嬉皮运动里长出的基督徒民谣摇滚；Larry Norman 唱信仰，后来被归入 CCM。",
+      "track": "Why Should the Devil Have All the Good Music? — Larry Norman (1972)"
+    },
+    {
+      "name": "福音舞台剧",
+      "en": "Gospel Musical",
+      "desc": "把黑人教会礼拜与福音合唱搬上剧院舞台的音乐剧传统；七十至八十年代的百老汇与巡演剧场让它风行一时。",
+      "track": "How Shall I See You Through My Tears — Original Cast of The Gospel at Colonus (1988)"
+    },
+    {
+      "name": "圣诞颂歌",
+      "en": "Carols",
+      "desc": "把耶稣降生故事唱进圣诞节的颂歌传统；《Silent Night》等颂歌后来被黑人教会唱成灵歌与福音。",
+      "track": "Go Tell It on the Mountain — Mahalia Jackson (1962)"
+    },
+    {
+      "name": "黑人灵歌合唱",
+      "en": "Jubilee",
+      "desc": "1870 年代 Fisk Jubilee Singers 把灵歌改成四部和声，巡演欧美为学校筹款。",
+      "track": "Little David, Play on Yo' Harp — Fisk Jubilee Singers (1910)"
+    },
+    {
+      "name": "福音器乐",
+      "en": "Gospel Instrumental",
+      "desc": "去掉人声，让钢琴、风琴与萨克斯来布道的演奏传统；礼拜前奏、送行曲与爵士乐手的灵修专辑都属于它。",
+      "track": "Blessed Quietness — Cyrus Chestnut (1996)"
+    },
+    {
+      "name": "福音广播",
+      "en": "Gospel Radio",
+      "desc": "从 1920 年代孟菲斯的电台布道，到灵魂乐电台的福音时段，广播把教会的声音送进厨房与出租车。",
+      "track": "I Need You Now — Smokie Norful (2002)"
+    }
+  ]
+}

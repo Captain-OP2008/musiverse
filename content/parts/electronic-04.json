@@ -1,0 +1,1399 @@
+{
+  "family": "electronic",
+  "branches": [
+    {
+      "name": "欧陆与意大利",
+      "en": "Euro & Italo"
+    },
+    {
+      "name": "低音与未来",
+      "en": "Bass & Future"
+    },
+    {
+      "name": "迷幻出神",
+      "en": "Psytrance & Psychedelic"
+    },
+    {
+      "name": "芯片音乐与实验电子",
+      "en": "Chiptune & Experimental"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "italo-disco",
+      "name": "意大利迪斯科",
+      "en": "Italo Disco",
+      "branch": "欧陆与意大利",
+      "branchEn": "Euro & Italo",
+      "era": "1970s–1980s",
+      "origin": "意大利 · 慕尼黑",
+      "bpm": "110–130",
+      "energy": 72,
+      "tagline": "合成器与鼓机，把迪斯科唱成未来。",
+      "description": "1970 年代末，Giorgio Moroder 用合成器与鼓机做出《I Feel Love》，让迪斯科电子化；意大利 Kano、Gazebo 把合成器旋律、机器人声与欧陆流行曲调拼成 Italo Disco——它比美国迪斯科更冷更机械，却依然浪漫。",
+      "traits": [
+        "合成器旋律",
+        "鼓机节拍",
+        "机器人声",
+        "欧陆流行"
+      ],
+      "artists": [
+        "Giorgio Moroder",
+        "Kano",
+        "Gazebo"
+      ],
+      "why": "它把迪斯科从乐队手里交给合成器与鼓机，证明电子节拍可以既冷峻又浪漫；没有 Italo，就没有高能舞曲、欧陆舞曲与合成器流行的怀旧想象。",
+      "track": {
+        "title": "I Like Chopin",
+        "artist": "Gazebo",
+        "year": 1983,
+        "note": "钢琴动机在机械鼓点上回旋，弦乐像廉价却动人的欧洲电影配乐；听它如何用一段古典旋律，把冰冷的合成器唱成舞池金曲。"
+      },
+      "also": [
+        {
+          "title": "I'm Ready",
+          "artist": "Kano",
+          "year": 1980
+        },
+        {
+          "title": "Tarzan Boy",
+          "artist": "Baltimora",
+          "year": 1985
+        }
+      ]
+    },
+    {
+      "id": "eurodance",
+      "name": "欧陆舞曲",
+      "en": "Eurodance",
+      "branch": "欧陆与意大利",
+      "branchEn": "Euro & Italo",
+      "era": "1990s",
+      "origin": "德国 · 荷兰 · 比利时",
+      "bpm": "125–145",
+      "energy": 84,
+      "tagline": "高亢女声、说唱与廉价快乐，统治九十年代舞池。",
+      "description": "1990 年代初，欧洲制作室把高能舞曲的四四拍、嘻哈说唱与流行副歌塞进同一首歌：Snap!、2 Unlimited、Culture Beat 让女声飙高音、男声喊话，合成器铜管与钢琴齐鸣。它比浩室更流行、比流行更响，是九十年代俱乐部与电台的最大公约数。",
+      "traits": [
+        "四四拍",
+        "女声副歌",
+        "说唱段落",
+        "合成器铜管"
+      ],
+      "artists": [
+        "Snap!",
+        "Culture Beat",
+        "Haddaway"
+      ],
+      "why": "它是九十年代欧洲流行文化的最大公约数：把夜店能量压成三分钟副歌，让整个大陆跳同一支舞，也为后来的 Hands Up 与流行电子铺好旋律模板。",
+      "track": {
+        "title": "Rhythm Is a Dancer",
+        "artist": "Snap!",
+        "year": 1992,
+        "note": "说唱段落像引子，随后是 Turbo B 的停顿与高亢女声的爆发；听那段合成器贝斯如何把浩室的律动拧成更紧、更流行的发条。"
+      },
+      "also": [
+        {
+          "title": "Mr. Vain",
+          "artist": "Culture Beat",
+          "year": 1993
+        },
+        {
+          "title": "What Is Love",
+          "artist": "Haddaway",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "eurobeat",
+      "name": "欧陆节拍",
+      "en": "Eurobeat",
+      "branch": "欧陆与意大利",
+      "branchEn": "Euro & Italo",
+      "era": "1980s–1990s",
+      "origin": "意大利 · 东京",
+      "bpm": "150–165",
+      "energy": 90,
+      "tagline": "油门到底的意大利舞曲，在东京变成飞车音速。",
+      "description": "1980 年代末，意大利厂牌把 Italo Disco 提速到 150 BPM 以上，叠上高亢男声与合成器铜管，做成 Eurobeat。它在日本经《Super Eurobeat》与 Para Para 走红，又借《头文字 D》成为一代人的速度记忆。",
+      "traits": [
+        "高速四四拍",
+        "合成器铜管",
+        "高亢男声",
+        "急速合成器"
+      ],
+      "artists": [
+        "Dave Rodgers",
+        "Max Coveri",
+        "Niko"
+      ],
+      "why": "它把 Italo 的浪漫推到最快档，用直白的鼓点与旋律制造肾上腺素；又在日本扎根成独特的唱片与舞蹈亚文化，让意大利舞曲在东京获得第二次生命。",
+      "track": {
+        "title": "Running in the 90s",
+        "artist": "Max Coveri",
+        "year": 1998,
+        "note": "引擎鼓点一响，合成器铜管与合唱层层冲上来；听它如何在 160 BPM 里把 Eurobeat 副歌拧成踩死油门的冲刺感。"
+      },
+      "also": [
+        {
+          "title": "Deja Vu",
+          "artist": "Dave Rodgers",
+          "year": 1999
+        },
+        {
+          "title": "Night of Fire",
+          "artist": "Niko",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "hi-nrg",
+      "name": "高能舞曲",
+      "en": "Hi-NRG",
+      "branch": "欧陆与意大利",
+      "branchEn": "Euro & Italo",
+      "era": "1970s–1980s",
+      "origin": "旧金山 · 伦敦",
+      "bpm": "125–140",
+      "energy": 82,
+      "tagline": "旧金山的同志舞池，用合成器把迪斯科推向高压。",
+      "description": "1970 年代末，旧金山的 Patrick Cowley 用合成器为 Sylvester 做重混，并以《Menergy》把迪斯科推成更快更硬的 Hi-NRG；传到英国后，Dead or Alive 等把高亢唱腔与机械脉冲做成舞池标配，直接预示了浩室。",
+      "traits": [
+        "高压四四拍",
+        "合成器脉冲",
+        "高亢唱腔",
+        "机械鼓机"
+      ],
+      "artists": [
+        "Sylvester",
+        "Patrick Cowley",
+        "Dead or Alive"
+      ],
+      "why": "它是迪斯科通向浩室的关键桥梁：把现场乐队换成合成器与鼓机，把原本地下的同志舞池文化推上主流榜，也第一次证明“高能量”本身可以成为一种音乐语言。",
+      "track": {
+        "title": "You Make Me Feel (Mighty Real)",
+        "artist": "Sylvester",
+        "year": 1978,
+        "note": "假声在四四拍上翻飞，合成器弦乐与放克贝斯轮番推高；它是 Hi-NRG 尚未命名时的原型：迪斯科的华丽还在，速度已经改写。"
+      },
+      "also": [
+        {
+          "title": "Menergy",
+          "artist": "Patrick Cowley",
+          "year": 1981
+        },
+        {
+          "title": "You Spin Me Round (Like a Record)",
+          "artist": "Dead or Alive",
+          "year": 1984
+        }
+      ]
+    },
+    {
+      "id": "hands-up",
+      "name": "举手舞曲",
+      "en": "Hands Up",
+      "branch": "欧陆与意大利",
+      "branchEn": "Euro & Italo",
+      "era": "2000s",
+      "origin": "德国 · 奥地利",
+      "bpm": "140–150",
+      "energy": 88,
+      "tagline": "副歌一来，整座舞池同时把手举过头顶。",
+      "description": "2000 年代，德国制作人把 Happy Hardcore 的硬底鼓留下来，去掉碎拍，配上甜美女声与明亮合成器主音；Cascada 与 Groove Coverage 把它做成 Hands Up，比 Eurodance 更硬更快，横扫欧洲派对与网络电台。",
+      "traits": [
+        "高速底鼓",
+        "甜美女声",
+        "钢琴副歌",
+        "明亮主音"
+      ],
+      "artists": [
+        "Cascada",
+        "Groove Coverage",
+        "ItaloBrothers"
+      ],
+      "why": "它把硬核的速度交给流行旋律，让看似廉价甜腻的配方在舞池里滴水不漏；既是 2000 年代欧洲青年的背景音，也是网络怀旧合辑里最易认出的那一下底鼓。",
+      "track": {
+        "title": "Everytime We Touch",
+        "artist": "Cascada",
+        "year": 2005,
+        "note": "钢琴与女声铺出抒情，随后 142 BPM 的硬底鼓与主音砸进来；听副歌前那次吸气，正是 Hands Up 经典的引爆点。"
+      },
+      "also": [
+        {
+          "title": "God Is a Girl",
+          "artist": "Groove Coverage",
+          "year": 2002
+        },
+        {
+          "title": "Stamp on the Ground",
+          "artist": "ItaloBrothers",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "bubblegum-dance",
+      "name": "泡泡糖舞曲",
+      "en": "Bubblegum Dance",
+      "branch": "欧陆与意大利",
+      "branchEn": "Euro & Italo",
+      "era": "1990s–2000s",
+      "origin": "丹麦 · 瑞典 · 荷兰",
+      "bpm": "130–145",
+      "energy": 80,
+      "tagline": "甜到发腻的儿歌旋律，专门骗你跳一整晚。",
+      "description": "1990 年代末，北欧制作人把 Eurodance 鼓点、卡通音效与儿歌合唱混在一起：Aqua 的《Barbie Girl》、Toy-Box 与 Vengaboys 建起塑料乐园。它幼稚、甜腻、闪亮，像彩色泡泡糖贴在世纪末电台里，却比严肃舞曲更让人过耳不忘。",
+      "traits": [
+        "儿歌合唱",
+        "卡通音效",
+        "甜美女声",
+        "跳跃鼓点"
+      ],
+      "artists": [
+        "Aqua",
+        "Toy-Box",
+        "Vengaboys"
+      ],
+      "why": "它不追求深刻，却把舞曲最原始的快乐做到极致：简单、闪亮、毫无羞耻。它记下了一个还相信“甜”可以理直气壮的年代，也让北欧流行逆袭全球。",
+      "track": {
+        "title": "Barbie Girl",
+        "artist": "Aqua",
+        "year": 1997,
+        "note": "玩具般的合成器与洋娃娃般的女声、搞怪说唱你来我往；听副歌如何在最俗气的和弦上，精准击中每个人的童年神经。"
+      },
+      "also": [
+        {
+          "title": "Tarzan & Jane",
+          "artist": "Toy-Box",
+          "year": 1998
+        },
+        {
+          "title": "Boom, Boom, Boom, Boom!!",
+          "artist": "Vengaboys",
+          "year": 1998
+        }
+      ]
+    },
+    {
+      "id": "freestyle",
+      "name": "自由风格",
+      "en": "Freestyle",
+      "branch": "欧陆与意大利",
+      "branchEn": "Euro & Italo",
+      "era": "1980s",
+      "origin": "纽约 · 迈阿密",
+      "bpm": "110–125",
+      "energy": 70,
+      "tagline": "拉丁青年在纽约街头，把电子节拍跳成心碎情歌。",
+      "description": "1980 年代初，纽约与迈阿密的拉丁裔制作人在鼓机上叠入合成器旋律与心碎女声：Shannon 的《Let the Music Play》定义了这种声音，Debbie Deb 等人把它变成 Freestyle。它比迪斯科快，比浩室早，用拉丁旋律唱出街头爱情。",
+      "traits": [
+        "拉丁旋律",
+        "鼓机节拍",
+        "心碎女声",
+        "合成器切分"
+      ],
+      "artists": [
+        "Shannon",
+        "Lisa Lisa & Cult Jam",
+        "Exposé"
+      ],
+      "why": "它是拉丁裔美国青年在电子节拍上写下的自传：把嘻哈鼓机、迪斯科旋律与拉丁情感缝在一起，证明舞曲不只属于俱乐部，也可以属于街角、卧室和初恋。",
+      "track": {
+        "title": "Let the Music Play",
+        "artist": "Shannon",
+        "year": 1983,
+        "note": "鼓机切分比迪斯科更硬更快，Shannon 的嗓音却带着不安与渴望；听合成器琶音如何在鼓点缝隙里闪烁，像深夜街灯掠过车窗。"
+      },
+      "also": [
+        {
+          "title": "I Wonder If I Take You Home",
+          "artist": "Lisa Lisa & Cult Jam",
+          "year": 1984
+        },
+        {
+          "title": "Come Go with Me",
+          "artist": "Exposé",
+          "year": 1987
+        }
+      ]
+    },
+    {
+      "id": "new-beat",
+      "name": "新节拍",
+      "en": "New Beat",
+      "branch": "欧陆与意大利",
+      "branchEn": "Euro & Italo",
+      "era": "1980s",
+      "origin": "比利时",
+      "bpm": "90–120",
+      "energy": 66,
+      "tagline": "比利时夜店把唱片放慢，酸性与黑暗一起发酵。",
+      "description": "1987 年前后，比利时 DJ 故意把 EBM 与 Acid House 唱片降速到 90—110 BPM，让贝斯更黏、鼓点更沉；Lords of Acid 与 Front 242 把它做成 New Beat，把冷浪潮的阴郁与锐舞的迷幻提前缝进俱乐部。",
+      "traits": [
+        "降速鼓点",
+        "酸性贝斯",
+        "阴冷合成器",
+        "采样拼贴"
+      ],
+      "artists": [
+        "Lords of Acid",
+        "Front 242",
+        "A Split-Second"
+      ],
+      "why": "它是一次歪打正着的发明：DJ 把唱片放慢，却意外发现更重的律动。把 EBM 的黑暗与酸浩室的迷幻提前缝在一起，是比利时给欧洲锐舞史留下的最凶序章。",
+      "track": {
+        "title": "I Sit on Acid",
+        "artist": "Lords of Acid",
+        "year": 1988,
+        "note": "缓慢沉重的鼓点配上粗野的酸性合成器，人声在性暗示与摇滚戏谑之间摇晃；听它如何用放慢的速度，制造出比酸浩室更脏的压迫感。"
+      },
+      "also": [
+        {
+          "title": "The Sound of C",
+          "artist": "Confetti's",
+          "year": 1988
+        },
+        {
+          "title": "Flesh",
+          "artist": "A Split-Second",
+          "year": 1986
+        }
+      ]
+    },
+    {
+      "id": "future-bass",
+      "name": "未来贝斯",
+      "en": "Future Bass",
+      "branch": "低音与未来",
+      "branchEn": "Bass & Future",
+      "era": "2010s",
+      "origin": "澳大利亚 · 北美 · 网络",
+      "bpm": "130–160",
+      "energy": 76,
+      "tagline": "切碎的人声与彩虹和弦，一按下去就炸成烟花。",
+      "description": "2010 年代初，Flume 与 San Holo 等人在网络发布用合成器和弦、人声切片与半速鼓点做成的舞曲：低频厚重，中高频却像彩虹一样散开。它把 Trap 的鼓与 EDM 的 drop 拆开重组，在 2010 年代中期长成体育场级的流行声响。",
+      "traits": [
+        "人声切片",
+        "合成器和弦",
+        "半速鼓点",
+        "膨胀副歌"
+      ],
+      "artists": [
+        "Flume",
+        "Louis The Child",
+        "San Holo"
+      ],
+      "why": "它用柔软的和弦与情绪化嗓音替换强烈的 Trap 外壳，让低音音乐可以公开地甜和伤感；它打通俱乐部、耳机与流行榜，定义了 2010 年代中期的网络听感。",
+      "track": {
+        "title": "Never Be Like You",
+        "artist": "Flume",
+        "year": 2016,
+        "note": "Kai 的嗓音悬在极简的合成器点阵上，随后低音与鼓一起下沉又炸开；听副歌里被拉扯、撕裂又拼回的人声，像一场响亮的烟花。"
+      },
+      "also": [
+        {
+          "title": "It's Strange",
+          "artist": "Louis The Child",
+          "year": 2015
+        },
+        {
+          "title": "Light",
+          "artist": "San Holo",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "edm-trap",
+      "name": "电子陷阱",
+      "en": "Trap (EDM)",
+      "branch": "低音与未来",
+      "branchEn": "Bass & Future",
+      "era": "2010s",
+      "origin": "亚特兰大 · 网络",
+      "bpm": "130–150",
+      "energy": 86,
+      "tagline": "808 低音炸响，南方陷阱变成节庆武器。",
+      "description": "2010 年代初，EDM 制作人从亚特兰大陷阱说唱里拆出 808 低音、三连音踩镲与阴冷钟声，再把 drop 变成合成器齐射；Baauer 与 RL Grime 把它做成 2012 年的网络爆款《Harlem Shake》，比嘻哈更响更碎。",
+      "traits": [
+        "808 低音",
+        "三连音踩镲",
+        "人声采样",
+        "重型下坠"
+      ],
+      "artists": [
+        "RL Grime",
+        "Baauer",
+        "Flosstradamus"
+      ],
+      "why": "它把南方说唱的 808 与节庆舞曲的爆炸力对接，让低音在停与炸之间制造最大落差；短暂改写了音乐节的 drop 语法，也把嘻哈推上电子舞台中央。",
+      "track": {
+        "title": "Harlem Shake",
+        "artist": "Baauer",
+        "year": 2012,
+        "note": "几句洋泾浜西班牙语吆喝后，808 低音与尖锐合成器突然同时下坠；听它如何用最简陋的呼应与留白，把舞池变成集体恶作剧。"
+      },
+      "also": [
+        {
+          "title": "Core",
+          "artist": "RL Grime",
+          "year": 2014
+        },
+        {
+          "title": "Get Low",
+          "artist": "Dillon Francis & DJ Snake",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "id": "hybrid-trap",
+      "name": "混合陷阱",
+      "en": "Hybrid Trap",
+      "branch": "低音与未来",
+      "branchEn": "Bass & Future",
+      "era": "2010s",
+      "origin": "北美 · 网络",
+      "bpm": "140–160",
+      "energy": 90,
+      "tagline": "陷阱鼓点撞上低音巨兽，drop 裂成两半。",
+      "description": "2010 年代中期，EDM Trap 与 Dubstep 在音乐节相遇，制作人把两者揉进同一段 drop：前半段是三连音踩镲与 808，下一秒就变成半速重拍与咆哮合成器。Boombox Cartel 与 NGHTMRE 让它成为低音音乐里最凶的一支。",
+      "traits": [
+        "陷阱鼓点",
+        "咆哮低音",
+        "半速重拍",
+        "骤变结构"
+      ],
+      "artists": [
+        "Boombox Cartel",
+        "NGHTMRE",
+        "G Jones"
+      ],
+      "why": "它拆掉 Trap 与 Dubstep 的墙：既能甩头，也能把人轰退；这种不断变形的 drop 成了北美低音音乐节最通用的兴奋剂。",
+      "track": {
+        "title": "Jefe",
+        "artist": "Boombox Cartel",
+        "year": 2017,
+        "note": "尖锐铜管采样先铺出 Trap 框架，drop 却被扭曲的巨兽低音整个吞掉；听它在两种节奏之间切换的那一拍，令人猝不及防。"
+      },
+      "also": [
+        {
+          "title": "GUD VIBRATIONS",
+          "artist": "NGHTMRE & SLANDER",
+          "year": 2016
+        },
+        {
+          "title": "In Your Head",
+          "artist": "G Jones",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "phonk",
+      "name": "冯克",
+      "en": "Phonk",
+      "branch": "低音与未来",
+      "branchEn": "Bass & Future",
+      "era": "2010s",
+      "origin": "孟菲斯 · 休斯顿 · 网络",
+      "bpm": "130–170",
+      "energy": 72,
+      "tagline": "孟菲斯磁带嘶嘶作响，穿过半个世界借尸还魂。",
+      "description": "SpaceGhostPurrp 用 Phonk 命名这种向九十年代孟菲斯说唱致敬的阴暗节拍；DJ Smokey 与 Soudiere 把 Three 6 Mafia 式的恐怖采样、降速与磁带噪声混在一起。它不快，却比多数舞曲更阴冷。",
+      "traits": [
+        "孟菲斯说唱",
+        "降速节拍",
+        "磁带噪声",
+        "阴冷采样"
+      ],
+      "artists": [
+        "SpaceGhostPurrp",
+        "DJ Smokey",
+        "Soudiere"
+      ],
+      "why": "它是网络时代对南方地下说唱的一次招魂：用低保真与降速搅活九十年代的恐怖感，十年后又意外长出 Drift Phonk 这个全球现象，让牛铃响遍短视频。",
+      "track": {
+        "title": "Bringing the Phonk",
+        "artist": "SpaceGhostPurrp",
+        "year": 2012,
+        "note": "缓慢的鼓点、阴森的采样与低语般的说唱叠成一片黑色雾气；它把孟菲斯磁带的脏与慢，变成一种新的网络亚文化暗号。"
+      },
+      "also": [
+        {
+          "title": "Serious Shit",
+          "artist": "Lil Ugly Mane",
+          "year": 2012
+        },
+        {
+          "title": "Resident Evil",
+          "artist": "DJ Smokey",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "drift-phonk",
+      "name": "漂移冯克",
+      "en": "Drift Phonk",
+      "branch": "低音与未来",
+      "branchEn": "Bass & Future",
+      "era": "2010s–2020s",
+      "origin": "俄罗斯 · 网络",
+      "bpm": "150–180",
+      "energy": 88,
+      "tagline": "失真牛铃一响，深夜山路只剩轮胎与火花。",
+      "description": "2010 年代末，俄罗斯制作人把 Phonk 提速到 160 BPM 上下，加上失真 808、牛铃与人声切片，做成 Drift Phonk。2021 年前后，DVRST 与 Kordhell 的作品借短视频与漂移赛车剪辑席卷全球，让它变成一代人的手机背景音。",
+      "traits": [
+        "失真牛铃",
+        "高速低音",
+        "人声切片",
+        "赛车氛围"
+      ],
+      "artists": [
+        "DVRST",
+        "Kordhell",
+        "Hensonn"
+      ],
+      "why": "俄罗斯青年把孟菲斯 Phonk 重新发明：更快、更脏、更直接。它证明一种几乎被遗忘的地方音乐，能在短视频时代被地球另一端的孩子改写成全球流行。",
+      "track": {
+        "title": "Close Eyes",
+        "artist": "DVRST",
+        "year": 2021,
+        "note": "诡异女声采样飘在高频牛铃之上，随后失真 808 像引擎一样压进来；听它如何用极简循环，在两分钟里把夜路飙车的紧张感拉满。"
+      },
+      "also": [
+        {
+          "title": "Murder in My Mind",
+          "artist": "Kordhell",
+          "year": 2022
+        },
+        {
+          "title": "Sahara",
+          "artist": "Hensonn",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "moombahton",
+      "name": "蒙巴顿",
+      "en": "Moombahton",
+      "branch": "低音与未来",
+      "branchEn": "Bass & Future",
+      "era": "2000s–2010s",
+      "origin": "华盛顿",
+      "bpm": "100–115",
+      "energy": 78,
+      "tagline": "把荷兰浩室降速十格，雷鬼顿的腰就活了。",
+      "description": "2009 年，DJ Dave Nada 把 Afrojack 的浩室降到 108 BPM，与雷鬼顿鼓点一拍即合，Moombahton 诞生。Dillon Francis 与 Munchi 把拉丁鼓点、贝斯与加勒比采样拼在一起，在 2010 年代初走红北美。",
+      "traits": [
+        "登波鼓点",
+        "中速律动",
+        "拉丁采样",
+        "电子贝斯"
+      ],
+      "artists": [
+        "Dave Nada",
+        "Munchi",
+        "Dillon Francis"
+      ],
+      "why": "它是一次漂亮的误打误撞：让北美电子舞曲认真俯身去听拉丁与加勒比的节奏，也为 2010 年代拉丁流行与电子音乐的全面合流提前踩下油门。",
+      "track": {
+        "title": "Masta Blasta",
+        "artist": "Dillon Francis",
+        "year": 2011,
+        "note": "雷鬼顿鼓点被接到荷兰浩室的失真贝斯上，中段突然安静再全速冲回；听它如何在 108 BPM 里同时装下拉丁摇摆与电子暴力。"
+      },
+      "also": [
+        {
+          "title": "Sandungueo",
+          "artist": "Munchi",
+          "year": 2010
+        },
+        {
+          "title": "Watch Out for This (Bumaye)",
+          "artist": "Major Lazer",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "moombahcore",
+      "name": "蒙巴核",
+      "en": "Moombahcore",
+      "branch": "低音与未来",
+      "branchEn": "Bass & Future",
+      "era": "2010s",
+      "origin": "美国 · 荷兰",
+      "bpm": "108–115",
+      "energy": 84,
+      "tagline": "蒙巴顿的骨架，装上 Dubstep 的獠牙。",
+      "description": "2010 年前后，Moombahton 的 108 BPM 鼓点被接上 Dubstep 的咆哮贝斯与失真主音，Munchi 等人称之为 Moombahcore；Skrillex 的《Bangarang》让它进入主流。它保留拉丁律动，却把中低频全部拧到失真。",
+      "traits": [
+        "登波鼓点",
+        "失真贝斯",
+        "咆哮主音",
+        "中速重击"
+      ],
+      "artists": [
+        "Dillon Francis",
+        "Skrillex",
+        "Pegboard Nerds"
+      ],
+      "why": "它是电音融合浪潮里最吵闹的混血儿：证明拉丁节奏可以承载最凶的 Dubstep 贝斯，也让 Moombahton 从海滩派对闯进北美最大的音乐节舞台。",
+      "track": {
+        "title": "Bangarang",
+        "artist": "Skrillex",
+        "year": 2011,
+        "note": "Sirah 喊出标题，铜管与登波鼓点先勾起舞步，drop 却立刻换成失控的咆哮合成器；听它在甜与凶之间横跳。"
+      },
+      "also": [
+        {
+          "title": "I.D.G.A.F.O.S.",
+          "artist": "Dillon Francis",
+          "year": 2011
+        },
+        {
+          "title": "Razor Sharp",
+          "artist": "Pegboard Nerds & Tristam",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "future-bounce",
+      "name": "未来弹跳",
+      "en": "Future Bounce",
+      "branch": "低音与未来",
+      "branchEn": "Bass & Future",
+      "era": "2010s",
+      "origin": "荷兰",
+      "bpm": "126–132",
+      "energy": 80,
+      "tagline": "荷兰人给浩室装上弹簧，每一拍都往上弹。",
+      "description": "2010 年代中期，Mike Williams、Brooks 与 Curbi 在弹跳贝斯上加入切分拨弦与上扬主音，做出 Future Bounce。它比 Big Room 轻巧、比 Future House 花哨，很快成为荷兰节庆浩室的主力。",
+      "traits": [
+        "弹跳贝斯",
+        "切分拨弦",
+        "短促滚奏",
+        "明亮主音"
+      ],
+      "artists": [
+        "Mike Williams",
+        "Brooks",
+        "Curbi"
+      ],
+      "why": "它把荷兰浩室传统的“弹”推到极致：不靠人声与宏大旋律，只靠贝斯与拨弦的弹性让身体离地；记录了 EDM 大潮退去前，制作人仍在节拍细节里死磕的那股劲。",
+      "track": {
+        "title": "Hoohah",
+        "artist": "Fox Stevenson & Curbi",
+        "year": 2015,
+        "note": "拨弦与短促人声像弹簧先压后放，弹跳贝斯托起整段 drop；听它如何在 128 BPM 里用最简单的起伏，偷走舞池的膝盖。"
+      },
+      "also": [
+        {
+          "title": "Sweet & Sour",
+          "artist": "Mike Williams",
+          "year": 2016
+        },
+        {
+          "title": "Triple Six",
+          "artist": "Curbi",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "goa-trance",
+      "name": "果阿出神",
+      "en": "Goa Trance",
+      "branch": "迷幻出神",
+      "branchEn": "Psytrance & Psychedelic",
+      "era": "1980s–1990s",
+      "origin": "印度果阿 · 伦敦 · 特拉维夫",
+      "bpm": "135–150",
+      "energy": 82,
+      "tagline": "果阿沙滩上，303 酸性旋律通向宇宙。",
+      "description": "1980 年代末，嬉皮士把 Acid House 带到果阿沙滩；制作人把 303 酸性低音、东方音阶与太空合成器叠在 140 BPM 上，Hallucinogen 的《LSD》与 Astral Projection 的《Mahadeva》让它走向世界。",
+      "traits": [
+        "酸性音序",
+        "东方音阶",
+        "太空合成器",
+        "层层推进"
+      ],
+      "artists": [
+        "Hallucinogen",
+        "Astral Projection",
+        "Man With No Name"
+      ],
+      "why": "它是锐舞年代最接近宗教体验的声音：把酸浩室的迷幻与东方神秘主义缝进上升的旋律线，为后来的 Psytrance 划定语法，也让世界听见果阿这个地名。",
+      "track": {
+        "title": "LSD",
+        "artist": "Hallucinogen",
+        "year": 1994,
+        "note": "念白采样后，303 酸性音序与琶音像漩涡展开；听它不用传统 drop，靠细节叠加，就把 140 BPM 推成漫长催眠。"
+      },
+      "also": [
+        {
+          "title": "Mahadeva",
+          "artist": "Astral Projection",
+          "year": 1995
+        },
+        {
+          "title": "Teleport",
+          "artist": "Man With No Name",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "psytrance",
+      "name": "迷幻出神",
+      "en": "Psytrance",
+      "branch": "迷幻出神",
+      "branchEn": "Psytrance & Psychedelic",
+      "era": "1990s",
+      "origin": "以色列 · 英国 · 德国",
+      "bpm": "138–148",
+      "energy": 88,
+      "tagline": "果阿离开沙滩，钻进机器与神经的更深迷宫。",
+      "description": "1990 年代中期，果阿的声音被带回录音室，留下更冷更精确的机器律动：滚动的十六分贝斯、扭曲酸性与尖锐的合成器扫频。Infected Mushroom、Astral Projection 与 X-Dream 把它从 Goa 的旋律性里拉出来，推向全球地下。",
+      "traits": [
+        "滚动贝斯线",
+        "酸性合成器",
+        "高速四四拍",
+        "迷幻音效"
+      ],
+      "artists": [
+        "Infected Mushroom",
+        "Astral Projection",
+        "X-Dream"
+      ],
+      "why": "它把 Goa 的灵性从海滩搬进机器：更硬、更快、更少怀旧，却同样追求自我消融；后来分化出 Full-On 与 Dark 等分支，成为迷幻舞曲的母语。",
+      "track": {
+        "title": "Psycho",
+        "artist": "Infected Mushroom",
+        "year": 1999,
+        "note": "扭曲的合成器主音像神经电流般乱窜，贝斯线在脚下永不松口；听它如何把 Goa 旋律拆成碎片，再拼成更疯狂偏执的机器。"
+      },
+      "also": [
+        {
+          "title": "Dancing Galaxy",
+          "artist": "Astral Projection",
+          "year": 1997
+        },
+        {
+          "title": "Radio",
+          "artist": "X-Dream",
+          "year": 1998
+        }
+      ]
+    },
+    {
+      "id": "full-on-psytrance",
+      "name": "全开迷幻出神",
+      "en": "Full-On Psytrance",
+      "branch": "迷幻出神",
+      "branchEn": "Psytrance & Psychedelic",
+      "era": "1990s–2000s",
+      "origin": "以色列 · 英国",
+      "bpm": "142–148",
+      "energy": 92,
+      "tagline": "把贝斯踩成弹簧，让主音带着整片人群起飞。",
+      "description": "1990 年代末，以色列制作人把 Psytrance 的阴冷抽象扭回明亮：滚动贝斯升级成弹跳合成，主音更花哨、旋律更直白，间奏只剩一记长长的上升音效，然后全速砸回。1200 Micrograms 与 Astrix 让它成为 2000 年代户外白天的标准配乐。",
+      "traits": [
+        "弹跳贝斯",
+        "花哨主音",
+        "长上升音效",
+        "阳光旋律"
+      ],
+      "artists": [
+        "Astrix",
+        "1200 Micrograms",
+        "G.M.S."
+      ],
+      "why": "它是迷幻舞曲家族里最外向的一支：不追求深夜的幽暗，而把迷幻变成白天的庆典。定义了 2000 年代户外派对的听觉记忆，也让以色列成为世界迷幻舞曲的中心。",
+      "track": {
+        "title": "Ayahuasca",
+        "artist": "1200 Micrograms",
+        "year": 2002,
+        "note": "萨满念白与笛声勾出仪式感，随后弹跳贝斯与多层主音全开；听 1200 Micrograms 如何把迷幻体验做成喧闹狂欢。"
+      },
+      "also": [
+        {
+          "title": "Sahara",
+          "artist": "Astrix",
+          "year": 2002
+        },
+        {
+          "title": "Juice",
+          "artist": "G.M.S.",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "forest-psytrance",
+      "name": "森林迷幻出神",
+      "en": "Forest Psytrance",
+      "branch": "迷幻出神",
+      "branchEn": "Psytrance & Psychedelic",
+      "era": "2000s",
+      "origin": "瑞典 · 丹麦",
+      "bpm": "145–155",
+      "energy": 86,
+      "tagline": "北欧针叶林深处，合成器学起了虫鸣与苔藓。",
+      "description": "2000 年代初，Derango 与 Ka-Sol 把 Psytrance 拖进北欧森林：速度在 148—155 BPM 之间，低音带有木质弹性，音效像潮湿树叶、昆虫与咯吱作响的树枝。Parvati Records 等厂牌与 Atriohm 让它自成一派。",
+      "traits": [
+        "木质低音",
+        "有机音效",
+        "细碎打击",
+        "幽暗氛围"
+      ],
+      "artists": [
+        "Derango",
+        "Ka-Sol",
+        "Atriohm"
+      ],
+      "why": "它把迷幻从外太空带回树林：让人听见自然被拆成粒子再重装的声音，也证明 Psytrance 不只能向上飞升，还能钻进土壤与树根之间。",
+      "track": {
+        "title": "Confusion Is Next",
+        "artist": "Derango",
+        "year": 2005,
+        "note": "鼓点像雨滴敲在枯叶上，低音与音效在左右声道来回爬行；听它用细碎而有机的声响织出一张网，让人分不清是旋律还是森林在呼吸。"
+      },
+      "also": [
+        {
+          "title": "Ukalen",
+          "artist": "Atriohm & Encephalopaticys",
+          "year": 2009
+        },
+        {
+          "title": "Skreno",
+          "artist": "Ka-Sol",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "dark-psytrance",
+      "name": "暗黑迷幻出神",
+      "en": "Dark Psytrance",
+      "branch": "迷幻出神",
+      "branchEn": "Psytrance & Psychedelic",
+      "era": "1990s–2000s",
+      "origin": "德国 · 俄罗斯",
+      "bpm": "150–180",
+      "energy": 90,
+      "tagline": "午夜最深处的频率，把迷幻拧成一场噩梦。",
+      "description": "1998 年，柏林的 Xenomorph 把恐怖电影采样、不协和音与高速鼓点塞进 Psytrance，画出 Dark Psy 的草图；俄罗斯的 Kindzadza 与 Psykovsky 又把速度推到 160 BPM 以上，旋律让位于扭曲噪音。",
+      "traits": [
+        "恐怖采样",
+        "不协和音",
+        "超高速鼓点",
+        "扭曲低音"
+      ],
+      "artists": [
+        "Xenomorph",
+        "Kindzadza",
+        "Psykovsky"
+      ],
+      "why": "它拒绝把迷幻包装成日出与微笑：把焦虑、恐惧与黑色幽默放进低频，逼你在舞池里直面不适。没有它，Psytrance 只是糖果；有了它，旅程才算完整。",
+      "track": {
+        "title": "Cassandra's Nightmare",
+        "artist": "Xenomorph",
+        "year": 1998,
+        "note": "诡异的弦乐与念白在耳边游荡，鼓点却毫不留情地向前碾压；听它如何把恐怖片的阴影装进高速迷幻框架，制造出最早的暗黑样本。"
+      },
+      "also": [
+        {
+          "title": "Sin Tron",
+          "artist": "Kindzadza",
+          "year": 2004
+        },
+        {
+          "title": "Inside the Sphere",
+          "artist": "Absolum",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "progressive-psytrance",
+      "name": "前卫迷幻出神",
+      "en": "Progressive Psytrance",
+      "branch": "迷幻出神",
+      "branchEn": "Psytrance & Psychedelic",
+      "era": "1990s–2000s",
+      "origin": "瑞典 · 以色列 · 瑞士",
+      "bpm": "130–140",
+      "energy": 74,
+      "tagline": "把迷幻放慢，让低音像心跳一样慢慢打磨。",
+      "description": "1990 年代末，瑞典人把 Progressive Trance 的耐心与 Goa 的迷幻混合：速度降到 132—140 BPM，贝斯圆润滚动，旋律让位给长线渐变。Ace Ventura 与 Liquid Soul 把它变得更旋律化，成为日出时分的声音。",
+      "traits": [
+        "滚动贝斯",
+        "长线渐变",
+        "克制旋律",
+        "日出氛围"
+      ],
+      "artists": [
+        "Atmos",
+        "Vibrasphere",
+        "Ace Ventura"
+      ],
+      "why": "它用十分钟慢慢拧动一个音色，让人不知不觉进入催眠；把 Psytrance 从刺激改写成耐力，也为 techno 乐迷搭了一座通往迷幻的桥。",
+      "track": {
+        "title": "Klein Aber Doctor",
+        "artist": "Atmos",
+        "year": 1999,
+        "note": "没有抢耳的主旋律，只有圆润贝斯、稀疏鼓点与缓慢浮现的氛围层；听它用几乎察觉不到的推进，在七分钟里把一间房变成另一间房。"
+      },
+      "also": [
+        {
+          "title": "Erosion",
+          "artist": "Vibrasphere",
+          "year": 2003
+        },
+        {
+          "title": "Presence",
+          "artist": "Ace Ventura",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "suomisaundi",
+      "name": "芬兰迷幻",
+      "en": "Suomisaundi",
+      "branch": "迷幻出神",
+      "branchEn": "Psytrance & Psychedelic",
+      "era": "1990s–2000s",
+      "origin": "芬兰 · 赫尔辛基",
+      "bpm": "135–150",
+      "energy": 72,
+      "tagline": "桑拿房里的迷幻：疯癫旋律、放克贝斯与冷笑话。",
+      "description": "1990 年代中期，芬兰赫尔辛基的制作人拒绝果阿与 Psytrance 的严肃神秘，把放克贝斯、迪斯科鼓点、爵士采样与卡通音效混进 140 BPM 上下的迷幻节拍；Texas Faggott 与 Squaremeat 把它做成 Suomisaundi。",
+      "traits": [
+        "放克贝斯",
+        "荒诞采样",
+        "跳脱结构",
+        "低保真质感"
+      ],
+      "artists": [
+        "Texas Faggott",
+        "Squaremeat",
+        "Puoskari"
+      ],
+      "why": "它是迷幻舞曲里最不正经的分支：用玩笑与放克拆掉迷幻的庄重，让舞池变成一群朋友在森林里胡闹的派对。它提醒我们，迷幻也可以通往一个冷笑话。",
+      "track": {
+        "title": "Piri Pintaan",
+        "artist": "Texas Faggott",
+        "year": 1999,
+        "note": "怪异采样、跳跃的放克贝斯与卡通合成器旋律挤在一段曲子里，你永远猜不到下一小节会拐向哪儿；听它把迷幻派对变成一场恶作剧。"
+      },
+      "also": [
+        {
+          "title": "Bombo",
+          "artist": "Puoskari",
+          "year": 2007
+        },
+        {
+          "title": "New York",
+          "artist": "Squaremeat",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "psybreaks",
+      "name": "迷幻碎拍",
+      "en": "Psybreaks",
+      "branch": "迷幻出神",
+      "branchEn": "Psytrance & Psychedelic",
+      "era": "2000s",
+      "origin": "英国",
+      "bpm": "130–140",
+      "energy": 78,
+      "tagline": "把四四拍踩碎，迷幻的酸线在碎拍缝隙里打转。",
+      "description": "2000 年代中期，Breakbeat 场景把 Psytrance 的酸性音序与迷幻音效嫁接在碎拍上；Hedflux 在 Broken Robot 旗下把 130—140 BPM 的变形贝斯与精确音色打磨成 Psybreaks，让每次 drop 都像神经重启。",
+      "traits": [
+        "碎拍节奏",
+        "酸性音效",
+        "变形贝斯",
+        "长线调制"
+      ],
+      "artists": [
+        "Hedflux",
+        "Neurodriver",
+        "Colombo"
+      ],
+      "why": "它证明迷幻不只属于四四拍：碎拍接过酸性合成器与长线推演，让舞池在失衡与平衡间摇晃；这套美学后来流进 glitch hop 与 neurohop。",
+      "track": {
+        "title": "Mindcell",
+        "artist": "Hedflux",
+        "year": 2010,
+        "note": "碎拍像被精心切割的玻璃，酸性合成器与变形贝斯从裂缝里钻进钻出；听它如何既不让你站稳，也不让你停下，把迷幻拆成一段段弹簧。"
+      },
+      "also": [
+        {
+          "title": "Sidewinder",
+          "artist": "Neurodriver",
+          "year": 2009
+        },
+        {
+          "title": "Bombafunk",
+          "artist": "Colombo",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "chiptune",
+      "name": "芯片音乐",
+      "en": "Chiptune",
+      "branch": "芯片音乐与实验电子",
+      "branchEn": "Chiptune & Experimental",
+      "era": "1980s–2000s",
+      "origin": "日本 · 北美 · 欧洲",
+      "bpm": "120–160",
+      "energy": 78,
+      "tagline": "红白机只有几个声道，却装得下一整个宇宙。",
+      "description": "1980 年代，红白机与 Game Boy 的声卡只有几个方波与噪声通道；Hirokazu Tanaka 与 Koji Kondo 在限制里写出一代人的旋律。1990 年代末，Anamanaguchi 与 Chipzel 改用老主机创作，把限制变成音色美学。",
+      "traits": [
+        "方波旋律",
+        "噪声鼓点",
+        "限制作曲",
+        "芯片音色"
+      ],
+      "artists": [
+        "Anamanaguchi",
+        "Chipzel",
+        "Bit Shifter"
+      ],
+      "why": "它把技术的贫瘠变成风格的富饶：只有几个声道，反而逼出最简洁抓耳的旋律。它既是游戏黄金年代的遗物，也是今天卧室音乐人与独立游戏配乐取之不尽的语法。",
+      "track": {
+        "title": "Blackout City",
+        "artist": "Anamanaguchi",
+        "year": 2009,
+        "note": "失真的方波吉他、快速鼓机与明亮芯片旋律一起冲出，像把游戏通关画面接上摇滚乐队；听它在极窄音色里叠出多么宽阔的青春感。"
+      },
+      "also": [
+        {
+          "title": "Courtesy",
+          "artist": "Chipzel",
+          "year": 2012
+        },
+        {
+          "title": "Reformat the Planet",
+          "artist": "Bit Shifter",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "bitpop",
+      "name": "比特流行",
+      "en": "Bitpop",
+      "branch": "芯片音乐与实验电子",
+      "branchEn": "Chiptune & Experimental",
+      "era": "2000s",
+      "origin": "瑞典 · 德国 · 日本",
+      "bpm": "120–150",
+      "energy": 70,
+      "tagline": "芯片音色不只打游戏，还要站上台唱流行歌。",
+      "description": "2000 年代，Slagsmålsklubben、Bodenständig 2000 与 YMCK 把 8-bit 芯片音色从游戏里拽出来，接上流行歌结构、女声与迪斯科；Bitpop 比纯 Chiptune 更靠近“歌”，是芯片音乐与流行文化握手的那一端。",
+      "traits": [
+        "芯片音色",
+        "流行结构",
+        "轻快旋律",
+        "复古合成器"
+      ],
+      "artists": [
+        "YMCK",
+        "Slagsmålsklubben",
+        "Bodenständig 2000"
+      ],
+      "why": "它让芯片音乐从“技术宅的怀旧”变成可以哼唱的流行歌：把限制音色当作配器而不是噱头，证明 8-bit 也能承载旋律、幽默与舞池，不只是通关音效。",
+      "track": {
+        "title": "Magical 8bit Tour",
+        "artist": "YMCK",
+        "year": 2004,
+        "note": "跳跃的芯片低音、快速鼓点与可爱女声在副歌撞个满怀，像红白机手柄打出的音乐游戏；听它把技术限制写成让人跟唱的流行旋律。"
+      },
+      "also": [
+        {
+          "title": "Snälla TV plz",
+          "artist": "Slagsmålsklubben",
+          "year": 2012
+        },
+        {
+          "title": "Flamingo",
+          "artist": "Kero Kero Bonito",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "nintendocore",
+      "name": "任天堂核",
+      "en": "Nintendocore",
+      "branch": "芯片音乐与实验电子",
+      "branchEn": "Chiptune & Experimental",
+      "era": "2000s",
+      "origin": "美国 · 加州 · 波士顿",
+      "bpm": "150–200",
+      "energy": 86,
+      "tagline": "任天堂的旋律穿过音箱，下一秒就是金属嘶吼。",
+      "description": "2000 年代初，Horse the Band 因主唱一句玩笑得名：把硬核嘶吼、金属吉他与红白机式合成器旋律塞进同一首歌。Powerglove 与 The Megas 把游戏音乐改写成速弹金属与芯片流行，Nintendocore 就此成了一场极客运动。",
+      "traits": [
+        "金属嘶吼",
+        "芯片旋律",
+        "急速鼓点",
+        "游戏采样"
+      ],
+      "artists": [
+        "Horse the Band",
+        "Powerglove",
+        "The Megas"
+      ],
+      "why": "它是游戏一代把童年手柄声与青春愤怒焊在一起的产物：粗糙、好笑、常常过火，却准确记录了一代人如何用金属与芯片同时表达怀旧和躁动，也为后来的游戏核开了门。",
+      "track": {
+        "title": "Cutsman",
+        "artist": "Horse the Band",
+        "year": 2003,
+        "note": "从芯片式前奏冲进嘶吼与失真吉他，副歌却突然落回红白机打 BOSS 的紧张旋律；听它如何在两分钟内点燃童年与硬核朋克。"
+      },
+      "also": [
+        {
+          "title": "Birdo",
+          "artist": "Horse the Band",
+          "year": 2005
+        },
+        {
+          "title": "Mario Minor",
+          "artist": "Powerglove",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "algorave",
+      "name": "算法锐舞",
+      "en": "Algorave",
+      "branch": "芯片音乐与实验电子",
+      "branchEn": "Chiptune & Experimental",
+      "era": "2010s",
+      "origin": "英国 · 谢菲尔德",
+      "bpm": "120–150",
+      "energy": 72,
+      "tagline": "台上没有吉他手，只有一行行代码在帮你蹦迪。",
+      "description": "2011 年，Alex McLean 与 Nick Collins 听着海盗电台的 Happy Hardcore，造出“Algorave”一词；2012 年首场同名活动在伦敦举行。舞客跟着算法实时生成的节拍跳舞，屏幕投影代码，开源工具让卧室程序员也能写锐舞。",
+      "traits": [
+        "实时算法",
+        "代码投影",
+        "开源工具",
+        "即兴锐舞"
+      ],
+      "artists": [
+        "Alex McLean",
+        "Nick Collins",
+        "Renick Bell"
+      ],
+      "why": "它把编程从幕后推到舞池中央：音乐既是演出，也是被公开阅读、随时修改的程序；让锐舞重新带上 DIY 与黑客精神，把“现场”从手指改写成逻辑与算法。",
+      "track": {
+        "title": "Trying to Control the Four Winds",
+        "artist": "Renick Bell",
+        "year": 2016,
+        "note": "细碎的打击、游走的合成器脉冲与收紧的低音，全是算法实时生成的节奏游戏；听它如何在俱乐部律动与实验室之间找到摇晃的路线。"
+      },
+      "also": [
+        {
+          "title": "32-bit Falcon",
+          "artist": "Kindohm",
+          "year": 2016
+        },
+        {
+          "title": "Sonic Code / I",
+          "artist": "Fahmi Mursyid",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "id": "live-coding",
+      "name": "现场编程",
+      "en": "Live Coding",
+      "branch": "芯片音乐与实验电子",
+      "branchEn": "Chiptune & Experimental",
+      "era": "2000s–2010s",
+      "origin": "英国 · 澳大利亚",
+      "bpm": "自由节拍",
+      "energy": 64,
+      "tagline": "把编辑器当乐器，把代码的每次修改当场演奏。",
+      "description": "2000 年代初，程序员开始把编写代码当作舞台表演：在观众面前实时修改并执行程序，让声音随每一行代码改变。2004 年成立的 TOPLAP 把它组织成运动，SuperCollider 与 Sonic Pi 等工具让实时编程成为可教学的实践。",
+      "traits": [
+        "实时编写",
+        "代码即乐器",
+        "开源工具",
+        "即兴表演"
+      ],
+      "artists": [
+        "Renick Bell",
+        "Alex McLean",
+        "Andrew Sorensen"
+      ],
+      "why": "它重新定义“演奏”：乐手不靠肌肉记忆，而在众目睽睽下思考、试错、改写规则，让理性的编程变成脆弱的现场艺术，也为非科班音乐人打开算法创作的大门。",
+      "track": {
+        "title": "Recognizing Conditioning",
+        "artist": "Renick Bell",
+        "year": 2018,
+        "note": "密集碎拍与难以预测的合成器脉冲随算法变形；Renick Bell 用自己写的代码即兴，让现场编程成为一场脑力舞蹈。"
+      },
+      "also": [
+        {
+          "title": "Sonic Code / II",
+          "artist": "Fahmi Mursyid",
+          "year": 2020
+        },
+        {
+          "title": "Live @ ICLC 2016 Algorave",
+          "artist": "Kindohm",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "modular-synth",
+      "name": "模块合成器",
+      "en": "Modular Synth",
+      "branch": "芯片音乐与实验电子",
+      "branchEn": "Chiptune & Experimental",
+      "era": "1960s–2010s",
+      "origin": "美国 · 德国",
+      "bpm": "60–130",
+      "energy": 56,
+      "tagline": "没有预设音色，只有一根根跳线连出的电流迷宫。",
+      "description": "1963 年起，Moog 与 Buchla 先后造出手工接线的模块合成器；Morton Subotnick 写下最早杰作。1995 年，Doepfer 推出 Eurorack 标准，2000 年代复兴，Caterina Barbieri 把它变成持续音流。",
+      "traits": [
+        "跳线连接",
+        "无预设音色",
+        "电流即兴",
+        "持续音流"
+      ],
+      "artists": [
+        "Morton Subotnick",
+        "Suzanne Ciani",
+        "Caterina Barbieri"
+      ],
+      "why": "它把声音的零件摊在桌面：没有预设，也没有撤销键，每次接错线都可能诞生新音色。它是电子音乐的考古现场，也是实验场，提醒我们机器仍可被重新发明。",
+      "track": {
+        "title": "Silver Apples of the Moon, Pt. 1",
+        "artist": "Morton Subotnick",
+        "year": 1967,
+        "note": "没有旋律与固定节拍，只有电压在模块间奔跑的滑动音高与脉冲；听最早为唱片而作的电子乐，如何用 Buchla 拼出未知世界。"
+      },
+      "also": [
+        {
+          "title": "Sinfonia to Cantata No. 29",
+          "artist": "Wendy Carlos",
+          "year": 1968
+        },
+        {
+          "title": "Scratches on the Readable Surface",
+          "artist": "Caterina Barbieri",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "musique-concrete",
+      "name": "具体音乐",
+      "en": "Musique Concrète",
+      "branch": "芯片音乐与实验电子",
+      "branchEn": "Chiptune & Experimental",
+      "era": "1940s–1950s",
+      "origin": "法国 · 巴黎",
+      "bpm": "自由节拍",
+      "energy": 38,
+      "tagline": "把火车、风与铁锅切碎，拼成没有音符的音乐。",
+      "description": "1948 年，法国工程师 Pierre Schaeffer 在巴黎录音室用蜡盘与磁带拼接火车与铁锅的声响，写出《火车练习曲》，并把这种用现成声音作曲的方式叫作“具体音乐”。他与 Pierre Henry 把噪音与乐音切碎、倒放、循环，预演了采样与拼贴的可能。",
+      "traits": [
+        "磁带剪辑",
+        "环境录音",
+        "声音拼贴",
+        "无固定节拍"
+      ],
+      "artists": [
+        "Pierre Schaeffer",
+        "Pierre Henry",
+        "Luc Ferrari"
+      ],
+      "why": "它宣布音乐不必由音符写成，任何声音都可以成为素材；把录音室变成乐器，把“听”变成创作，磁带音乐、工业、嘻哈采样与声音艺术都能追溯到巴黎那间小录音室。",
+      "track": {
+        "title": "Étude aux chemins de fer",
+        "artist": "Pierre Schaeffer",
+        "year": 1948,
+        "note": "只有火车头喷气、汽笛与铁轨撞击，却被剪成有节奏、有呼吸的段落；听它如何不靠一个音符，就让人听见速度、重量与出发前的心跳。"
+      },
+      "also": [
+        {
+          "title": "Psyché Rock",
+          "artist": "Pierre Henry",
+          "year": 1967
+        },
+        {
+          "title": "Presque rien n°1 (Lever du jour au bord de la mer)",
+          "artist": "Luc Ferrari",
+          "year": 1970
+        }
+      ]
+    },
+    {
+      "id": "noise",
+      "name": "噪音音乐",
+      "en": "Noise",
+      "branch": "芯片音乐与实验电子",
+      "branchEn": "Chiptune & Experimental",
+      "era": "1970s–1980s",
+      "origin": "伦敦 · 东京",
+      "bpm": "自由节拍",
+      "energy": 88,
+      "tagline": "没有旋律与节拍，只有音量、质感和你的心跳。",
+      "description": "1970 年代中期，Throbbing Gristle 用反馈与尖叫把工业推上舞台；1980 年 Whitehouse 用喊叫与失真开创 Power Electronics，Merzbow 则把噪音堆成密不透风的墙。旋律与节拍失效，只剩质感、音量与身体感受。",
+      "traits": [
+        "失真噪声",
+        "极端音量",
+        "非旋律",
+        "身体体验"
+      ],
+      "artists": [
+        "Merzbow",
+        "Throbbing Gristle",
+        "Whitehouse"
+      ],
+      "why": "它把被排除在“音乐”之外的声音全部收编，逼听众直面音量、质感与忍耐。它影响了后来所有实验电子、工业与噪音摇滚，也证明最粗糙的声音往往最接近身体的真实。",
+      "track": {
+        "title": "Woodpecker No. 1",
+        "artist": "Merzbow",
+        "year": 1996,
+        "note": "没有旋律与可跟的拍子，只有高频静电与沉重脉冲像气锤砸来；把音量调到你能承受的极限，听噪音如何不再是一种声音，而变成触觉。"
+      },
+      "also": [
+        {
+          "title": "Hamburger Lady",
+          "artist": "Throbbing Gristle",
+          "year": 1978
+        },
+        {
+          "title": "Why You Never Became a Dancer",
+          "artist": "Whitehouse",
+          "year": 2003
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1156 @@
+{
+  "id": "metal",
+  "name": "金属",
+  "en": "METAL",
+  "epithet": "失真与重击筑成的钢铁仪式",
+  "tagline": "当吉他失真到撕裂空气，金属把愤怒、恐惧与狂喜锻造成一场仪式。",
+  "era": "1960s — 至今",
+  "origin": "英国伯明翰 · 美国",
+  "intro": "从伯明翰工厂的轰鸣里，Black Sabbath 把布鲁斯放慢、压低、拧到失真，从此有了一种比摇滚更沉重、更凶狠的声音：吉他不再只是伴奏，而是压路机。半个多世纪里，金属不断分裂出更快、更黑、更复杂的支流，却始终共享同一个信念——音量即武器。",
+  "manifesto": "把音量开到最大，让失真成为信仰。",
+  "history": [
+    {
+      "year": "1968–1970",
+      "title": "伯明翰的轰鸣",
+      "text": "1968 年，伯明翰阿斯顿区的四个工厂青年把蓝调乐队 Earth 改名为 Black Sabbath：吉他手 Tony Iommi 在工伤中失去两指指尖，用自制指套并把琴弦调松，反而得到更暗沉厚重的音色。1970 年，同名首专与《Paranoid》接连问世，降调重复段、被称作“魔鬼音程”的三全音、缓慢鼓点与 Ozzy Osbourne 的哀嚎把布鲁斯压成全新的重量；贝斯手 Geezer Butler 写下黑魔法与末日意象，鼓手 Bill Ward 把爵士化的重拍嵌进编曲。此后厄运金属的迟缓、石人金属的迷幻与鞭挞金属的凶猛，乃至后来无数重型乐队的现场仪式，几乎都能从这两张唱片里找到起点。"
+    },
+    {
+      "year": "1970s–1980s",
+      "title": "新浪潮与鞭挞",
+      "text": "1979 年前后，英国乐评人 Geoff Barton 在《Sounds》上把 Iron Maiden、Saxon、Def Leppard 等酒吧乐队命名为“不列颠重金属新浪潮”：他们自资发单曲、靠杂志报道与酒吧巡演积攒听众，Iron Maiden 在 1981 年由 Bruce Dickinson 接任主唱，次年凭双吉他疾驰与高亢嗓音闯进体育馆。与此同时，1981 年成立于洛杉矶的 Metallica 在 1983 年推出《Kill 'Em All》，把新浪潮的旋律速度与硬核朋克的凶狠焊成鞭挞金属；Slayer、Megadeth 与 Anthrax 紧随其后，把地下俱乐部的冲撞变成一股全国性潮流。"
+    },
+    {
+      "year": "1990s",
+      "title": "极端与主流并进",
+      "text": "1990 年代初，佛罗里达的 Death、Morbid Angel 与 Deicide 用降调吉他、blast beat 和低吼把死亡金属推向技术极限；挪威奥斯陆的 Mayhem、Darkthrone 与 Emperor 则以颤音扫弦、尸脸和低保真录音制造冰冷的黑金属，1992 至 1993 年的教堂纵火与谋杀案让它登上报纸头版，也把地下圈子推向分裂。另一边，Metallica 请来 Bob Rock 制作的同名“黑专辑”在 1991 年登顶公告牌，Pantera 的《Vulgar Display of Power》把律动金属带进主流，重型音乐首次同时占据地下与排行榜。"
+    },
+    {
+      "year": "1990s–2000s",
+      "title": "新金属破圈",
+      "text": "1994 年，加州贝克斯菲尔德的 Korn 发行同名首专，七弦吉他的降调闷音、slap 贝斯与 Jonathan Davis 神经质的呜咽让《Blind》成为新金属宣言；Deftones、Limp Bizkit 与 Slipknot 很快跟上，把说唱、DJ 搓盘、采样与工装裤造型一并带进重型现场。2000 年，Linkin Park 的《Hybrid Theory》把 Mike Shinoda 的说唱、采样与 Chester Bennington 的清嗓副歌拼成全球畅销专辑，MTV 与 Ozzfest 把它推给整整一代少年，也让传统金属圈陷入持续数年的争论与自我审视。"
+    },
+    {
+      "year": "2010s–至今",
+      "title": "分裂与全球化",
+      "text": "进入 2010 年代，流媒体、YouTube 翻弹与 Bandcamp 把金属的制作和传播门槛压到最低，印尼、拉美与东欧的乐队不必等厂牌签约，就能把录音直接送到各大洲乐迷耳边，各地方言与民谣元素反哺出新的极端金属分支。Meshuggah 式复合节拍在 djent 与金属核里继续扩散，Deafheaven、Alcest 等把黑金属颤音接进自赏派，后金属则把泥浆与厄运用缓慢铺开的长曲推向音乐厅。与此同时，Metallica、Iron Maiden 等老牌乐队仍是 Wacken、Download、Hellfest 等欧洲音乐节的压轴，黑胶与现场仪式感在数字时代反而更显珍贵。"
+    }
+  ],
+  "dna": {
+    "bpm": "55–230",
+    "energy": 92,
+    "groove": 62,
+    "acoustic": 18,
+    "experiment": 72,
+    "dance": 35
+  },
+  "instruments": [
+    "失真电吉他",
+    "电贝斯",
+    "双踩鼓组",
+    "双吉他",
+    "管风琴与合成器",
+    "管弦乐"
+  ],
+  "keywords": [
+    "失真 Riff",
+    "双踩鼓点",
+    "嘶吼唱腔",
+    "力量和弦",
+    "黑暗史诗"
+  ],
+  "didYouKnow": "Black Sabbath 的 Tony Iommi 在工厂事故中失去了右手中指与无名指指尖。他用自制指尖套并把琴弦调松，反而造出了更沉重、更暗哑的吉他音色；这桩意外成了重金属音色的起点。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "先听《Paranoid》里那段警报般的四音重复段，感受鼓点如何推着副歌一路加速；别急着分辨流派，让身体先跟着点头，再回头找整张专辑。"
+    },
+    {
+      "title": "再听什么",
+      "text": "再往两端走：向下听 Electric Wizard 的泥泞与缓慢，向上听黑金属的冰冷极速，最后回到前卫金属，听一首歌如何被拆成好几个乐章。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "heavy-metal",
+      "name": "重金属",
+      "en": "Heavy Metal",
+      "branch": "传统与重金属",
+      "branchEn": "Traditional & Heavy",
+      "era": "1960s–1970s",
+      "origin": "英国伯明翰",
+      "bpm": "70–140",
+      "energy": 78,
+      "tagline": "把布鲁斯压重、拧响，重型音乐的创世纪。",
+      "description": "1960 年代末的英国，伯明翰的 Black Sabbath 把布鲁斯摇滚放慢、压低，用失真吉他与沉重鼓点造出全新的音量美学：吉他不再是伴奏，而是一堵会移动的墙。1970 年的《Paranoid》让“重金属”成为一种世界观，黑暗、神秘，却满是粗粝的原始生命力。",
+      "traits": [
+        "降调重复段",
+        "沉重鼓点",
+        "高亢嗓音",
+        "布鲁斯根源"
+      ],
+      "artists": [
+        "Black Sabbath",
+        "Led Zeppelin",
+        "Deep Purple"
+      ],
+      "why": "它把电吉他从伴奏乐器变成主角，确立了“重型”的听觉标准：更大音量、更低音区、更慢律动。此后所有金属分支，无论多快多黑，都从伯明翰人脚下出发。",
+      "track": {
+        "title": "Paranoid",
+        "artist": "Black Sabbath",
+        "year": 1970,
+        "note": "Tony Iommi 的四音 riff 像警报般循环，鼓点在副歌前骤然加速，主唱的哀嚎把年轻人的焦虑唱成了一首颂歌。"
+      },
+      "also": [
+        {
+          "title": "War Pigs",
+          "artist": "Black Sabbath",
+          "year": 1970
+        },
+        {
+          "title": "Highway Star",
+          "artist": "Deep Purple",
+          "year": 1972
+        }
+      ]
+    },
+    {
+      "id": "nwobhm",
+      "name": "不列颠重金属新浪潮",
+      "en": "NWOBHM",
+      "branch": "传统与重金属",
+      "branchEn": "Traditional & Heavy",
+      "era": "1970s–1980s",
+      "origin": "英国",
+      "bpm": "100–160",
+      "energy": 86,
+      "tagline": "英国工厂青年的反击，把金属重新拧到最大。",
+      "description": "1970 年代末，朋克占领英国电台，Iron Maiden 与 Saxon 却在酒吧里把重金属弹得更快、更亮。他们自费灌录单曲、借音乐杂志的报道集结，被乐评人称为“不列颠重金属新浪潮”。双吉他疾驰与工薪阶层的倔强，让金属在 1980 年代重回年轻人视野。",
+      "traits": [
+        "双吉他疾驰",
+        "高亢嗓音",
+        "工薪能量",
+        "地下单曲"
+      ],
+      "artists": [
+        "Iron Maiden",
+        "Saxon",
+        "Diamond Head"
+      ],
+      "why": "若没有这场新浪潮，金属在 1970 年代末就随前辈乐队退场冷却；它用 DIY 单曲和酒吧巡演重建群众基础，并把双吉他旋律与速度写进之后四十年金属语法。",
+      "track": {
+        "title": "Wheels of Steel",
+        "artist": "Saxon",
+        "year": 1980,
+        "note": "引擎轰鸣之后，Biff Byford 粗粝的嗓音和双吉他的疾驰一起冲出，副歌把公路与钢铁的意象唱成工薪阶层自己的史诗。"
+      },
+      "also": [
+        {
+          "title": "Iron Maiden",
+          "artist": "Iron Maiden",
+          "year": 1980
+        },
+        {
+          "title": "Am I Evil?",
+          "artist": "Diamond Head",
+          "year": 1980
+        }
+      ]
+    },
+    {
+      "id": "speed-metal",
+      "name": "速度金属",
+      "en": "Speed Metal",
+      "branch": "传统与重金属",
+      "branchEn": "Traditional & Heavy",
+      "era": "1970s–1980s",
+      "origin": "英国 · 美国",
+      "bpm": "160–250",
+      "energy": 94,
+      "tagline": "踩下油门不松脚，把重金属开成一列脱轨快车。",
+      "description": "1970 年代末，Motörhead 把摇滚乐踩到最快，Judas Priest 把双踩、高音和疾驰扫弦推到极限。加拿大的 Exciter 与美国地下乐队接过火把，把这种更快、更讲旋律的玩法叫作速度金属，它一头连着不列颠新浪潮，另一头通向鞭挞与力量金属。",
+      "traits": [
+        "疾速扫弦",
+        "连环双踩",
+        "高音嘶喊",
+        "紧凑编曲"
+      ],
+      "artists": [
+        "Judas Priest",
+        "Motörhead",
+        "Exciter"
+      ],
+      "why": "速度金属是重金属踩下的第一脚地板油：它把“快”变成一种可以独立成立的美学和技术标准，逼着鼓手、吉他手和主唱一起提速，也为鞭挞金属的爆发做好了准备。",
+      "track": {
+        "title": "Painkiller",
+        "artist": "Judas Priest",
+        "year": 1990,
+        "note": "Rob Halford 一声穿云高音之后，鼓手连珠炮般的双踩和吉他手的疾驰 riff 压上，中段独奏像车轮冒着火星。"
+      },
+      "also": [
+        {
+          "title": "Exciter",
+          "artist": "Judas Priest",
+          "year": 1978
+        },
+        {
+          "title": "Heavy Metal Maniac",
+          "artist": "Exciter",
+          "year": 1983
+        }
+      ]
+    },
+    {
+      "id": "glam-metal",
+      "name": "华丽金属",
+      "en": "Glam Metal",
+      "branch": "传统与重金属",
+      "branchEn": "Traditional & Heavy",
+      "era": "1980s",
+      "origin": "美国洛杉矶",
+      "bpm": "100–140",
+      "energy": 76,
+      "tagline": "眼线、喷发胶与抓耳副歌，一起占领 MTV。",
+      "description": "1980 年代初，洛杉矶的 Mötley Crüe、Ratt 与 Poison 把朋克的狂野、流行乐的副歌和好莱坞的浮夸混成一杯烈酒：浓妆、长发，加上吉他独奏与力量情歌。MTV 把它包装成视觉盛宴，直到 1991 年 Grunge 登场，派对戛然而止。",
+      "traits": [
+        "抓耳副歌",
+        "华丽吉他独奏",
+        "浓妆长发",
+        "力量情歌"
+      ],
+      "artists": [
+        "Mötley Crüe",
+        "Def Leppard",
+        "Poison"
+      ],
+      "why": "华丽金属让重金属在 1980 年代成为流行的主角：它把视觉、旋律和享乐主义推到顶点，招来“肤浅”的骂名，却让金属大举占领电台与体育馆。",
+      "track": {
+        "title": "Pour Some Sugar on Me",
+        "artist": "Def Leppard",
+        "year": 1987,
+        "note": "鼓点像糖浆一样黏在拍子上，层层叠叠的和声与吉他一起往副歌冲，甜得发腻却极其有效，是 MTV 黄金年代的标准配方。"
+      },
+      "also": [
+        {
+          "title": "Kickstart My Heart",
+          "artist": "Mötley Crüe",
+          "year": 1989
+        },
+        {
+          "title": "Round and Round",
+          "artist": "Ratt",
+          "year": 1984
+        }
+      ]
+    },
+    {
+      "id": "stoner-metal",
+      "name": "石人金属",
+      "en": "Stoner Metal",
+      "branch": "传统与重金属",
+      "branchEn": "Traditional & Heavy",
+      "era": "1990s–至今",
+      "origin": "美国加州",
+      "bpm": "60–100",
+      "energy": 55,
+      "tagline": "在加州沙漠的热浪里，让失真像烟雾一样打转。",
+      "description": "1990 年代初，棕榈沙漠的 Kyuss 把 Black Sabbath 的 riff 放进迷幻摇滚与朋克热浪：降调、fuzz 失真、松弛鼓点，像在沙漠公路上以六十英里滑行。后经 Sleep 与 Fu Manchu 传入欧洲，成了重金属最松弛迷幻的一支。",
+      "traits": [
+        "降调失真",
+        "律动重复段",
+        "迷幻即兴",
+        "沙漠热浪"
+      ],
+      "artists": [
+        "Kyuss",
+        "Sleep",
+        "Fu Manchu"
+      ],
+      "why": "石人金属把“重”从攻击性变成了律动与空间：它不急着砸碎你，而是让你在重复的 riff 里慢慢下沉，证明了金属也可以松弛、慵懒、带着迷幻的笑意。",
+      "track": {
+        "title": "Green Machine",
+        "artist": "Kyuss",
+        "year": 1992,
+        "note": "贝斯滚出一个油腻的动机，失真吉他贴着地面碾过来，John Garcia 的嗓音像被太阳晒裂，副歌滑音像轮胎打滑。"
+      },
+      "also": [
+        {
+          "title": "Dragonaut",
+          "artist": "Sleep",
+          "year": 1992
+        },
+        {
+          "title": "Space Lord",
+          "artist": "Monster Magnet",
+          "year": 1998
+        }
+      ]
+    },
+    {
+      "id": "symphonic-metal",
+      "name": "交响金属",
+      "en": "Symphonic Metal",
+      "branch": "传统与重金属",
+      "branchEn": "Traditional & Heavy",
+      "era": "1990s–至今",
+      "origin": "芬兰 · 荷兰 · 意大利",
+      "bpm": "90–180",
+      "energy": 78,
+      "tagline": "管弦乐、合唱团与歌剧女声，把金属变成电影。",
+      "description": "1990 年代中后期，芬兰的 Nightwish 与荷兰的 Within Temptation 让古典女高音站在失真吉他前，Epica 等乐队又把合唱团与电影配乐式铜管推到极致：它听来像原声带，却始终由重型鼓和金属 riff 支撑。",
+      "traits": [
+        "管弦乐铺底",
+        "合唱团",
+        "歌剧女声",
+        "电影感编曲"
+      ],
+      "artists": [
+        "Nightwish",
+        "Within Temptation",
+        "Therion"
+      ],
+      "why": "交响金属拆掉了古典乐与重金属的围墙：它让歌剧女声、管弦乐与合唱团在重型编曲里扮演主角，把金属的戏剧性推到电影配乐的规模，也吸引了从不听金属的听众。",
+      "track": {
+        "title": "Ghost Love Score",
+        "artist": "Nightwish",
+        "year": 2004,
+        "note": "从弦乐与长笛的独白开始，合唱团和失真吉他一层层涌入，Tarja 的美声在副歌升到云端，最后管弦乐把悲剧感推到顶点。"
+      },
+      "also": [
+        {
+          "title": "Ice Queen",
+          "artist": "Within Temptation",
+          "year": 2000
+        },
+        {
+          "title": "The Phantom Agony",
+          "artist": "Epica",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "id": "thrash-metal",
+      "name": "鞭挞金属",
+      "en": "Thrash Metal",
+      "branch": "极端金属",
+      "branchEn": "Extreme Metal",
+      "era": "1980s",
+      "origin": "美国加州",
+      "bpm": "150–230",
+      "energy": 95,
+      "tagline": "速度、精度与愤怒的正面冲撞。",
+      "description": "1980 年代初的洛杉矶与旧金山湾区，Metallica、Slayer、Megadeth 与 Anthrax 把英国新浪潮重金属的速度嫁接到硬核朋克的凶狠上。手掌闷音的扫弦、连环双踩和锋利的吉他独奏，让每首歌都像一场高速追猎，也把金属拉回地下俱乐部的冲撞现场。",
+      "traits": [
+        "手掌闷音",
+        "高速双踩",
+        "锋利独奏",
+        "社会批判"
+      ],
+      "artists": [
+        "Metallica",
+        "Slayer",
+        "Megadeth"
+      ],
+      "why": "鞭挞金属是金属乐的加速器：它证明了极端速度可以和精密编曲并存，把硬核朋克的怒火正式请进金属的谱系，也直接催生了后来的死亡金属与金属核。",
+      "track": {
+        "title": "Master of Puppets",
+        "artist": "Metallica",
+        "year": 1986,
+        "note": "开头的下行闷音 riff 像牵线木偶的关节咔咔作响，中段突然转入清亮旋律，再被层层加速的双吉他推回狂暴。"
+      },
+      "also": [
+        {
+          "title": "Raining Blood",
+          "artist": "Slayer",
+          "year": 1986
+        },
+        {
+          "title": "Peace Sells",
+          "artist": "Megadeth",
+          "year": 1986
+        }
+      ]
+    },
+    {
+      "id": "death-metal",
+      "name": "死亡金属",
+      "en": "Death Metal",
+      "branch": "极端金属",
+      "branchEn": "Extreme Metal",
+      "era": "1980s–1990s",
+      "origin": "美国佛罗里达",
+      "bpm": "160–260",
+      "energy": 97,
+      "tagline": "把死亡本身当作美学来解剖。",
+      "description": "1980 年代中期，佛罗里达的 Death 把鞭挞金属再推快一档：主唱改用低沉的喉音嘶吼，吉他把和弦降到极低，歌词直面色情、暴力与尸体等禁忌。Chuck Schuldiner 的乐队是这条路的命名者，也是最早把技术密度写进死亡金属的乐队。",
+      "traits": [
+        "水喉嘶吼",
+        "降调吉他",
+        "暴烈鼓点",
+        "技术化编曲"
+      ],
+      "artists": [
+        "Death",
+        "Morbid Angel",
+        "Deicide"
+      ],
+      "why": "死亡金属把极端性推到临界点，并以高密度的变拍、复调 riff 与高速鼓，把“难听”变成一种需要训练才能进入的复杂美学，后来极端金属都从这里取过火种。",
+      "track": {
+        "title": "Pull the Plug",
+        "artist": "Death",
+        "year": 1988,
+        "note": "Chuck Schuldiner 的嘶吼字字可辨，中段骤然的减速与旋律转折，已经预告了死亡金属后来的技术化方向。"
+      },
+      "also": [
+        {
+          "title": "Chapel of Ghouls",
+          "artist": "Morbid Angel",
+          "year": 1989
+        },
+        {
+          "title": "Hammer Smashed Face",
+          "artist": "Cannibal Corpse",
+          "year": 1992
+        }
+      ]
+    },
+    {
+      "id": "black-metal",
+      "name": "黑金属",
+      "en": "Black Metal",
+      "branch": "极端金属",
+      "branchEn": "Extreme Metal",
+      "era": "1980s–1990s",
+      "origin": "挪威",
+      "bpm": "90–220",
+      "energy": 93,
+      "tagline": "在寒冷、尸脸与火焰中召唤黑夜。",
+      "description": "1990 年代初，奥斯陆的地下圈把死亡金属的速度、冰冷刺骨的吉他重复段与反基督姿态结合。Mayhem、Darkthrone 与 Emperor 用低保真录音、高频黑嗓和尸脸妆容造出黑夜美学；随后的教堂纵火与谋杀案，更把它一夜推向公众视野。",
+      "traits": [
+        "高频黑嗓",
+        "尸脸妆容",
+        "低保真录音",
+        "颤音扫弦"
+      ],
+      "artists": [
+        "Mayhem",
+        "Darkthrone",
+        "Emperor"
+      ],
+      "why": "黑金属把金属从“重”推向“冷”与“邪”：它不靠音量压迫，而用粗糙录音与反复的颤音制造近乎宗教仪式的黑暗氛围，影响了整个极端金属与地下实验音乐。",
+      "track": {
+        "title": "Freezing Moon",
+        "artist": "Mayhem",
+        "year": 1994,
+        "note": "Euronymous 的颤音吉他像结冰的河面，Attila 忽而低语忽而尖啸，把死亡唱成了一场漫长而寒冷的仪式。"
+      },
+      "also": [
+        {
+          "title": "Transilvanian Hunger",
+          "artist": "Darkthrone",
+          "year": 1994
+        },
+        {
+          "title": "I Am the Black Wizards",
+          "artist": "Emperor",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "melodic-death-metal",
+      "name": "旋律死亡金属",
+      "en": "Melodic Death Metal",
+      "branch": "极端金属",
+      "branchEn": "Extreme Metal",
+      "era": "1990s",
+      "origin": "瑞典哥德堡 · 芬兰",
+      "bpm": "120–200",
+      "energy": 91,
+      "tagline": "死亡嘶吼配上双吉他旋律，是哥德堡的配方。",
+      "description": "1990 年代初，At the Gates 与 In Flames 把死亡嘶吼与双吉他旋律揉在一起：鼓点依旧凶狠，吉他却在嘶吼上方织出明亮的旋律线。《Slaughter of the Soul》定型后，Children of Bodom 又添进古典速弹。",
+      "traits": [
+        "旋律吉他对位",
+        "死亡嘶吼",
+        "抓耳副歌",
+        "北欧旋律"
+      ],
+      "artists": [
+        "At the Gates",
+        "In Flames",
+        "Dark Tranquillity"
+      ],
+      "why": "旋律死亡金属证明极端音乐可以既凶狠又优美：它把死亡金属的技术和力量金属的旋律感焊在一起，不但统治了北欧，还成为后来美国金属核最重要的吉他教材。",
+      "track": {
+        "title": "Blinded by Fear",
+        "artist": "At the Gates",
+        "year": 1995,
+        "note": "鼓点以鞭挞般的速度开道，两把吉他却在嘶吼之上抛出一条锋利又哀伤的旋律线；副歌处速度不减，记忆点却像钩子一样扎进来。"
+      },
+      "also": [
+        {
+          "title": "Only for the Weak",
+          "artist": "In Flames",
+          "year": 2000
+        },
+        {
+          "title": "Everytime I Die",
+          "artist": "Children of Bodom",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "id": "grindcore",
+      "name": "碾核",
+      "en": "Grindcore",
+      "branch": "极端金属",
+      "branchEn": "Extreme Metal",
+      "era": "1980s–至今",
+      "origin": "英国伯明翰",
+      "bpm": "180–300",
+      "energy": 98,
+      "tagline": "把硬核朋克与死亡金属碾成一秒钟的怒火。",
+      "description": "1980 年代中期，Napalm Death 把硬核的急怒、死亡金属的失真与 blast beat 塞进一两分钟短曲，只有一秒多的《You Suffer》像把朋克史按了快进。Carcass 则把歌词写成尸检报告，碾核成了极端音乐里最没有耐心的一支。",
+      "traits": [
+        "爆破节奏",
+        "极短曲长",
+        "降调失真",
+        "硬核怒火"
+      ],
+      "artists": [
+        "Napalm Death",
+        "Carcass",
+        "Terrorizer"
+      ],
+      "why": "碾核是硬核与金属最猛烈的一次碰撞：它把“更快、更短、更吵”推到极限，证明极端音乐可以像宣言一样直接，对后来的死亡金属、金属核与噪音场景影响深远。",
+      "track": {
+        "title": "Suffer the Children",
+        "artist": "Napalm Death",
+        "year": 1990,
+        "note": "重压 riff 慢下来像喘息，又骤然提速；Barney Greenway 的咆哮像在废墟里宣读判决书，碾核也能这样沉重。"
+      },
+      "also": [
+        {
+          "title": "You Suffer",
+          "artist": "Napalm Death",
+          "year": 1987
+        },
+        {
+          "title": "Incarnated Solvent Abuse",
+          "artist": "Carcass",
+          "year": 1991
+        }
+      ]
+    },
+    {
+      "id": "sludge-metal",
+      "name": "泥浆金属",
+      "en": "Sludge Metal",
+      "branch": "极端金属",
+      "branchEn": "Extreme Metal",
+      "era": "1980s–1990s",
+      "origin": "美国新奥尔良",
+      "bpm": "50–90",
+      "energy": 60,
+      "tagline": "新奥尔良的沼泽蒸汽，把痛苦熬成浓稠的失真。",
+      "description": "1980 年代末，Eyehategod 与 Crowbar 把硬核的绝望放慢，泡进 Black Sabbath 的泥浆：极慢的节拍、起渣的 fuzz、拖长的痛苦嘶吼，还有酒精与南方哥特的腐坏气息。它又搅进布鲁斯和南部摇滚，成了极端金属里最潮湿的一角。",
+      "traits": [
+        "泥泞失真",
+        "极慢节拍",
+        "痛苦嘶吼",
+        "南方沼泽"
+      ],
+      "artists": [
+        "Eyehategod",
+        "Crowbar",
+        "Down"
+      ],
+      "why": "泥浆金属把硬核的痛感与厄运的迟缓揉成一团解不开的泥：它不提供宣泄后的解脱，而是让人和演奏者一起陷进去，也成为后来后金属与石人厄运绕不开的源头。",
+      "track": {
+        "title": "Bury Me in Smoke",
+        "artist": "Down",
+        "year": 1995,
+        "note": "几乎凝固的 riff 上，Phil Anselmo 用沙哑嗓音念出南方葬礼般的画面；失真像沼泽雾气漫开，沉重里藏着迷幻。"
+      },
+      "also": [
+        {
+          "title": "My Name Is God (I Hate You)",
+          "artist": "Eyehategod",
+          "year": 1996
+        },
+        {
+          "title": "All I Had (I Gave)",
+          "artist": "Crowbar",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "power-metal",
+      "name": "力量金属",
+      "en": "Power Metal",
+      "branch": "力量、厄运与前卫",
+      "branchEn": "Power, Doom & Progressive",
+      "era": "1980s–1990s",
+      "origin": "德国与芬兰",
+      "bpm": "140–200",
+      "energy": 90,
+      "tagline": "双踩、高音与巨龙齐飞的英雄史诗。",
+      "description": "1980 年代中期，德国汉堡的 Helloween 用双吉他的高速旋律和童话般的史诗感奠定根基；1990 年代，芬兰的 Stratovarius 等乐队把它推向极致：双踩底鼓一路狂奔，主唱用歌剧式的高音唱龙、剑与远征，键盘与吉他轮流飙出华丽的旋律。",
+      "traits": [
+        "双踩疾驰",
+        "歌剧高音",
+        "双吉他旋律",
+        "奇幻史诗题材"
+      ],
+      "artists": [
+        "Helloween",
+        "Stratovarius",
+        "DragonForce"
+      ],
+      "why": "力量金属拒绝反讽与阴郁，把金属的能量全部押在旋律、速度与崇高感上。它证明了重金属可以像交响乐和奇幻小说一样明亮壮阔，也成了游戏与动漫配乐最爱的声音。",
+      "track": {
+        "title": "Through the Fire and Flames",
+        "artist": "DragonForce",
+        "year": 2006,
+        "note": "两把吉他以极限速度对飙旋律，ZP Theart 的高音一路顶到副歌，双踩鼓点不留缝隙，让空气吉他和游戏手柄同时过热。"
+      },
+      "also": [
+        {
+          "title": "Eagle Fly Free",
+          "artist": "Helloween",
+          "year": 1988
+        },
+        {
+          "title": "Black Diamond",
+          "artist": "Stratovarius",
+          "year": 1992
+        }
+      ]
+    },
+    {
+      "id": "neoclassical-metal",
+      "name": "新古典金属",
+      "en": "Neoclassical Metal",
+      "branch": "力量、厄运与前卫",
+      "branchEn": "Power, Doom & Progressive",
+      "era": "1980s–1990s",
+      "origin": "瑞典 · 美国",
+      "bpm": "100–180",
+      "energy": 88,
+      "tagline": "把巴赫与帕格尼尼装进失真吉他，飙到指尖冒烟。",
+      "description": "1980 年代，Yngwie Malmsteen 把巴赫与帕格尼尼的和声小调音阶、急速琶音搬上失真电吉他，《Rising Force》震动洛杉矶。Symphony X 与 Rhapsody 把这种古典炫技写进乐队编制，键盘与小提琴也加入对飙。",
+      "traits": [
+        "古典音阶",
+        "扫拨速弹",
+        "巴洛克和声",
+        "吉他炫技"
+      ],
+      "artists": [
+        "Yngwie Malmsteen",
+        "Symphony X",
+        "Randy Rhoads"
+      ],
+      "why": "新古典金属把古典音乐的作曲技法写进重金属基因：它让吉他手以帕格尼尼的标准要求自己，证明失真乐器同样能演奏科班级的和声与复调，影响了一代代金属吉他手。",
+      "track": {
+        "title": "Far Beyond the Sun",
+        "artist": "Yngwie Malmsteen's Rising Force",
+        "year": 1984,
+        "note": "开头的和弦像巴洛克管风琴，随后 Yngwie 的扫拨一路向上翻卷，每个音都干净到发亮，把炫技变成了真正的作曲。"
+      },
+      "also": [
+        {
+          "title": "Of Sins and Shadows",
+          "artist": "Symphony X",
+          "year": 1997
+        },
+        {
+          "title": "Black Star",
+          "artist": "Yngwie Malmsteen's Rising Force",
+          "year": 1984
+        }
+      ]
+    },
+    {
+      "id": "doom-metal",
+      "name": "厄运金属",
+      "en": "Doom Metal",
+      "branch": "力量、厄运与前卫",
+      "branchEn": "Power, Doom & Progressive",
+      "era": "1970s–2000s",
+      "origin": "英国与美国",
+      "bpm": "50–90",
+      "energy": 42,
+      "tagline": "把速度降到近乎静止，让沉重变成冥想。",
+      "description": "Black Sabbath 的慢板与阴郁早已埋下种子；1980 年代，美国的地下乐队把它慢慢整理成流派：每分钟六十拍上下的节奏、浓稠失真、拖长音符，像巨石缓缓滚过耳膜。后来 Electric Wizard 把石人摇滚与迷幻吸入其中，造出泥泞的现代厄运。",
+      "traits": [
+        "极慢速度",
+        "浓稠失真",
+        "长音拖曳",
+        "压抑氛围"
+      ],
+      "artists": [
+        "Black Sabbath",
+        "Saint Vitus",
+        "Electric Wizard"
+      ],
+      "why": "厄运金属是重金属的减速带，也是它的忧郁面：它把“重”从攻击性转成缓慢的、身体能感知的压迫，提醒人们金属不只属于肾上腺素，也关于时间、衰败与虚空。",
+      "track": {
+        "title": "Funeralopolis",
+        "artist": "Electric Wizard",
+        "year": 2000,
+        "note": "采样之后，fuzz 吉他像陷进泥沼，鼓点慢得几乎停滞；中段下沉的 riff 像地壳裂开，吞下迷幻与绝望。"
+      },
+      "also": [
+        {
+          "title": "Black Sabbath",
+          "artist": "Black Sabbath",
+          "year": 1970
+        },
+        {
+          "title": "Born Too Late",
+          "artist": "Saint Vitus",
+          "year": 1986
+        }
+      ]
+    },
+    {
+      "id": "progressive-metal",
+      "name": "前卫金属",
+      "en": "Progressive Metal",
+      "branch": "力量、厄运与前卫",
+      "branchEn": "Power, Doom & Progressive",
+      "era": "1980s–1990s",
+      "origin": "美国",
+      "bpm": "70–180",
+      "energy": 80,
+      "tagline": "把金属塞进变拍、长曲与概念专辑。",
+      "description": "1980 年代中后期，美国 Dream Theater 把前卫摇滚的多段式结构、频繁变拍的奇数拍和宏大的概念叙事搬进了金属，吉他与键盘像经验老到的爵士乐手般对答。1992 年《Images and Words》创下金唱片销量，让技术流首次大规模进入主流视野。",
+      "traits": [
+        "奇数拍",
+        "长篇组曲",
+        "器乐炫技",
+        "概念叙事"
+      ],
+      "artists": [
+        "Dream Theater",
+        "Queensrÿche",
+        "Fates Warning"
+      ],
+      "why": "前卫金属让重金属与古典作曲、爵士即兴正面对话，证明了电吉他和双踩鼓同样可以承载复杂结构与宏大命题；它培养出的乐手，后来成了现代金属技术标准的一部分。",
+      "track": {
+        "title": "Pull Me Under",
+        "artist": "Dream Theater",
+        "year": 1992,
+        "note": "开头清亮的吉他分解和弦迅速被推进感极强的鼓与 riff 吞没，中段在几个调性间反复折返，最后以悬而未决的渐强收尾。"
+      },
+      "also": [
+        {
+          "title": "Eyes of a Stranger",
+          "artist": "Queensrÿche",
+          "year": 1988
+        },
+        {
+          "title": "Lateralus",
+          "artist": "Tool",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "folk-metal",
+      "name": "民谣金属",
+      "en": "Folk Metal",
+      "branch": "力量、厄运与前卫",
+      "branchEn": "Power, Doom & Progressive",
+      "era": "1990s–2000s",
+      "origin": "北欧 · 西欧",
+      "bpm": "100–180",
+      "energy": 85,
+      "tagline": "手风琴、笛子与电吉他，在异教篝火旁一起狂舞。",
+      "description": "1990 年代初，英国的 Skyclad 把凯尔特小提琴和锡笛放进鞭挞金属，瑞典 Bathory 的维京时期也埋下种子。此后芬兰的 Ensiferum 与瑞士的 Eluveitie 让绞弦琴、哨笛与电吉他交锋，歌词唱着森林、啤酒与异教神话。",
+      "traits": [
+        "民谣乐器",
+        "异教神话",
+        "手风琴与笛",
+        "粗野合唱"
+      ],
+      "artists": [
+        "Eluveitie",
+        "Ensiferum",
+        "Korpiklaani"
+      ],
+      "why": "民谣金属把欧洲民间旋律从博物馆拽回舞池：手风琴与绞弦琴在失真吉他旁响起，地方传说与饮酒歌变成金属节上最热闹的合唱，“重”和“土”原来可以是一回事。",
+      "track": {
+        "title": "Inis Mona",
+        "artist": "Eluveitie",
+        "year": 2008,
+        "note": "传统手摇风琴奏出古老舞曲，死嗓与清亮的女声、扭曲的吉他和风笛交替上场，像一场把凯尔特集市搬进金属现场的狂欢。"
+      },
+      "also": [
+        {
+          "title": "Iron",
+          "artist": "Ensiferum",
+          "year": 2004
+        },
+        {
+          "title": "Jaktens Tid",
+          "artist": "Finntroll",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "djent",
+      "name": "Djent",
+      "en": "Djent",
+      "branch": "力量、厄运与前卫",
+      "branchEn": "Power, Doom & Progressive",
+      "era": "2000s–2010s",
+      "origin": "瑞典 · 美国 · 英国",
+      "bpm": "80–160",
+      "energy": 88,
+      "tagline": "闷音像机枪，拍号像迷宫，音色像抛光金属。",
+      "description": "2000 年代中期，Meshuggah 用八弦吉他和错位的复合节拍，把闷音 riff 磨成“djent”这个拟声词。2010 年前后，Periphery 与 Tesseract 把数学般的节奏、环境段落和旋律感拼在一起。它先在吉他论坛被命名，然后才有了专辑。",
+      "traits": [
+        "切分闷音",
+        "复合节拍",
+        "八弦吉他",
+        "精密制作"
+      ],
+      "artists": [
+        "Meshuggah",
+        "Periphery",
+        "Tesseract"
+      ],
+      "why": "Djent 是互联网时代由音色和论坛催生的金属运动：它把复合节拍的数学、音色洁癖与 DIY 精神结合，让技术流变成下载音色、上传翻弹就能参与的手艺。",
+      "track": {
+        "title": "Bleed",
+        "artist": "Meshuggah",
+        "year": 2008,
+        "note": "双踩像缝纫机一样连成一片，吉他的闷音却以完全不同的重音循环切割拍子；两套脉搏故意错位，听久了像被卷进齿轮。"
+      },
+      "also": [
+        {
+          "title": "Icarus Lives!",
+          "artist": "Periphery",
+          "year": 2010
+        },
+        {
+          "title": "CAFO",
+          "artist": "Animals as Leaders",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "industrial-metal",
+      "name": "工业金属",
+      "en": "Industrial Metal",
+      "branch": "现代与另类",
+      "branchEn": "Modern & Alternative",
+      "era": "1980s–1990s",
+      "origin": "英国 · 德国 · 美国",
+      "bpm": "90–140",
+      "energy": 86,
+      "tagline": "鼓机、采样与失真，把金属搬进冰冷的厂房。",
+      "description": "1980 年代后期，芝加哥的 Ministry 把合成器、采样与金属吉他搅成失控机器；Godflesh 用鼓机造出更空旷阴冷的版本。德国的 Rammstein 与美国的 Nine Inch Nails 把工业噪音、电子节拍与重型吉他结合，歌词写着权力与欲望。",
+      "traits": [
+        "机械节拍",
+        "失真合成器",
+        "采样拼贴",
+        "冰冷质感"
+      ],
+      "artists": [
+        "Ministry",
+        "Godflesh",
+        "Rammstein"
+      ],
+      "why": "工业金属把机器与流水线变成乐器：鼓机、采样和合成器取代了部分“真人感”，让重型音乐可以像工厂一样精确、冰冷、重复，也为后来的电子核与工业嘻哈打开大门。",
+      "track": {
+        "title": "Du hast",
+        "artist": "Rammstein",
+        "year": 1997,
+        "note": "闷音 riff 步步收紧，Till Lindemann 用低沉男中音玩德语文字游戏，副歌的合成器与吉他像冲压机落下。"
+      },
+      "also": [
+        {
+          "title": "Jesus Built My Hotrod",
+          "artist": "Ministry",
+          "year": 1991
+        },
+        {
+          "title": "Head Like a Hole",
+          "artist": "Nine Inch Nails",
+          "year": 1989
+        }
+      ]
+    },
+    {
+      "id": "groove-metal",
+      "name": "律动金属",
+      "en": "Groove Metal",
+      "branch": "现代与另类",
+      "branchEn": "Modern & Alternative",
+      "era": "1990s",
+      "origin": "美国得克萨斯",
+      "bpm": "100–150",
+      "energy": 90,
+      "tagline": "不快，但每一拳都落在最疼的拍子上。",
+      "description": "1990 年代初，Pantera 把鞭挞的速度放慢，换成硬核式的弹跳律动：Dimebag 的切分 riff 像一记记闷拳。Exhorder 是先驱，Machine Head 与 Lamb of God 接过火把；它不靠速度，靠每一拍的重量与停顿。",
+      "traits": [
+        "中速律动",
+        "切分重音",
+        "硬核鼓点",
+        "嚣张唱腔"
+      ],
+      "artists": [
+        "Pantera",
+        "Exhorder",
+        "Machine Head"
+      ],
+      "why": "律动金属让重金属重新学会“摆”：硬核的狠劲与南方摇滚的嚣张焊在一起，今天重型乐队的 breakdown 与中速 riff 都要叫它前辈。",
+      "track": {
+        "title": "Walk",
+        "artist": "Pantera",
+        "year": 1992,
+        "note": "中速闷音 riff 像大步踩过碎石，Dimebag 的吉他尖啸从缝隙冒出，Phil 用轻蔑腔调吐出副歌，嚣张得恰到好处。"
+      },
+      "also": [
+        {
+          "title": "Cowboys from Hell",
+          "artist": "Pantera",
+          "year": 1990
+        },
+        {
+          "title": "Laid to Rest",
+          "artist": "Lamb of God",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "alternative-metal",
+      "name": "另类金属",
+      "en": "Alternative Metal",
+      "branch": "现代与另类",
+      "branchEn": "Modern & Alternative",
+      "era": "1980s–1990s",
+      "origin": "美国",
+      "bpm": "80–140",
+      "energy": 80,
+      "tagline": "拒绝金属的套路，把艺术、放克与噪音都放进来。",
+      "description": "1980 年代后期，Faith No More、Jane's Addiction 从硬核、放克和艺术摇滚里各抓一把，做出既重型又古怪的音乐。1990 年代，Tool 的复杂节奏与 Rage Against the Machine 的怒火把它推成一股势力。",
+      "traits": [
+        "摇滚混血",
+        "艺术实验",
+        "放克节奏",
+        "反叛姿态"
+      ],
+      "artists": [
+        "Faith No More",
+        "Jane's Addiction",
+        "Rage Against the Machine"
+      ],
+      "why": "另类金属是“不像金属的金属”：它把放克、艺术摇滚、嘻哈与硬核放进失真吉他框架，证明重型音乐可以不靠长发与炫技，靠古怪、聪明和不合时宜的诚实赢得听众。",
+      "track": {
+        "title": "Killing in the Name",
+        "artist": "Rage Against the Machine",
+        "year": 1992,
+        "note": "Morello 用一个重复到发烫的吉他动机架起全曲，Zack 的押韵从压抑到爆发，最后越喊越响的口号像一堵人墙压过来。"
+      },
+      "also": [
+        {
+          "title": "Epic",
+          "artist": "Faith No More",
+          "year": 1989
+        },
+        {
+          "title": "Sober",
+          "artist": "Tool",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "nu-metal",
+      "name": "新金属",
+      "en": "Nu Metal",
+      "branch": "现代与另类",
+      "branchEn": "Modern & Alternative",
+      "era": "1990s–2000s",
+      "origin": "美国加州",
+      "bpm": "70–110",
+      "energy": 88,
+      "tagline": "七弦吉他、搓盘与少年怒火，一起砸进新千年。",
+      "description": "1990 年代中期，Korn 把七弦吉他降到极低，配上 slap 贝斯、嘻哈律动与神经质呜咽，《Blind》让金属圈换了口味。随后 Linkin Park 与 Slipknot 把说唱、搓盘和清嗓副歌推向全球，成了 2000 年前后 MTV 的默认配乐。",
+      "traits": [
+        "七弦吉他",
+        "说唱律动",
+        "搓盘采样",
+        "少年焦虑"
+      ],
+      "artists": [
+        "Korn",
+        "Linkin Park",
+        "Deftones"
+      ],
+      "why": "新金属让金属与嘻哈、另类摇滚正面混血：它降低了技术门槛，却放大了律动与情绪，让重型音乐重新和困惑、羞耻又愤怒的普通少年连上线，也把金属带进了新千年。",
+      "track": {
+        "title": "In the End",
+        "artist": "Linkin Park",
+        "year": 2000,
+        "note": "钢琴与搓盘铺出冷清开场，Mike Shinoda 的说唱与 Chester 的副歌交替攀高，最后一起收束，留下青春回声。"
+      },
+      "also": [
+        {
+          "title": "Freak on a Leash",
+          "artist": "Korn",
+          "year": 1998
+        },
+        {
+          "title": "Chop Suey!",
+          "artist": "System of a Down",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "metalcore",
+      "name": "金属核",
+      "en": "Metalcore",
+      "branch": "现代与另类",
+      "branchEn": "Modern & Alternative",
+      "era": "1990s–2000s",
+      "origin": "美国",
+      "bpm": "120–200",
+      "energy": 94,
+      "tagline": "硬核的拳头，金属的旋律。",
+      "description": "1990 年代，美国的地下硬核圈大量吸收重金属的吉他重复段与双踩，把骤停重击（breakdown）变成现场最暴烈的武器。2000 年代，Killswitch Engage 等乐队把嘶吼与清嗓副歌交替，做出更易入口的版本，金属核由此从地下冲进主流音乐节。",
+      "traits": [
+        "嘶吼与清嗓",
+        "骤停重击",
+        "硬核节奏",
+        "旋律吉他"
+      ],
+      "artists": [
+        "Killswitch Engage",
+        "Converge",
+        "As I Lay Dying"
+      ],
+      "why": "金属核是 21 世纪前二十年最贴近年轻听众的金属形态：它把硬核的现场冲撞、金属的技术与流行朋克式的副歌揉在一起，让“重型”重回体育馆与音乐节的主舞台。",
+      "track": {
+        "title": "My Curse",
+        "artist": "Killswitch Engage",
+        "year": 2006,
+        "note": "双吉他旋律与 Howard Jones 的嘶吼层层堆叠，副歌切成清亮高歌，结尾的骤停重击把全曲砸回地面。"
+      },
+      "also": [
+        {
+          "title": "My Last Serenade",
+          "artist": "Killswitch Engage",
+          "year": 2002
+        },
+        {
+          "title": "Concubine",
+          "artist": "Converge",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "deathcore",
+      "name": "死亡核",
+      "en": "Deathcore",
+      "branch": "现代与另类",
+      "branchEn": "Modern & Alternative",
+      "era": "2000s",
+      "origin": "美国",
+      "bpm": "120–250",
+      "energy": 96,
+      "tagline": "死亡金属的屠刀，砍进金属核的骤停重击。",
+      "description": "2000 年代中期，美国硬核圈把死亡金属的降调 riff、blast beat 与猪吠水喉，和金属核的 breakdown 拼在一起，Suicide Silence 由此走红。它技术门槛高、现场疯狂，被传统金属圈看低，却在 2010 年代长成全球重型亚文化。",
+      "traits": [
+        "骤停重击",
+        "水喉低吼",
+        "死亡重复段",
+        "降调吉他"
+      ],
+      "artists": [
+        "Suicide Silence",
+        "Whitechapel",
+        "Despised Icon"
+      ],
+      "why": "死亡核把死亡金属的密度、硬核的冲撞和金属核的 breakdown 推到极限，也许不够优雅，却让一整代年轻人在 mosh pit 里感到自己活着。",
+      "track": {
+        "title": "Unanswered",
+        "artist": "Suicide Silence",
+        "year": 2007,
+        "note": "blast beat 与水喉碾过耳膜，中段塌成慢速 breakdown，Mitch Lucker 喊尽绝望，全场下蹲。"
+      },
+      "also": [
+        {
+          "title": "Pray for Plagues",
+          "artist": "Bring Me the Horizon",
+          "year": 2006
+        },
+        {
+          "title": "Entombment of a Machine",
+          "artist": "Job for a Cowboy",
+          "year": 2005
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "死亡厄运",
+      "en": "Death-Doom",
+      "desc": "厄运金属的极慢节拍加上死亡金属的嘶吼与旋律，1990 年代初的 My Dying Bride 是代表。",
+      "track": "My Dying Bride — The Cry of Mankind (1995)"
+    },
+    {
+      "name": "黑瞪",
+      "en": "Blackgaze",
+      "desc": "黑金属的颤音扫弦与高频黑嗓，撞上自赏派的朦胧吉他墙与梦幻旋律，代表是 Alcest 与 Deafheaven。",
+      "track": "Deafheaven — Dream House (2013)"
+    },
+    {
+      "name": "抑郁黑金属",
+      "en": "DSBM",
+      "desc": "抑郁黑金属的缩写：极慢速度、重复颤音与痛苦尖叫，Xasthur、Silencer 与 Shining 是代表。",
+      "track": "Giles Corey — I'm Going to Do It (2011)"
+    },
+    {
+      "name": "技术死亡金属",
+      "en": "Technical Death Metal",
+      "desc": "把死亡金属推向乐手极限：不断变拍、复杂对位与爵士化贝斯，代表有 Death、Cynic 与 Obscura。",
+      "track": "Death — The Philosopher (1993)"
+    },
+    {
+      "name": "战争金属",
+      "en": "War Metal",
+      "desc": "黑金属与死亡金属最粗粝的混血：混乱的 blast beat 与粗糙三和弦噪音，Blasphemy 是代表。",
+      "track": "Blasphemy — Fallen Angel of Doom (1990)"
+    },
+    {
+      "name": "电子核",
+      "en": "Electronicore",
+      "desc": "金属核、后硬核与电子舞曲的混血：breakdown 之间插入合成器与节拍，Enter Shikari 是代表。",
+      "track": "Enter Shikari — Sorry You're Not a Winner (2007)"
+    },
+    {
+      "name": "后金属",
+      "en": "Post-Metal",
+      "desc": "脱胎于泥浆与厄运金属，借来后摇滚的渐强与长曲；Neurosis 与 Isis 把重金属变成缓慢展开的风景。",
+      "track": "Isis — So Did We (2004)"
+    },
+    {
+      "name": "可爱金属",
+      "en": "Kawaii Metal",
+      "desc": "日本偶像流行与重型金属的混血：甜美的少女合唱撞上高速双踩与嘶吼，BABYMETAL 把它带向世界。",
+      "track": "BABYMETAL — Gimme Chocolate!! (2014)"
+    }
+  ]
+}

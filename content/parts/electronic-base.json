@@ -1,0 +1,428 @@
+{
+  "id": "electronic",
+  "name": "电子音乐",
+  "en": "ELECTRONIC",
+  "epithet": "用机器写心跳，让舞池变成宇宙",
+  "tagline": "从底特律的深夜公路到芝加哥的地下仓库，机器替人类说出了心跳的节奏，也把舞池变成临时的乌托邦。",
+  "era": "1970s — 至今",
+  "origin": "底特律 · 芝加哥 · 欧洲",
+  "intro": "电子音乐是二十世纪后半叶最彻底的音色革命：合成器、鼓机、采样器与电脑把'乐队'拆成代码与电流。它诞生于 1970 年代欧洲的先锋实验与 1980 年代底特律、芝加哥的黑人青年地下室，先让机器学会跳舞，再带着这份律动流向俱乐部、电影、游戏与每个戴着耳机的卧室。",
+  "manifesto": "机器不会老，四四拍永远年轻。",
+  "history": [
+    {
+      "year": "1970s",
+      "title": "机器开始跳舞",
+      "text": "1970s，Kraftwerk 用合成器与鼓机把冷感变成流行；Giorgio Moroder 与 Donna Summer 的《I Feel Love》让电子节拍第一次统治舞池。"
+    },
+    {
+      "year": "1980s",
+      "title": "芝加哥与底特律的深夜",
+      "text": "1980 年代，芝加哥的 Frankie Knuckles 把迪斯科剪成浩室，让 DJ 走上中心；底特律的 Juan Atkins 把 Kraftwerk 与放克混成科技舞曲。"
+    },
+    {
+      "year": "1988–1990s",
+      "title": "欧洲的锐舞年代",
+      "text": "1988 年，酸浩室从伊维萨传回伦敦与曼彻斯特，仓库派对让英国陷入狂欢；柏林墙倒塌后，科技舞曲在废弃电站找到新首都，九十年代又分出 Trance、Jungle 与 IDM 支流。"
+    },
+    {
+      "year": "2000s",
+      "title": "卧室制作人与博客时代",
+      "text": "MP3 与博客抹平唱片门槛：Daft Punk 的《Discovery》把法式浩室推向全球，南伦敦的 dubstep 在俱乐部缓慢成形，MySpace 让卧室制作人直面世界的耳朵。"
+    },
+    {
+      "year": "2010s–至今",
+      "title": "从音乐节到每个耳机",
+      "text": "2010s，EDM 把舞池放大成万人体育场，Avicii 定义节庆时代；synthwave 在网络重建怀旧，house 与 techno 在 Z 世代回潮，电子成了流行默认语法。"
+    }
+  ],
+  "dna": {
+    "bpm": "70–180",
+    "energy": 82,
+    "groove": 88,
+    "acoustic": 8,
+    "experiment": 80,
+    "dance": 92
+  },
+  "instruments": [
+    "合成器",
+    "鼓机",
+    "音序器",
+    "采样器",
+    "唱盘",
+    "电脑"
+  ],
+  "keywords": [
+    "四四拍",
+    "低音",
+    "采样",
+    "合成器",
+    "舞池"
+  ],
+  "didYouKnow": "House 一词常被认为来自芝加哥俱乐部 The Warehouse：1977 至 1982 年，Frankie Knuckles 用灵魂乐与迪斯科的剪辑喂养通宵舞客，这种声音后来被叫作 house。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "从四四拍的舞池经典入门：Daft Punk、Robert Miles 与 Goldie，跟着鼓点走，再听合成器与低音如何在重复中爆发。"
+    },
+    {
+      "title": "再听什么",
+      "text": "再离开舞池：Brian Eno 的氛围、Aphex Twin 的碎拍与 Skream 的低音会告诉你，电子音乐也属于卧室、电影和深夜公路。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "house",
+      "name": "浩室",
+      "en": "House",
+      "era": "1980s",
+      "origin": "芝加哥",
+      "bpm": "118–128",
+      "energy": 80,
+      "tagline": "芝加哥的仓库里，鼓机为迪斯科续命。",
+      "description": "1980 年代芝加哥，Frankie Knuckles 把迪斯科与灵魂乐重新剪接，叠上鼓机的四四拍，做出以制作人为中心的浩室。Daft Punk 的《One More Time》是 French House 的集大成：滤波人声与迪斯科弦乐把芝加哥的火种点亮。",
+      "traits": [
+        "四四拍",
+        "鼓机",
+        "滤波人声",
+        "灵魂乐采样"
+      ],
+      "artists": [
+        "Frankie Knuckles",
+        "Larry Heard",
+        "Daft Punk"
+      ],
+      "why": "浩室把舞曲从'乐队演奏'变成'制作人搭积木'，用最朴素的四四拍和一次次细微叠加让人群进入催眠；此后几乎所有电子舞曲，都站在它铺好的鼓点上。",
+      "track": {
+        "title": "One More Time",
+        "artist": "Daft Punk",
+        "year": 2000,
+        "note": "人声被滤波得像从舞池另一端传来，和弦与合唱反复堆叠却越听越亮；四四拍与迪斯科弦乐，是写给浩室黄金年代的情书。"
+      },
+      "also": [
+        {
+          "title": "Can You Feel It",
+          "artist": "Mr. Fingers",
+          "year": 1986
+        },
+        {
+          "title": "Acid Tracks",
+          "artist": "Phuture",
+          "year": 1987
+        }
+      ]
+    },
+    {
+      "id": "techno",
+      "name": "科技舞曲",
+      "en": "Techno",
+      "era": "1980s",
+      "origin": "底特律",
+      "bpm": "120–140",
+      "energy": 86,
+      "tagline": "底特律的夜色里，机器替未来心跳。",
+      "description": "1980 年代中期，底特律的 Derrick May 等人把 Kraftwerk 的冷峻电子、放克与科幻想象混在一起；他的《Strings of Life》让钢琴与弦乐在机械鼓点上骤然亮起。Techno 比 House 更冷更抽象，是机器写给身体的未来之诗。",
+      "traits": [
+        "机械律动",
+        "未来主义",
+        "弦乐合成器",
+        "极简重复"
+      ],
+      "artists": [
+        "Juan Atkins",
+        "Derrick May",
+        "Jeff Mills"
+      ],
+      "why": "Techno 把放克的黑人音乐传统交给机器，又让机器反过来写出属于工业城市的诗；它既是底特律的自传，也是柏林、东京与全世界地下俱乐部共享的语言。",
+      "track": {
+        "title": "Strings of Life",
+        "artist": "Derrick May",
+        "year": 1987,
+        "note": "听倾泻而下的钢琴与弦乐合成器，配着 Derrick May 的贝斯线；明明是冷静的机器节拍，却有一种让人落泪的上升感。"
+      },
+      "also": [
+        {
+          "title": "No UFO's",
+          "artist": "Model 500",
+          "year": 1985
+        },
+        {
+          "title": "The Bells",
+          "artist": "Jeff Mills",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "id": "trance",
+      "name": "迷幻舞曲",
+      "en": "Trance",
+      "era": "1990s",
+      "origin": "德国与英国",
+      "bpm": "130–145",
+      "energy": 88,
+      "tagline": "在合成的日出里，把身体交给上升的旋律。",
+      "description": "1990 年代初，德国与英国制作人从酸浩室与科技舞曲里提炼出旋律化版本，推成锐舞高潮。Trance 在四四拍上堆叠宏大合成器旋律、超长间奏与层层推进的爆发，追求全场屏息的宗教体验；Robert Miles 的《Children》用一段钢琴旋律让它进入全球流行。",
+      "traits": [
+        "超长间奏",
+        "上行旋律",
+        "宏大合成器",
+        "全场齐挥"
+      ],
+      "artists": [
+        "Paul van Dyk",
+        "Armin van Buuren",
+        "Robert Miles"
+      ],
+      "why": "Trance 是九十年代锐舞文化里最接近'集体出神'的一支：它用电子舞曲的理性结构制造最不理性的情绪海啸，至今仍是大型电子音乐节上最有效的催泪武器。",
+      "track": {
+        "title": "Children",
+        "artist": "Robert Miles",
+        "year": 1995,
+        "note": "像八音盒的钢琴旋律缓缓展开，没有歌词，却让整个欧洲跟着鼻酸；鼓点退出又回来，那正是 Trance 最经典的屏息与爆发。"
+      },
+      "also": [
+        {
+          "title": "For an Angel",
+          "artist": "Paul van Dyk",
+          "year": 1994
+        },
+        {
+          "title": "Café del Mar",
+          "artist": "Energy 52",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "drum-and-bass",
+      "name": "鼓打贝斯",
+      "en": "Drum & Bass",
+      "era": "1990s",
+      "origin": "伦敦",
+      "bpm": "165–178",
+      "energy": 93,
+      "tagline": "碎拍如暴雨，低音如地心引力。",
+      "description": "1990 年代初，伦敦制作人把牙买加的 dub、碎拍与嘻哈采样拼在一起，加速到 170 BPM，做出超快碎拍配深潜低音的 jungle，随后演化为更冷峻的鼓打贝斯。Goldie 的《Inner City Life》用女声与交响般的弦乐，把舞池音乐推成城市史诗。",
+      "traits": [
+        "超快碎拍",
+        "深潜低音",
+        "切碎人声",
+        "丛林采样"
+      ],
+      "artists": [
+        "Goldie",
+        "Roni Size",
+        "LTJ Bukem"
+      ],
+      "why": "鼓打贝斯把鼓从伴奏提升为建筑本身：每分钟 170 多下的碎拍既能拆散舞池，也能让人感到奇异的平静，它写进了后来 dubstep 与 grime 基因。",
+      "track": {
+        "title": "Inner City Life",
+        "artist": "Goldie",
+        "year": 1994,
+        "note": "先被女声抓住，再留意脚下：超快碎拍被拆成细密沙粒，一条几乎低于听觉的低音像地铁从地底穿过，冷冽弦乐把城市压成蓝灰色。"
+      },
+      "also": [
+        {
+          "title": "Brown Paper Bag",
+          "artist": "Roni Size / Reprazent",
+          "year": 1997
+        },
+        {
+          "title": "Horizons",
+          "artist": "LTJ Bukem",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "dubstep",
+      "name": "回响贝斯",
+      "en": "Dubstep",
+      "era": "2000s",
+      "origin": "南伦敦",
+      "bpm": "138–142",
+      "energy": 74,
+      "tagline": "半拍鼓，深潜低音，南伦敦地下传来回声。",
+      "description": "2000 年代初，南伦敦的制作人把 UK garage 的两步节奏放慢一半，把低音压到胸腔能感到的频率，再加入 dub 的回声与大片留白。Skream 让低音像史前巨兽，Burial 把碎片人声埋进雨夜；它比后来北美的 brostep 克制得多。",
+      "traits": [
+        "半速鼓点",
+        "深潜低音",
+        "回声空间",
+        "碎片人声"
+      ],
+      "artists": [
+        "Skream",
+        "Burial",
+        "Digital Mystikz"
+      ],
+      "why": "它在极慢的速度里找到最大物理冲击力，并把'空间'本身当成乐器：没有 dubstep 对低音与留白的重新定义，就没有后来英国低音音乐在主流里的爆发。",
+      "track": {
+        "title": "Midnight Request Line",
+        "artist": "Skream",
+        "year": 2005,
+        "note": "开头像木琴又像合成器拨弦的旋律很简单，随后巨大低音滑进舞池；鼓点慢而空，这是南伦敦 dubstep 最初的模样。"
+      },
+      "also": [
+        {
+          "title": "Archangel",
+          "artist": "Burial",
+          "year": 2007
+        },
+        {
+          "title": "Night",
+          "artist": "Benga & Coki",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "synthwave",
+      "name": "合成器浪潮",
+      "en": "Synthwave",
+      "era": "2000s–2010s",
+      "origin": "网络与法国",
+      "bpm": "80–115",
+      "energy": 60,
+      "tagline": "倒带回 1984：霓虹、跑车与永不天亮的夜。",
+      "description": "2000 年代中期，听着八十年代电影配乐与游戏长大的网络音乐人，用模拟合成器、门混响鼓机与磁带质感重造那个年代——法国的 Kavinsky 让它变暗变慢。Synthwave 不是八十年代的真实录音，而是被记忆美化的八十年代：霓虹、跑车与开不到头的夜路。",
+      "traits": [
+        "模拟合成器",
+        "门混响鼓",
+        "霓虹怀旧",
+        "磁带质感"
+      ],
+      "artists": [
+        "Kavinsky",
+        "College",
+        "Perturbator"
+      ],
+      "why": "Synthwave 没发明新的电子语言，却把八十年代 B 级片配乐组装成一套卧室制作人都能复制的怀旧美学；后来的 vaporwave 也借过火。",
+      "track": {
+        "title": "Nightcall",
+        "artist": "Kavinsky",
+        "year": 2010,
+        "note": "低沉的法语念白配上冰冷浪漫的合成器贝斯，像午夜的高速公路；它被电影《Drive》选作开场，让全世界迷上八十年代的夜色。"
+      },
+      "also": [
+        {
+          "title": "Resonance",
+          "artist": "HOME",
+          "year": 2014
+        },
+        {
+          "title": "Turbo Killer",
+          "artist": "Carpenter Brut",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "ambient",
+      "name": "氛围音乐",
+      "en": "Ambient",
+      "era": "1970s–1980s",
+      "origin": "英国",
+      "bpm": "50–90",
+      "energy": 22,
+      "tagline": "房间在呼吸，时间被声音慢慢摊平。",
+      "description": "1970 年代，Brian Eno 在病床上听雨声与音量低到几乎听不清的竖琴唱片，意识到音乐可以像光线一样被'摆放'而非'聆听'：1978 年的《Music for Airports》确立了氛围音乐——缓慢、循环、没有旋律焦点，让声音成为空间的底色。",
+      "traits": [
+        "缓慢铺陈",
+        "循环结构",
+        "无焦点聆听",
+        "空间感"
+      ],
+      "artists": [
+        "Brian Eno",
+        "Harold Budd",
+        "Stars of the Lid"
+      ],
+      "why": "氛围音乐重新定义了音乐能做什么：它不要求你坐下或记住旋律，而是悄悄改写一个房间的温度与一个人呼吸的速度；今天从游戏配乐到白噪音歌单，到处是它的后代。",
+      "track": {
+        "title": "An Ending (Ascent)",
+        "artist": "Brian Eno",
+        "year": 1983,
+        "note": "没有鼓，没有歌词，只有缓慢升起的合成器与像光柱一样的弦乐；它原本为登月纪录片而写，却成了无数人心里'离开地面'的声音。"
+      },
+      "also": [
+        {
+          "title": "1/1",
+          "artist": "Brian Eno",
+          "year": 1978
+        },
+        {
+          "title": "Requiem for Dying Mothers, Pt. 2",
+          "artist": "Stars of the Lid",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "idm",
+      "name": "IDM（智能舞曲）",
+      "en": "IDM",
+      "era": "1990s",
+      "origin": "英国",
+      "bpm": "80–180",
+      "energy": 64,
+      "tagline": "为耳机而生的舞曲：节拍碎成星光。",
+      "description": "1990 年代初，英国厂牌 Warp 用合辑《Artificial Intelligence》把一批不适合舞池的电子乐命名为'智能舞曲'：Aphex Twin 等人在卧室里把节拍拆断、错位，旋律却异常温柔。这个标签连音乐人都嫌，却为卧室里的实验电子开了门。",
+      "traits": [
+        "破碎节拍",
+        "复杂音色",
+        "耳机聆听",
+        "实验旋律"
+      ],
+      "artists": [
+        "Aphex Twin",
+        "Autechre",
+        "Boards of Canada"
+      ],
+      "why": "IDM 把舞池的节拍带进卧室：电子音乐不必让人跳舞，也可以像室内乐般被细听，后来的 glitch、folktronica 与无数卧室制作人都受过影响。",
+      "track": {
+        "title": "Xtal",
+        "artist": "Aphex Twin",
+        "year": 1992,
+        "note": "雾气般的合成器铺底与隐约的女声切片，鼓点松散地浮在上面；没有炫技，只有少见的温暖，最实验的电子乐也可以很温柔。"
+      },
+      "also": [
+        {
+          "title": "Amber",
+          "artist": "Autechre",
+          "year": 1994
+        },
+        {
+          "title": "Roygbiv",
+          "artist": "Boards of Canada",
+          "year": 1998
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "英式车库",
+      "en": "UK Garage",
+      "desc": "九十年代伦敦：车库浩室与 jungle 碎拍揉成摇摆的 2-step，后分出 grime 与 dubstep。",
+      "track": "Artful Dodger feat. Craig David — Re-Rewind (1999)"
+    },
+    {
+      "name": "蒸汽波",
+      "en": "Vaporwave",
+      "desc": "2010 年代初网络的讽刺性怀旧：把八十年代商场音乐、放克与城市流行降速切碎加混响，像融化的消费主义博物馆。",
+      "track": "Macintosh Plus — リサフランク420 / 現代のコンピュー (2011)"
+    },
+    {
+      "name": "未来贝斯",
+      "en": "Future Bass",
+      "desc": "2010 年代从网络长出的低音派系：柔软的合成器和弦、切碎人声、半速鼓点与突然绽放的 drop，既甜又实验。",
+      "track": "Flume — Never Be Like You (2016)"
+    },
+    {
+      "name": "欧洲舞曲",
+      "en": "Eurodance",
+      "desc": "九十年代欧洲俱乐部的主流：强劲四四拍、高亢女声副歌与说唱段落交替，配上廉价而快乐的合成器，统治了无数舞池。",
+      "track": "Snap! — Rhythm Is a Dancer (1992)"
+    }
+  ]
+}

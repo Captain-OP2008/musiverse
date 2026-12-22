@@ -1,0 +1,1156 @@
+{
+  "id": "rock",
+  "name": "摇滚",
+  "en": "ROCK",
+  "epithet": "把噪音、反叛与青春期焊在一起",
+  "tagline": "一根琴弦通上电，整个二十世纪下半叶开始失真、沸腾、失控。",
+  "era": "1950s — 至今",
+  "origin": "美国 · 英国",
+  "intro": "摇滚乐把电吉他、鼓点和青春期的躁动接进同一只音箱：它是舞池里的节拍、卧室耳机里的避难所，也是体育场里的万人合唱。从猫王的扭胯到 Kurt Cobain 的一记失真和弦，它一次次推翻自己，也为金属、朋克、独立与流行文化定下反叛的语法。",
+  "manifesto": "音量就是态度，失真就是自由。",
+  "history": [
+    {
+      "year": "1940s–1950s",
+      "title": "音箱里长出的新音乐",
+      "text": "二战后，电吉他与大功率音箱让节奏布鲁斯和跳跃布鲁斯从大乐队里瘦身，在舞池里变得更响、更硬。1950年，Sam Phillips 在孟菲斯开设 Memphis Recording Service（日后的 Sun Records），次年为 Jackie Brenston 与 Ike Turner 的乐队录下《Rocket 88》，据说受损的音箱锥盆造就了那股粗糙失真，它被许多人称作第一首摇滚唱片。随后 Elvis Presley 也带着乡村气口走进 Sun，Chess 在芝加哥把 Muddy Waters 的蓝调接上电声，独立厂牌与电台把布鲁斯、乡村和福音搅在一起，为摇滚乐、洛卡比里与日后的硬摇滚打开了门。"
+    },
+    {
+      "year": "1960s",
+      "title": "英伦入侵与反文化",
+      "text": "1964年2月，The Beatles 首次踏上美国，在 The Ed Sullivan Show 的电视直播里吸引数以千万计观众，英伦入侵随即把 The Rolling Stones、The Who 与 The Kinks 等英国乐队送上大西洋彼岸，美国厂牌争相签人，让摇滚彻底成为青年文化的中心。六十年代中后期，反越战运动与迷幻文化合流，1967年的 Monterey 国际流行音乐节让 Jimi Hendrix 当众点燃吉他，1969年的 Woodstock 又在纽约州乡间聚起数十万年轻人。噪音、即兴与反战口号被地下 FM 电台与现场音响放大成集体狂欢，也把迷幻摇滚与硬摇滚推向繁盛。"
+    },
+    {
+      "year": "1970s",
+      "title": "体育场与地下并行",
+      "text": "Pink Floyd 用概念专辑、环绕声与巨型舞台装置把七十年代的演出变成视听奇观，Led Zeppelin 则用第四张专辑与体育场巡演把重型蓝调摇滚推上巅峰；与此同时，Yes、Genesis 等前卫摇滚继续把曲式拉长，David Bowie 与 Roxy Music 用华丽装扮重写舞台。另一条线在地下发芽：1973年开业的纽约 CBGB 俱乐部里，Ramones 把歌压缩到两分钟、三个和弦，廉价 T 恤与皮夹克取代丝绸演出服；1976年起，伦敦的 Sex Pistols 与 The Clash 在 Malcolm McLaren 的 SEX 商店与朋克杂志的鼓噪下，把失业青年的怒火喷向主流。朋克以极简与速度向臃肿的摇滚宣战，也为硬核朋克与后朋克埋下引信。"
+    },
+    {
+      "year": "1980s–1990s",
+      "title": "另类摇滚攻占主流",
+      "text": "1981年开播的 MTV 以 The Buggles 的《Video Killed the Radio Star》开台，让影像成为摇滚的第二语言，Duran Duran 等乐队把视觉造型变成卖点；而 R.E.M. 与 U2 从大学电台出发，前者用 jangle 吉他、后者用宏大合唱，在八十年代后期一同进入体育场。1991年，Nirvana 的《Nevermind》把西雅图垃圾摇滚推上榜首，Pearl Jam、Soundgarden 等乐队与 Lollapalooza 巡演接力，让地下另类摇滚占据主流。九十年代末，The Prodigy 的 big beat 电子来势汹汹，嘻哈与新金属也改写了年轻听众的耳朵，摇滚不再是青春的唯一出口。"
+    },
+    {
+      "year": "2000s–至今",
+      "title": "复古复兴与碎片化",
+      "text": "世纪之交的纽约，The Strokes 在2001年凭《Is This It》把瘦腿裤、旧音箱与利落鼓点带回聚光灯下；底特律的 The White Stripes 用极简鼓与爆音吉他，瑞典的 The Hives 与英国的 Arctic Monkeys、Franz Ferdinand 接力走红，让车库摇滚复兴与后朋克复兴席卷大西洋两岸。此后，MP3、数字下载与流媒体拆散了电台和唱片店的旧秩序，MySpace 与网络论坛让新乐队绕开厂牌直接找到听众，嘻哈与流行却占据排行榜中心。摇滚退回现场与音乐节，借流媒体在独立摇滚、情绪摇滚与自赏等分支及一次次复兴浪潮里继续分化，在世界各地的新乐队手里变成更小、更韧的现场文化。"
+    }
+  ],
+  "dna": {
+    "bpm": "60–180",
+    "energy": 82,
+    "groove": 64,
+    "acoustic": 40,
+    "experiment": 68,
+    "dance": 60
+  },
+  "instruments": [
+    "电吉他",
+    "贝斯",
+    "架子鼓",
+    "人声",
+    "吉他音箱",
+    "键盘"
+  ],
+  "keywords": [
+    "失真",
+    "反叛",
+    "副歌",
+    "现场",
+    "吉他英雄"
+  ],
+  "didYouKnow": "1992 年 1 月，《Nevermind》把 Michael Jackson 的《Dangerous》挤下公告牌专辑榜榜首；这张西雅图地下乐队的唱片，意外改写了整个九十年代的主流音乐版图。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "从电台金曲和朋克短打入手：Eagles、Ramones 与 The Clash 的三分钟就能说明，摇滚的核心是吉他、鼓点与人声拧成的一股劲。"
+    },
+    {
+      "title": "再听什么",
+      "text": "再听 Pink Floyd 的长篇结构、Joy Division 的冷贝斯、My Bloody Valentine 的音墙：摇滚能雕塑声音。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "classic-rock",
+      "name": "经典摇滚",
+      "en": "Classic Rock",
+      "branch": "根源与经典",
+      "branchEn": "Roots & Classic",
+      "era": "1960s–1970s",
+      "origin": "美国与英国",
+      "bpm": "70–140",
+      "energy": 74,
+      "tagline": "后视镜里全是公路，收音机里全是黄金年代。",
+      "description": "指 1960 年代末到 70 年代中期的英美摇滚：Led Zeppelin、The Who 与 Fleetwood Mac 把蓝调、民谣和硬摇滚熬成大块头，在电台里滚动。'Classic Rock' 本是八十年代电台的怀旧分类，却封存了公路与双吉他尾奏的年代。",
+      "traits": [
+        "双吉他",
+        "公路感",
+        "长篇尾奏",
+        "体育场"
+      ],
+      "artists": [
+        "Led Zeppelin",
+        "The Rolling Stones",
+        "Fleetwood Mac"
+      ],
+      "why": "它证明了摇滚可以既大众又讲究：电台愿意整首播放，体育场愿意跟着合唱，而吉他手仍有足够空间把一段独奏拖到天亮。",
+      "track": {
+        "title": "Hotel California",
+        "artist": "Eagles",
+        "year": 1977,
+        "note": "注意结尾的双吉他对话：Don Felder 与 Joe Walsh 一人接一句，把加州幻灭弹成摇滚史上最有名的尾奏。"
+      },
+      "also": [
+        {
+          "title": "Stairway to Heaven",
+          "artist": "Led Zeppelin",
+          "year": 1971
+        },
+        {
+          "title": "Won't Get Fooled Again",
+          "artist": "The Who",
+          "year": 1971
+        }
+      ]
+    },
+    {
+      "id": "rock-and-roll",
+      "name": "摇滚乐",
+      "en": "Rock and Roll",
+      "branch": "根源与经典",
+      "branchEn": "Roots & Classic",
+      "era": "1950s",
+      "origin": "美国 · 孟菲斯",
+      "bpm": "120–170",
+      "energy": 82,
+      "tagline": "电吉他第一次响起，世界开始跟着扭胯。",
+      "description": "五十年代，节奏布鲁斯、乡村音乐与福音在电吉他和音箱里撞出摇滚乐：Chuck Berry 把青春期写成公路故事，Little Richard 用尖叫和钢琴把音量推到极限，Elvis Presley 在 Sun 唱片把白人的乡村嗓与黑人的节奏混在一起。",
+      "traits": [
+        "电吉他",
+        "反拍节奏",
+        "青少年叛逆",
+        "十二小节"
+      ],
+      "artists": [
+        "Chuck Berry",
+        "Little Richard",
+        "Elvis Presley"
+      ],
+      "why": "摇滚乐重塑了二十世纪流行文化：它把种族隔离的电台和舞池撬开一条缝，让‘青年’成为消费与审美的主体，也让一把电吉他和三个和弦成为此后所有摇滚变体的起点。",
+      "track": {
+        "title": "Johnny B. Goode",
+        "artist": "Chuck Berry",
+        "year": 1958,
+        "note": "开场吉他像发令枪，歌词讲乡下男孩靠吉他成名；听那段双重停奏与快速滑音，几乎定下了摇滚吉他的全部语法。"
+      },
+      "also": [
+        {
+          "title": "Tutti Frutti",
+          "artist": "Little Richard",
+          "year": 1955
+        },
+        {
+          "title": "Heartbreak Hotel",
+          "artist": "Elvis Presley",
+          "year": 1956
+        }
+      ]
+    },
+    {
+      "id": "rockabilly",
+      "name": "洛卡比里",
+      "en": "Rockabilly",
+      "branch": "根源与经典",
+      "branchEn": "Roots & Classic",
+      "era": "1950s",
+      "origin": "孟菲斯 · 美国南方",
+      "bpm": "130–180",
+      "energy": 86,
+      "tagline": "乡村鼻音踩上拍背贝斯，一脚油门冲出小镇。",
+      "description": "Rock 与 hillbilly 的混血：五十年代，Carl Perkins、Elvis Presley 与 Jerry Lee Lewis 把乡村鼻音、拍背贝斯和节奏布鲁斯的鼓点混在一起。八十年代 Stray Cats 让它重新流行，成为摇滚最躁动的一支。",
+      "traits": [
+        "拍背贝斯",
+        "乡村鼻音",
+        "空心吉他",
+        "磁带回声"
+      ],
+      "artists": [
+        "Carl Perkins",
+        "Gene Vincent",
+        "Stray Cats"
+      ],
+      "why": "洛卡比里是摇滚乐最初的‘混血’样本：它让南方白人工人阶级的乡村音乐与黑人节奏布鲁斯互相偷师，证明摇滚的反叛不只是音量，更是一种混搭的身份政治。",
+      "track": {
+        "title": "Blue Suede Shoes",
+        "artist": "Carl Perkins",
+        "year": 1956,
+        "note": "三下鼓点后吉他立刻开跑，Carl Perkins 用轻快鼻音唱一双鞋的尊严；听短促的吉他独奏和拍背贝斯怎样把节奏往前顶。"
+      },
+      "also": [
+        {
+          "title": "Be-Bop-A-Lula",
+          "artist": "Gene Vincent",
+          "year": 1956
+        },
+        {
+          "title": "Rock This Town",
+          "artist": "Stray Cats",
+          "year": 1981
+        }
+      ]
+    },
+    {
+      "id": "surf-rock",
+      "name": "冲浪摇滚",
+      "en": "Surf Rock",
+      "branch": "根源与经典",
+      "branchEn": "Roots & Classic",
+      "era": "1960s",
+      "origin": "加州南部",
+      "bpm": "120–160",
+      "energy": 77,
+      "tagline": "弹簧混响一开，吉他里全是太平洋的浪。",
+      "description": "六十年代初，南加州的海滩热潮催生冲浪摇滚：Dick Dale 用弹簧混响、快速拨弦与中东音阶模拟海浪，The Ventures 与 The Chantays 把它做成纯器乐的吉他国歌。The Beach Boys 用阳光和声与少年心事，让它唱进流行电台。",
+      "traits": [
+        "弹簧混响",
+        "快速拨弦",
+        "纯器乐",
+        "海滩和声"
+      ],
+      "artists": [
+        "Dick Dale",
+        "The Ventures",
+        "The Beach Boys"
+      ],
+      "why": "冲浪摇滚把吉他音色本身变成风景：它发明了用混响和拨弦描绘自然的语法，让器乐摇滚第一次成为青少年流行，也把加州海滩的幻想出口到全世界的车库乐队。",
+      "track": {
+        "title": "Miserlou",
+        "artist": "Dick Dale",
+        "year": 1962,
+        "note": "中东音阶快速下行，接着弹簧混响像浪头拍下；听 Dick Dale 用单音拨弦弹出冲浪板被卷进浪管的速度。"
+      },
+      "also": [
+        {
+          "title": "Wipe Out",
+          "artist": "The Surfaris",
+          "year": 1963
+        },
+        {
+          "title": "Walk Don't Run",
+          "artist": "The Ventures",
+          "year": 1960
+        }
+      ]
+    },
+    {
+      "id": "hard-rock",
+      "name": "硬摇滚",
+      "en": "Hard Rock",
+      "branch": "根源与经典",
+      "branchEn": "Roots & Classic",
+      "era": "1960s–1970s",
+      "origin": "英国 · 美国",
+      "bpm": "100–150",
+      "energy": 90,
+      "tagline": "把音箱拧到发烫，让 riff 像卡车碾过来。",
+      "description": "六十年代末，Jimi Hendrix、Cream 与 Led Zeppelin 把蓝调摇滚的吉他和鼓推到更厚、更响：大功率音箱、失真 riff、重击鼓与嘶吼唱腔成为主角。七十年代，AC/DC 与 Deep Purple 把它锻成体育场里最直给的快感。",
+      "traits": [
+        "重型吉他",
+        "失真音箱",
+        "蓝调根基",
+        "嘶吼唱腔"
+      ],
+      "artists": [
+        "AC/DC",
+        "Led Zeppelin",
+        "Deep Purple"
+      ],
+      "why": "硬摇滚是重金属的直系前辈，也是体育场摇滚的原型：它把音量、riff 与舞台表现变成独立手艺，让之后半个世纪的吉他音乐绕不开 Marshall 音箱墙。",
+      "track": {
+        "title": "Highway to Hell",
+        "artist": "AC/DC",
+        "year": 1979,
+        "note": "吉他 riff 一落就像踩下油门，Bon Scott 的嗓音带烟酒味的坏笑；听副歌的和声与鼓怎样把整首歌推上高速公路。"
+      },
+      "also": [
+        {
+          "title": "Smoke on the Water",
+          "artist": "Deep Purple",
+          "year": 1972
+        },
+        {
+          "title": "Whole Lotta Love",
+          "artist": "Led Zeppelin",
+          "year": 1969
+        }
+      ]
+    },
+    {
+      "id": "glam-rock",
+      "name": "华丽摇滚",
+      "en": "Glam Rock",
+      "branch": "根源与经典",
+      "branchEn": "Roots & Classic",
+      "era": "1970s",
+      "origin": "英国",
+      "bpm": "100–145",
+      "energy": 83,
+      "tagline": "亮片、厚底靴，把摇滚舞台变成化妆舞会。",
+      "description": "七十年代初的英国，David Bowie、T. Rex 与 Roxy Music 把亮片、厚底靴和雌雄同体的妆容搬上舞台，用五十年代流行旋律、硬摇滚 riff 与夸张假声演成一场 Camp 表演。它预演了朋克的戏剧性，也解放了摇滚里的性别表达。",
+      "traits": [
+        "亮片妆容",
+        "雌雄同体",
+        "复古旋律",
+        "戏剧舞台"
+      ],
+      "artists": [
+        "David Bowie",
+        "T. Rex",
+        "Roxy Music"
+      ],
+      "why": "华丽摇滚把‘表演’重新放回摇滚的中心：它让性别、服装与幻想成为音乐的一部分，证明摇滚不必总粗粝真实，也可以是一场精心的化装舞会，并影响了朋克与偶像。",
+      "track": {
+        "title": "Starman",
+        "artist": "David Bowie",
+        "year": 1972,
+        "note": "木吉他与贝斯铺出复古节拍，Bowie 用近乎温柔的声音宣布‘火星上有蜘蛛’；听副歌那把吉他如何像烟花一样点亮整首歌。"
+      },
+      "also": [
+        {
+          "title": "Get It On (Bang a Gong)",
+          "artist": "T. Rex",
+          "year": 1971
+        },
+        {
+          "title": "Virginia Plain",
+          "artist": "Roxy Music",
+          "year": 1972
+        }
+      ]
+    },
+    {
+      "id": "psychedelic-rock",
+      "name": "迷幻摇滚",
+      "en": "Psychedelic Rock",
+      "branch": "迷幻与前卫",
+      "branchEn": "Psychedelic & Progressive",
+      "era": "1960s",
+      "origin": "旧金山与伦敦",
+      "bpm": "80–130",
+      "energy": 66,
+      "tagline": "把舞台变成万花筒，把耳朵交给幻觉。",
+      "description": "1960 年代中期，旧金山的 Jefferson Airplane 与伦敦的 Pink Floyd 在 LSD 文化里找到新听觉：印度拉格的持续音、反向吉他、磁带循环与无休止的即兴，把摇滚从三分钟求爱变成集体出神。它用音色与空间打开意识的门，直接催生前卫摇滚。",
+      "traits": [
+        "延音回授",
+        "哇音踏板",
+        "印度拉格",
+        "磁带拼贴"
+      ],
+      "artists": [
+        "The Jimi Hendrix Experience",
+        "Jefferson Airplane",
+        "Pink Floyd"
+      ],
+      "why": "它把录音室变成乐器，让反向录音、磁带循环与立体声游走成为创作手段；没有六十年代这场声音迷幻，就没有前卫摇滚、氛围音乐与后来的迷幻流行复兴。",
+      "track": {
+        "title": "Purple Haze",
+        "artist": "The Jimi Hendrix Experience",
+        "year": 1967,
+        "note": "听 Jimi 如何把吉他推到失真边缘，再用 Octavia 把单音变成尖啸与烟花；随时失控的张力，是迷幻摇滚的危险所在。"
+      },
+      "also": [
+        {
+          "title": "White Rabbit",
+          "artist": "Jefferson Airplane",
+          "year": 1967
+        },
+        {
+          "title": "See Emily Play",
+          "artist": "Pink Floyd",
+          "year": 1967
+        }
+      ]
+    },
+    {
+      "id": "progressive-rock",
+      "name": "前卫摇滚",
+      "en": "Progressive Rock",
+      "branch": "迷幻与前卫",
+      "branchEn": "Psychedelic & Progressive",
+      "era": "1970s",
+      "origin": "英国",
+      "bpm": "60–160",
+      "energy": 70,
+      "tagline": "把摇滚写成交响诗，把三分钟撑成二十分钟。",
+      "description": "1960 年代末从英国冒头，King Crimson 的首张专辑定下基调；Yes、Genesis 与 ELP 把古典曲式、爵士即兴、奇数拍和概念专辑搬进摇滚，反抗三分钟流行歌的公式。七十年代中期朋克骂它自溺，它却在后摇与前卫金属里转世。",
+      "traits": [
+        "奇数拍",
+        "概念专辑",
+        "长篇组曲",
+        "键盘独奏"
+      ],
+      "artists": [
+        "Yes",
+        "King Crimson",
+        "Genesis"
+      ],
+      "why": "它把摇滚从单曲的牢笼里解放出来，证明电吉他与合成器也能承载组曲、变拍和哲学野心，为后摇、数学摇滚与前卫金属立下坐标。",
+      "track": {
+        "title": "Roundabout",
+        "artist": "Yes",
+        "year": 1971,
+        "note": "清亮木吉他滑弦之后，贝斯像第二把吉他般游走；中段管风琴般的键盘间奏之后，Yes 把民谣、古典与硬摇滚焊成八分钟组曲。"
+      },
+      "also": [
+        {
+          "title": "21st Century Schizoid Man",
+          "artist": "King Crimson",
+          "year": 1969
+        },
+        {
+          "title": "Supper's Ready",
+          "artist": "Genesis",
+          "year": 1972
+        }
+      ]
+    },
+    {
+      "id": "krautrock",
+      "name": "克劳特摇滚",
+      "en": "Krautrock",
+      "branch": "迷幻与前卫",
+      "branchEn": "Psychedelic & Progressive",
+      "era": "1960s–1970s",
+      "origin": "西德",
+      "bpm": "80–150",
+      "energy": 64,
+      "tagline": "忘掉蓝调，用重复与合成器造一台永动机。",
+      "description": "六十年代末，西德青年拒绝照搬英美蓝调，用英国媒体带贬义的‘Krautrock’自称：Can 把重复律动与磁带剪辑拼成催眠迷宫，Neu! 发明平稳的‘摩托尼克节拍’，Kraftwerk 走向纯粹电子。他们用极简与合成器，为后朋克与电子乐开了另一条路。",
+      "traits": [
+        "重复律动",
+        "磁带剪辑",
+        "合成器实验",
+        "极简即兴"
+      ],
+      "artists": [
+        "Can",
+        "Neu!",
+        "Kraftwerk"
+      ],
+      "why": "克劳特摇滚是战后德国对摇滚最彻底的重写：它把摇滚从美国蓝调里解放出来，交给重复、噪音与机器，后来被 Brian Eno、后朋克与电子乐奉为先驱。",
+      "track": {
+        "title": "Hallogallo",
+        "artist": "Neu!",
+        "year": 1972,
+        "note": "没有歌词，也没有独奏，鼓与贝斯以同一个速度不停向前，吉他像风一样叠在上面；听十分钟里那些细微的变化如何把重复变成催眠。"
+      },
+      "also": [
+        {
+          "title": "Vitamin C",
+          "artist": "Can",
+          "year": 1972
+        },
+        {
+          "title": "Autobahn",
+          "artist": "Kraftwerk",
+          "year": 1974
+        }
+      ]
+    },
+    {
+      "id": "space-rock",
+      "name": "太空摇滚",
+      "en": "Space Rock",
+      "branch": "迷幻与前卫",
+      "branchEn": "Psychedelic & Progressive",
+      "era": "1970s",
+      "origin": "英国",
+      "bpm": "80–140",
+      "energy": 58,
+      "tagline": "把吉他送进轨道，让合成器模拟失重。",
+      "description": "七十年代初，Hawkwind、Gong 与 Pink Floyd 把迷幻摇滚推向宇宙：合成器的高频振荡、漂浮的吉他回声、科幻歌词与即兴，一起模拟星际旅行。Hawkwind 与 Lemmy 的加入添上粗粝机车味，八十年代末 Spacemen 3 又把它接回噪音。",
+      "traits": [
+        "长音合成器",
+        "漂浮吉他",
+        "科幻主题",
+        "太空即兴"
+      ],
+      "artists": [
+        "Hawkwind",
+        "Gong",
+        "Spacemen 3"
+      ],
+      "why": "太空摇滚把迷幻的‘内太空’延伸到外太空：它证明摇滚可以没有情歌与英雄，只用音色、持续音和即兴就能制造失重，也为后摇、氛围与迷幻复兴提供宇宙尺度想象。",
+      "track": {
+        "title": "Silver Machine",
+        "artist": "Hawkwind",
+        "year": 1972,
+        "note": "合成器像涡轮一样升空，Lemmy 粗哑的嗓音半念半唱；听吉他、萨克斯与机械节拍一起加速，像骑上一辆冲向星云的摩托。"
+      },
+      "also": [
+        {
+          "title": "Set the Controls for the Heart of the Sun",
+          "artist": "Pink Floyd",
+          "year": 1968
+        },
+        {
+          "title": "Flying Teapot",
+          "artist": "Gong",
+          "year": 1973
+        }
+      ]
+    },
+    {
+      "id": "post-rock",
+      "name": "后摇",
+      "en": "Post-Rock",
+      "branch": "迷幻与前卫",
+      "branchEn": "Psychedelic & Progressive",
+      "era": "1990s",
+      "origin": "芝加哥 · 格拉斯哥",
+      "bpm": "70–140",
+      "energy": 62,
+      "tagline": "没有主唱，吉他照样把故事讲到山崩。",
+      "description": "九十年代，乐评人用‘后摇’形容一批用摇滚乐器做非摇滚结构的乐队：Talk Talk 与 Slint 铺路，Tortoise 与蒙特利尔的 Godspeed You! Black Emperor 把长段落、渐强与氛围推到前台。人声让位于动态，吉他像弦乐层层堆叠。",
+      "traits": [
+        "器乐叙事",
+        "渐强结构",
+        "氛围吉他",
+        "长曲式"
+      ],
+      "artists": [
+        "Mogwai",
+        "Tortoise",
+        "Godspeed You! Black Emperor"
+      ],
+      "why": "后摇把摇滚从主歌副歌里解放出来，让它像古典音乐和电影配乐一样经营时间与情绪；它证明电吉他不靠歌词也能说出宏大的东西，并影响了今天无数器乐与氛围乐队。",
+      "track": {
+        "title": "Your Hand in Mine",
+        "artist": "Explosions in the Sky",
+        "year": 2003,
+        "note": "两把吉他先像对话一样交替拨弦，鼓与贝斯慢慢加入，中段之后整首曲子沿着一级级台阶向上爬；听它如何不用一句歌词完成一次日出。"
+      },
+      "also": [
+        {
+          "title": "Mogwai Fear Satan",
+          "artist": "Mogwai",
+          "year": 1997
+        },
+        {
+          "title": "Storm",
+          "artist": "Godspeed You! Black Emperor",
+          "year": 2000
+        }
+      ]
+    },
+    {
+      "id": "math-rock",
+      "name": "数学摇滚",
+      "en": "Math Rock",
+      "branch": "迷幻与前卫",
+      "branchEn": "Psychedelic & Progressive",
+      "era": "1990s–2000s",
+      "origin": "美国 · 日本",
+      "bpm": "100–160",
+      "energy": 76,
+      "tagline": "拍子数不对？那就对了，跟着齿轮一起转。",
+      "description": "八十年代末的 Slint 与九十年代的 Don Caballero 把硬核朋克切成奇数拍与突兀停顿；Cap'n Jazz 与 American Football 又把它变成精密的声音：奇数拍交替、点弦吉他与鼓像钟表咬合，日本乐队添上明亮色彩。",
+      "traits": [
+        "奇数拍",
+        "点弦吉他",
+        "突兀停顿",
+        "精密鼓点"
+      ],
+      "artists": [
+        "Don Caballero",
+        "Toe",
+        "American Football"
+      ],
+      "why": "数学摇滚把摇滚的节奏组变成一台精密仪器：它证明技术不是炫技的同义词，复杂的拍子也可以承载脆弱与怀旧，并为今天从日本到英国的器乐吉他场景提供了共同语言。",
+      "track": {
+        "title": "Never Meant",
+        "artist": "American Football",
+        "year": 1999,
+        "note": "两把吉他先奏出一段闪亮的分解和弦，鼓与贝斯随后把拍子微微错开；听主唱近乎耳语地唱失恋，精密结构里全是松弛的伤感。"
+      },
+      "also": [
+        {
+          "title": "Goodbye",
+          "artist": "Toe",
+          "year": 2005
+        },
+        {
+          "title": "Atlas",
+          "artist": "Battles",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "punk-rock",
+      "name": "朋克摇滚",
+      "en": "Punk Rock",
+      "branch": "朋克与另类",
+      "branchEn": "Punk & Alternative",
+      "era": "1970s",
+      "origin": "纽约与伦敦",
+      "bpm": "150–200",
+      "energy": 93,
+      "tagline": "三个和弦，两分钟，把摇滚还回街头。",
+      "description": "1970 年代中期，纽约 CBGB 的 Ramones 把歌压到两分钟，Sex Pistols 与 The Clash 把它变成失业青年的火药桶。他们反叛臃肿的七十年代摇滚：没有独奏与概念专辑，只有高速鼓点、脏吉他、口号合唱和皮夹克；飙升的失业率给了噪音燃料。",
+      "traits": [
+        "三个和弦",
+        "高速鼓点",
+        "口号合唱",
+        "反独奏"
+      ],
+      "artists": [
+        "Ramones",
+        "Sex Pistols",
+        "The Clash"
+      ],
+      "why": "它证明门槛低可以是一种武器：三个和弦加一句真话就能上台，此后四十年的硬核、独立摇滚与流行朋克都在继承这份胆量。",
+      "track": {
+        "title": "Blitzkrieg Bop",
+        "artist": "Ramones",
+        "year": 1976,
+        "note": "不到三分钟，Joey Ramone 喊出 'Hey! Ho! Let's go!'，鼓点像松开闸门，吉他只顾往前冲。"
+      },
+      "also": [
+        {
+          "title": "Anarchy in the U.K.",
+          "artist": "Sex Pistols",
+          "year": 1976
+        },
+        {
+          "title": "London Calling",
+          "artist": "The Clash",
+          "year": 1979
+        }
+      ]
+    },
+    {
+      "id": "post-punk",
+      "name": "后朋克",
+      "en": "Post-Punk",
+      "branch": "朋克与另类",
+      "branchEn": "Punk & Alternative",
+      "era": "1970s–1980s",
+      "origin": "英国",
+      "bpm": "100–160",
+      "energy": 62,
+      "tagline": "朋克的愤怒冷却之后，留下冷光与回声。",
+      "description": "1977 年朋克点燃英国后，一批乐手把速度降下来，把空间让给贝斯、鼓机与回声。Joy Division 在曼彻斯特的录音棚里写下抑郁，Gang of Four 拆掉摇滚的骨架，The Cure 给它涂上哥特阴影；它保留朋克的反叛，却把愤怒转成冷峻的仪式。",
+      "traits": [
+        "低沉贝斯",
+        "冷峻吉他",
+        "鼓机",
+        "回声空间"
+      ],
+      "artists": [
+        "Joy Division",
+        "Gang of Four",
+        "The Cure"
+      ],
+      "why": "它把朋克的口号拆成碎片，用空间与克制重写摇滚的可能性，是哥特摇滚、独立摇滚、舞曲朋克乃至后来无数冷色调乐队的共同源头。",
+      "track": {
+        "title": "Love Will Tear Us Apart",
+        "artist": "Joy Division",
+        "year": 1980,
+        "note": "鼓被录得像从走廊尽头传来，高音贝斯挑着主旋律，Ian Curtis 用近乎平静的嗓音唱一场无声的崩塌。"
+      },
+      "also": [
+        {
+          "title": "Damaged Goods",
+          "artist": "Gang of Four",
+          "year": 1978
+        },
+        {
+          "title": "A Forest",
+          "artist": "The Cure",
+          "year": 1980
+        }
+      ]
+    },
+    {
+      "id": "grunge",
+      "name": "垃圾摇滚",
+      "en": "Grunge",
+      "branch": "朋克与另类",
+      "branchEn": "Punk & Alternative",
+      "era": "1980s–1990s",
+      "origin": "西雅图",
+      "bpm": "80–140",
+      "energy": 87,
+      "tagline": "西雅图的雨下进失真音箱，一代人的丧气被放大。",
+      "description": "1980 年代中期，西雅图的 Melvins 与 Mudhoney 把 Black Sabbath 的泥泞重金属和硬核朋克混在一起，Sub Pop 记下了它。1991 年《Nevermind》让风暴席卷全球：法兰绒衬衫、破牛仔裤、脏失真和拒绝英雄主义的丧气。",
+      "traits": [
+        "泥泞失真",
+        "慢速重型",
+        "法兰绒",
+        "自毁美学"
+      ],
+      "artists": [
+        "Nirvana",
+        "Pearl Jam",
+        "Soundgarden"
+      ],
+      "why": "它用最不精致的方式戳破了八十年代华丽金属的泡沫，让焦虑、抑郁与不自信第一次成为主流摇滚电台的主角，也宣告了另类摇滚时代的到来。",
+      "track": {
+        "title": "Smells Like Teen Spirit",
+        "artist": "Nirvana",
+        "year": 1991,
+        "note": "听四个强力和弦的循环，配上 Dave Grohl 像压路机一样的鼓；副歌看似粗野，其实是精确计算过的引爆点。"
+      },
+      "also": [
+        {
+          "title": "Alive",
+          "artist": "Pearl Jam",
+          "year": 1991
+        },
+        {
+          "title": "Black Hole Sun",
+          "artist": "Soundgarden",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "alternative-rock",
+      "name": "另类摇滚",
+      "en": "Alternative Rock",
+      "branch": "朋克与另类",
+      "branchEn": "Punk & Alternative",
+      "era": "1980s–1990s",
+      "origin": "美国",
+      "bpm": "90–150",
+      "energy": 68,
+      "tagline": "在主流电台之外长大，然后改写主流。",
+      "description": "1980 年代，大学电台与独立厂牌撑起主流之外的世界：R.E.M. 的 jangle 吉他、Pixies 的安静与爆发、Sonic Youth 的噪音。'Alternative' 本是唱片分类，1991 年后随 Nirvana 进入主流，成了一代人的共同语言。",
+      "traits": [
+        "大学电台",
+        "锯齿吉他",
+        "独立厂牌",
+        "安静到爆裂"
+      ],
+      "artists": [
+        "R.E.M.",
+        "Pixies",
+        "Sonic Youth"
+      ],
+      "why": "它像一把大伞，把硬核、噪音、民谣与流行都收进'主流之外'，并证明最有影响力的摇滚往往先在大学电台的深夜时段被听见，再反过来改写排行榜。",
+      "track": {
+        "title": "Losing My Religion",
+        "artist": "R.E.M.",
+        "year": 1991,
+        "note": "没有失真吉他，只有 Peter Buck 的曼陀林像一道不合时宜的光；副歌层层叠上人声，把失去信念唱成另类摇滚的通行证。"
+      },
+      "also": [
+        {
+          "title": "Where Is My Mind?",
+          "artist": "Pixies",
+          "year": 1988
+        },
+        {
+          "title": "Teen Age Riot",
+          "artist": "Sonic Youth",
+          "year": 1988
+        }
+      ]
+    },
+    {
+      "id": "hardcore-punk",
+      "name": "硬核朋克",
+      "en": "Hardcore Punk",
+      "branch": "朋克与另类",
+      "branchEn": "Punk & Alternative",
+      "era": "1980s",
+      "origin": "华盛顿 · 洛杉矶",
+      "bpm": "160–220",
+      "energy": 96,
+      "tagline": "把速度再拧快一格，把歌曲再剪短一半。",
+      "description": "七十年代末到八十年代，朋克的速度与怒火被推到极限：华盛顿的 Minor Threat、Bad Brains 与加州的 Black Flag 用更快的鼓、更短的歌和全年龄现场，搭起独立厂牌与传单的巡演网络。DIY 成了行动纲领，催生后硬核与垃圾摇滚。",
+      "traits": [
+        "极速鼓点",
+        "短促怒吼",
+        "DIY 网络",
+        "全年龄现场"
+      ],
+      "artists": [
+        "Black Flag",
+        "Minor Threat",
+        "Dead Kennedys"
+      ],
+      "why": "硬核朋克把朋克从伦敦时装店拽回地下车库：它建立了独立厂牌、自主巡演与全年龄演出的模板，让摇滚属于没有门路的孩子，也为四十年的地下重型音乐立下规矩。",
+      "track": {
+        "title": "Rise Above",
+        "artist": "Black Flag",
+        "year": 1981,
+        "note": "鼓点像连发拳头，吉他只管往前砸，Henry Rollins 把‘站起来’唱成自我救援；两分钟里没有一克多余的东西。"
+      },
+      "also": [
+        {
+          "title": "Straight Edge",
+          "artist": "Minor Threat",
+          "year": 1981
+        },
+        {
+          "title": "Holiday in Cambodia",
+          "artist": "Dead Kennedys",
+          "year": 1980
+        }
+      ]
+    },
+    {
+      "id": "shoegaze",
+      "name": "自赏",
+      "en": "Shoegaze",
+      "branch": "朋克与另类",
+      "branchEn": "Punk & Alternative",
+      "era": "1980s–1990s",
+      "origin": "英国",
+      "bpm": "85–130",
+      "energy": 75,
+      "tagline": "低头看地板，抬头已是漫天音墙。",
+      "description": "八十年代末到九十年代初的英国，My Bloody Valentine 把吉他埋进层层混响、颤音与反馈里；主唱低头盯着效果器，几乎不与观众对视，乐评人戏称他们为‘自赏’。人声像雾里的另一件乐器，旋律却意外甜美，1991 年的《Loveless》把音墙推向极致。",
+      "traits": [
+        "吉他音墙",
+        "混响踏板",
+        "雾化人声",
+        "甜美旋律"
+      ],
+      "artists": [
+        "My Bloody Valentine",
+        "Slowdive",
+        "Ride"
+      ],
+      "why": "自赏把吉他噪音变成一种温柔的庇护所：它证明最响的失真也可以用来包裹脆弱和梦幻，并在三十年后依然影响着一代又一代年轻乐队去把效果器踩到底。",
+      "track": {
+        "title": "Only Shallow",
+        "artist": "My Bloody Valentine",
+        "year": 1991,
+        "note": "鼓点一落，吉他像瀑布一样从左右两侧灌进来，人声被埋在混响深处；听那层噪声里怎样始终藏着一条清清楚楚的甜美旋律。"
+      },
+      "also": [
+        {
+          "title": "Alison",
+          "artist": "Slowdive",
+          "year": 1993
+        },
+        {
+          "title": "Vapour Trail",
+          "artist": "Ride",
+          "year": 1990
+        }
+      ]
+    },
+    {
+      "id": "indie-rock",
+      "name": "独立摇滚",
+      "en": "Indie Rock",
+      "branch": "独立与现代",
+      "branchEn": "Indie & Modern",
+      "era": "2000s",
+      "origin": "纽约与英国",
+      "bpm": "110–160",
+      "energy": 78,
+      "tagline": "回到车库，把摇滚重新接上廉价电流。",
+      "description": "2000 年前后，纽约的 The Strokes 与英国的 Arctic Monkeys 从沉闷的电台里杀出来：瘦腿裤、旧吉他、利落的鼓，像是对九十年代膨胀的另类摇滚做了减法。'独立'既指独立厂牌与 DIY 精神，也指先在小俱乐部和网络论坛赢下年轻人的姿态。",
+      "traits": [
+        "车库粗粝",
+        "复古吉他",
+        "节奏紧凑",
+        "DIY 精神"
+      ],
+      "artists": [
+        "The Strokes",
+        "The Libertines",
+        "Arctic Monkeys"
+      ],
+      "why": "在新金属与说唱金属占据电台的年代，它用复古西装和两把吉他提醒所有人：摇滚乐的魅力在于利落和灵气，而不是堆叠多少层音轨。",
+      "track": {
+        "title": "Last Nite",
+        "artist": "The Strokes",
+        "year": 2001,
+        "note": "Julian Casablancas 的人声裹在滤波失真里，像从隔壁对讲机传来；两把吉他各司其职，鼓从第一拍就不肯松手。"
+      },
+      "also": [
+        {
+          "title": "Seven Nation Army",
+          "artist": "The White Stripes",
+          "year": 2003
+        },
+        {
+          "title": "Take Me Out",
+          "artist": "Franz Ferdinand",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "emo",
+      "name": "情绪摇滚",
+      "en": "Emo",
+      "branch": "独立与现代",
+      "branchEn": "Indie & Modern",
+      "era": "1980s–2000s",
+      "origin": "华盛顿 · 中西部",
+      "bpm": "90–170",
+      "energy": 76,
+      "tagline": "把最私密的崩溃，唱成整座场馆的大合唱。",
+      "description": "八十年代中期，Rites of Spring 把自白与脆弱带进硬核朋克；九十年代它变成吉他与数学拍交织的 Midwest emo。2000 年代，Jimmy Eat World 与 Fall Out Boy 把它推向主流，青少年的心碎有了体育馆规模的合唱。",
+      "traits": [
+        "自白歌词",
+        "动态爆发",
+        "数学拍吉他",
+        "青春合唱"
+      ],
+      "artists": [
+        "Rites of Spring",
+        "Sunny Day Real Estate",
+        "Jimmy Eat World"
+      ],
+      "why": "情绪摇滚让摇滚重新允许脆弱：它把羞耻与自我怀疑从地下室唱到排行榜，教会一代人用失真吉他和破音嗓子说出平时不敢承认的话，也滋养着今天的独立与流行朋克。",
+      "track": {
+        "title": "The Middle",
+        "artist": "Jimmy Eat World",
+        "year": 2001,
+        "note": "失真吉他与鼓点直冲耳膜，主唱却在副歌里认真劝你‘做自己就好’；听那层叠的和声如何把一句安慰唱成全场举手的大合唱。"
+      },
+      "also": [
+        {
+          "title": "Seven",
+          "artist": "Sunny Day Real Estate",
+          "year": 1994
+        },
+        {
+          "title": "Sugar, We're Goin Down",
+          "artist": "Fall Out Boy",
+          "year": 2005
+        }
+      ]
+    },
+    {
+      "id": "garage-rock-revival",
+      "name": "车库摇滚复兴",
+      "en": "Garage Rock Revival",
+      "branch": "独立与现代",
+      "branchEn": "Indie & Modern",
+      "era": "2000s",
+      "origin": "底特律 · 纽约 · 瑞典",
+      "bpm": "120–165",
+      "energy": 86,
+      "tagline": "旧音箱、瘦腿裤，把六十年代的车库重新点着。",
+      "description": "2000 年前后，The White Stripes、The Strokes 与 The Hives 调头回到六十年代车库摇滚的粗粝蓝调、旧音箱和两分钟短曲。破音吉他、拍手与简陋录音，是对过度制作的新金属和泡泡糖流行的反弹，改写了摇滚的音色。",
+      "traits": [
+        "复古粗粝",
+        "破音吉他",
+        "短曲结构",
+        "旧音箱"
+      ],
+      "artists": [
+        "The White Stripes",
+        "The Strokes",
+        "The Hives"
+      ],
+      "why": "车库摇滚复兴用极简和复古给臃肿的主流摇滚减肥：它提醒所有人，两把吉他、一套鼓和几句真话就足够点燃一间俱乐部，也催生了 2000 年代独立摇滚的黄金期。",
+      "track": {
+        "title": "Fell in Love with a Girl",
+        "artist": "The White Stripes",
+        "year": 2001,
+        "note": "全曲不到两分钟，吉他被推到爆音的边缘，鼓点像在车库墙上反弹；听 Meg White 近乎原始的鼓怎样把每一拍都砸实。"
+      },
+      "also": [
+        {
+          "title": "Hate to Say I Told You So",
+          "artist": "The Hives",
+          "year": 2000
+        },
+        {
+          "title": "12:51",
+          "artist": "The Strokes",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "id": "post-punk-revival",
+      "name": "后朋克复兴",
+      "en": "Post-Punk Revival",
+      "branch": "独立与现代",
+      "branchEn": "Indie & Modern",
+      "era": "2000s",
+      "origin": "纽约 · 英国",
+      "bpm": "115–155",
+      "energy": 82,
+      "tagline": "冷贝斯与切分吉他，重新教会摇滚跳舞。",
+      "description": "2000 年代初，Interpol、The Rapture 与 Franz Ferdinand、Bloc Party 翻出后朋克的旧箱子：Gang of Four 式的切分吉他、冷贝斯与舞曲鼓点，让摇滚重新适合扭动身体，把七十年代的紧张感接进俱乐部。",
+      "traits": [
+        "冷感贝斯",
+        "切分吉他",
+        "舞曲鼓点",
+        "阴郁时髦"
+      ],
+      "artists": [
+        "Interpol",
+        "Franz Ferdinand",
+        "Bloc Party"
+      ],
+      "why": "后朋克复兴让跳舞的摇滚在 2000 年代复活：它把朋克、迪斯科与独立审美重新接线，证明吉他乐队不必怀旧也能让俱乐部起舞，也影响了今天的后朋克场景。",
+      "track": {
+        "title": "Obstacle 1",
+        "artist": "Interpol",
+        "year": 2002,
+        "note": "低沉的嗓音压在两条交错的吉他上，贝斯与鼓却一直向前推；听副歌突然拔高的吉他，像在冷色调的夜里划亮一根火柴。"
+      },
+      "also": [
+        {
+          "title": "Banquet",
+          "artist": "Bloc Party",
+          "year": 2005
+        },
+        {
+          "title": "House of Jealous Lovers",
+          "artist": "The Rapture",
+          "year": 2002
+        }
+      ]
+    },
+    {
+      "id": "slowcore",
+      "name": "慢核",
+      "en": "Slowcore",
+      "branch": "独立与现代",
+      "branchEn": "Indie & Modern",
+      "era": "1990s",
+      "origin": "美国",
+      "bpm": "50–85",
+      "energy": 26,
+      "tagline": "把音量旋钮拧小，让沉默震耳欲聋。",
+      "description": "九十年代，明尼苏达的 Low、旧金山的 Red House Painters 与波士顿的 Galaxie 500 把摇滚速度降到近乎静止：缓慢的鼓、稀疏的吉他、低语般的演唱和大片留白。乐评人叫它‘sadcore’，与喧闹的垃圾摇滚相反，用克制与沉默放大忧郁。",
+      "traits": [
+        "极慢速度",
+        "稀疏编配",
+        "低语演唱",
+        "大片留白"
+      ],
+      "artists": [
+        "Low",
+        "Red House Painters",
+        "Galaxie 500"
+      ],
+      "why": "慢核证明了安静同样可以是一种重型：它不靠音量和速度，而靠留白与耐心逼你直面情绪，为后来的氛围、独立民谣与卧室流行提供了一种把‘慢’当作美学立场的可能。",
+      "track": {
+        "title": "Words",
+        "artist": "Low",
+        "year": 1994,
+        "note": "鼓、贝斯和吉他都慢得像在挪动，人声轻得几乎要散掉；听副歌的和声如何在极低音量里一点点浮上来，安静却压得人喘不过气。"
+      },
+      "also": [
+        {
+          "title": "All Mixed Up",
+          "artist": "Red House Painters",
+          "year": 1992
+        },
+        {
+          "title": "Tugboat",
+          "artist": "Galaxie 500",
+          "year": 1988
+        }
+      ]
+    },
+    {
+      "id": "noise-rock",
+      "name": "噪音摇滚",
+      "en": "Noise Rock",
+      "branch": "独立与现代",
+      "branchEn": "Indie & Modern",
+      "era": "1980s–1990s",
+      "origin": "纽约 · 芝加哥",
+      "bpm": "90–150",
+      "energy": 93,
+      "tagline": "把吉他插进电锯，把歌曲拆成一堆反馈。",
+      "description": "八十年代，纽约的 Sonic Youth 与芝加哥的 Big Black 把朋克的攻击性交给反馈、失谐与噪音本身：吉他像电锯，鼓像在拆房子。九十年代，The Jesus Lizard 与 Boris 把它推得更极端；它承接 No Wave，也为后摇铺路。",
+      "traits": [
+        "反馈噪音",
+        "失谐吉他",
+        "重型节奏",
+        "无旋律冲击"
+      ],
+      "artists": [
+        "Sonic Youth",
+        "Big Black",
+        "The Jesus Lizard"
+      ],
+      "why": "噪音摇滚把‘难听’变成一种自觉的美学：它逼问摇滚能承受多少混乱，也把吉他音色从旋律的仆从变成独立的主角，后来许多实验摇滚都在它炸开的裂缝里取过材。",
+      "track": {
+        "title": "Kerosene",
+        "artist": "Big Black",
+        "year": 1986,
+        "note": "鼓机像节拍器般冷酷，Steve Albini 的吉他顶着失谐与反馈往前碾；听副歌那句重复的嘶吼如何被噪音推成工业事故。"
+      },
+      "also": [
+        {
+          "title": "Kool Thing",
+          "artist": "Sonic Youth",
+          "year": 1990
+        },
+        {
+          "title": "Then Comes Dudley",
+          "artist": "The Jesus Lizard",
+          "year": 1991
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "艺术摇滚",
+      "en": "Art Rock",
+      "desc": "把摇滚当作艺术计划：受艺术学校与先锋音乐影响，用观念、戏剧与实验音色做唱片；它比前卫摇滚更重概念与短曲，而不只是炫技。",
+      "track": "Queen — Bohemian Rhapsody (1975)"
+    },
+    {
+      "name": "石人摇滚",
+      "en": "Stoner Rock",
+      "desc": "九十年代初从沙漠小镇长出来：把 Black Sabbath 的泥泞 riff 放慢、加重，再裹上迷幻摇滚的烟尘，像一场永远不散的午后沙尘暴。",
+      "track": "Kyuss — Green Machine (1992)"
+    },
+    {
+      "name": "工业摇滚",
+      "en": "Industrial Rock",
+      "desc": "把机器噪音、金属敲击与鼓机带进摇滚：八十年代末从芝加哥到克利夫兰的地下场景成形，让失真吉他像液压机一样压过旋律。",
+      "track": "Nine Inch Nails — Head Like a Hole (1989)"
+    },
+    {
+      "name": "后硬核",
+      "en": "Post-Hardcore",
+      "desc": "硬核朋克的速度配上更复杂的动态、旋律与情绪：八十年代末从华盛顿与芝加哥出发，把怒火拧成忽而安静忽而爆裂的吉他叙事。",
+      "track": "Fugazi — Waiting Room (1989)"
+    },
+    {
+      "name": "南方摇滚",
+      "en": "Southern Rock",
+      "desc": "美国南方把布鲁斯、乡村与布吉吉他放进摇滚：三把吉他互相对话，歌里是公路、沼泽、啤酒与输掉的那一场；Lynyrd Skynyrd 是它的旗手。",
+      "track": "Lynyrd Skynyrd — Free Bird (1973)"
+    },
+    {
+      "name": "哥特摇滚",
+      "en": "Gothic Rock",
+      "desc": "后朋克的黑暗分支：低沉阴冷的贝斯、沉重鼓声、回响吉他与吸血鬼式的戏剧化造型，把恐惧、浪漫与死亡跳成一支慢舞。",
+      "track": "Bauhaus — Bela Lugosi's Dead (1979)"
+    },
+    {
+      "name": "新迷幻",
+      "en": "Neo-Psychedelia",
+      "desc": "每隔十年就重返一次的迷幻复兴：从八十年代的 Paisley Underground 到 Tame Impala 与 MGMT，用新的录音手段重新调制七十年代的万花筒。",
+      "track": "Tame Impala — Elephant (2012)"
+    },
+    {
+      "name": "滑板朋克",
+      "en": "Skate Punk",
+      "desc": "八十年代加州滑板场配乐的直系后代：高速鼓点、旋律化副歌与硬核体能，九十年代由 NOFX、Pennywise 等乐队变成全球青年的速度与热血。",
+      "track": "NOFX — Linoleum (1994)"
+    }
+  ]
+}

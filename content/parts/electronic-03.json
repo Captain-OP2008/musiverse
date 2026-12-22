@@ -1,0 +1,1356 @@
+{
+  "family": "electronic",
+  "branches": [
+    {
+      "name": "合成器浪潮与复古",
+      "en": "Synthwave & Retro"
+    },
+    {
+      "name": "车库与碎拍",
+      "en": "Garage & Breaks"
+    },
+    {
+      "name": "全球俱乐部",
+      "en": "Global Club"
+    },
+    {
+      "name": "足步与俱乐部",
+      "en": "Footwork & Club"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "darksynth",
+      "name": "暗黑合成器",
+      "en": "Darksynth",
+      "branch": "合成器浪潮与复古",
+      "branchEn": "Synthwave & Retro",
+      "era": "2010s",
+      "origin": "法国 · 美国",
+      "bpm": "90–140",
+      "energy": 78,
+      "tagline": "把霓虹调成血色，合成器露出獠牙。",
+      "description": "2010 年代初，Perturbator 与 Carpenter Brut 把 synthwave 的怀旧配方加上金属吉他、工业鼓点与恐怖片配乐式低频，造出更沉重的 darksynth。它更暗更快，常用于赛博朋克与恐怖影像，2015 年后与重金属场景合流。",
+      "traits": [
+        "失真合成器",
+        "金属吉他",
+        "工业鼓点",
+        "恐怖片氛围"
+      ],
+      "artists": [
+        "Perturbator",
+        "Carpenter Brut",
+        "GosT"
+      ],
+      "why": "Darksynth 把八十年代恐怖片与重金属记忆接进合成器，让怀旧不再只是温柔夜色，也能是压迫神经的午夜追逐，证明复古美学可以很锋利。",
+      "track": {
+        "title": "Turbo Killer",
+        "artist": "Carpenter Brut",
+        "year": 2015,
+        "note": "音墙般的合成器贝斯与失真鼓点像午夜飞车追逐；中段吉他独奏撕开霓虹，把复古未来推向暴烈。"
+      },
+      "also": [
+        {
+          "title": "Humans Are Such Easy Prey",
+          "artist": "Perturbator",
+          "year": 2014
+        },
+        {
+          "title": "Roller Mobster",
+          "artist": "Carpenter Brut",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "outrun",
+      "name": "逃逸",
+      "en": "Outrun",
+      "branch": "合成器浪潮与复古",
+      "branchEn": "Synthwave & Retro",
+      "era": "2000s–2010s",
+      "origin": "网络 · 法国",
+      "bpm": "100–130",
+      "energy": 62,
+      "tagline": "踩下油门，让合成器领你逃向 1986。",
+      "description": "Outrun 得名于 1986 年世嘉赛车游戏《OutRun》，2000 年代后期由网络制作人复兴。它比 synthwave 更贴近八十年代 disco 与 electro 的律动，鼓机扎实、贝斯跳跃，像沿海公路上的敞篷车。",
+      "traits": [
+        "赛车律动",
+        "跳跃贝斯",
+        "模拟合成器",
+        "八十年代"
+      ],
+      "artists": [
+        "Kavinsky",
+        "Lazerhawk",
+        "Mitch Murder"
+      ],
+      "why": "Outrun 把电子游戏里的速度感变成音乐类型：它不靠黑暗或宏大，而用干净利落的鼓机与贝斯让听众握住方向盘，至今仍与复古赛车游戏共享这套语言。",
+      "track": {
+        "title": "Overdrive",
+        "artist": "Lazerhawk",
+        "year": 2010,
+        "note": "跳跃的贝斯与清亮合成器旋律一路向前，鼓机像仪表盘指针稳步爬升；没有多余暗色，只有八十年代公路与霓虹的纯粹速度感。"
+      },
+      "also": [
+        {
+          "title": "ProtoVision",
+          "artist": "Kavinsky",
+          "year": 2012
+        },
+        {
+          "title": "Ravaged Skies",
+          "artist": "Mitch Murder",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "vaporwave",
+      "name": "蒸汽波",
+      "en": "Vaporwave",
+      "branch": "合成器浪潮与复古",
+      "branchEn": "Synthwave & Retro",
+      "era": "2010s",
+      "origin": "网络",
+      "bpm": "60–90",
+      "energy": 28,
+      "tagline": "把八十年代商场音乐泡进混响，直到它融化。",
+      "description": "2010 年前后，Vektroid 等制作人把八十年代 smooth jazz、city pop 与电梯音乐降速切片、加满混响。Macintosh Plus 的《リサフランク420 / 現代のコンピュー》成为旗手；它既是消费主义讽刺画，也是数字乡愁。",
+      "traits": [
+        "降速采样",
+        "大混响",
+        "消费主义",
+        "拼贴怀旧"
+      ],
+      "artists": [
+        "Macintosh Plus",
+        "James Ferraro",
+        "2814"
+      ],
+      "why": "Vaporwave 是互联网时代由梗图驱动的音乐运动：它把商场背景音变成幽灵，启发了 Future Funk、Mallsoft 与 lo-fi 美学。",
+      "track": {
+        "title": "リサフランク420 / 現代のコンピュー",
+        "artist": "Macintosh Plus",
+        "year": 2011,
+        "note": "Diana Ross 的慢板情歌被降速、切碎，裹进巨大混响；熟悉旋律忽然陌生，像在空商场里听见自己青春的电梯音乐。"
+      },
+      "also": [
+        {
+          "title": "Linden Dollars",
+          "artist": "James Ferraro",
+          "year": 2011
+        },
+        {
+          "title": "花の専門店",
+          "artist": "Macintosh Plus",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "future-funk",
+      "name": "未来放克",
+      "en": "Future Funk",
+      "branch": "合成器浪潮与复古",
+      "branchEn": "Synthwave & Retro",
+      "era": "2010s",
+      "origin": "网络 · 日本",
+      "bpm": "110–128",
+      "energy": 74,
+      "tagline": "霓虹糖片般的城市流行，一口跳进舞池。",
+      "description": "2010 年代初从 vaporwave 分岔，Future Funk 把八十年代日本 city pop 与放克提速、切碎、加上四四拍，重新变成舞池炸弹。Saint Pepsi、Macross 82-99 与 Yung Bae 用动漫采样与明亮贝斯拼出快乐怀旧。",
+      "traits": [
+        "都市流行采样",
+        "切碎人声",
+        "明亮贝斯",
+        "四四拍"
+      ],
+      "artists": [
+        "Saint Pepsi",
+        "Macross 82-99",
+        "Yung Bae"
+      ],
+      "why": "Future Funk 把 vaporwave 的忧郁翻面成快乐：它让被遗忘的日本都市流行在全球舞池复活，也证明采样与拼贴仍能制造新的身体语言。",
+      "track": {
+        "title": "Horsey (feat. Sarah Bonito)",
+        "artist": "Macross 82-99",
+        "year": 2014,
+        "note": "动漫采样与放克吉他刚响起，四四拍鼓点就把人拽进舞池；细碎人声像糖纸撒在贝斯上，是 Future Funk 的招牌拼贴。"
+      },
+      "also": [
+        {
+          "title": "Better",
+          "artist": "Saint Pepsi",
+          "year": 2013
+        },
+        {
+          "title": "Selfish High Heels",
+          "artist": "Yung Bae, Macross 82-99 & Harrison",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "mallsoft",
+      "name": "商场软波",
+      "en": "Mallsoft",
+      "branch": "合成器浪潮与复古",
+      "branchEn": "Synthwave & Retro",
+      "era": "2010s",
+      "origin": "网络",
+      "bpm": "60–100",
+      "energy": 18,
+      "tagline": "空荡商场里，喇叭还在播放八十年代的黄昏。",
+      "description": "2010 年代初，Vaporwave 分出 Mallsoft：制作人把购物中心、喷泉与电梯里的背景音乐拉远、加满混响，像在倒闭商场听广播。Disconscious 的《Hologram Plaza》与 Dan Mason 把轻爵士与公告回声拼成消费主义遗迹。",
+      "traits": [
+        "商场回声",
+        "电梯音乐",
+        "轻爵士采样",
+        "空旷混响"
+      ],
+      "artists": [
+        "Disconscious",
+        "Dan Mason",
+        "猫 シ Corp."
+      ],
+      "why": "Mallsoft 把消费空间最没有攻击性的背景音乐抽空，只留下温柔而哀伤的回声；它记录的不是商场，而是那种“一切都已关门”的世纪末怀旧感。",
+      "track": {
+        "title": "Make Me Love You",
+        "artist": "Dan Mason",
+        "year": 2017,
+        "note": "慢拍合成器与柔软人声像从商场广播里飘出，被混响拉得很远；旋律在电梯、喷泉与空店铺之间打转，把整座购物中心唱成黄昏。"
+      },
+      "also": [
+        {
+          "title": "Vapora",
+          "artist": "Disconscious",
+          "year": 2017
+        },
+        {
+          "title": "Insomnia",
+          "artist": "Dan Mason",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "id": "witch-house",
+      "name": "女巫浩室",
+      "en": "Witch House",
+      "branch": "合成器浪潮与复古",
+      "branchEn": "Synthwave & Retro",
+      "era": "2000s–2010s",
+      "origin": "网络 · 美国",
+      "bpm": "60–120",
+      "energy": 38,
+      "tagline": "三角符号、降调人声与低音，午夜仪式开始。",
+      "description": "2009 年前后，Salem、oOoOO 与 CRIM3S 等网络音乐人，把南方说唱的慢速鼓点、shoegaze 噪声墙与哥特美学的三角符号混在一起。Witch House 的人声被降调、拖长、浸在混响里，速度接近心跳，是 2010 年代初最神秘的网络亚文化。",
+      "traits": [
+        "降调人声",
+        "慢速鼓点",
+        "噪声墙",
+        "哥特符号"
+      ],
+      "artists": [
+        "SALEM",
+        "oOoOO",
+        "CRIM3S"
+      ],
+      "why": "Witch House 把嘻哈低音、哥特与实验噪声压进同一片黑暗，让舞曲显得像仪式而非派对；它虽短暂，却为后来 wave 与暗黑网络美学铺好了路。",
+      "track": {
+        "title": "King Night",
+        "artist": "SALEM",
+        "year": 2010,
+        "note": "被降调的人声像从地窖传来，缓慢鼓点与轰鸣低音压得胸口发闷；噪声墙忽远忽近，三分钟像一场没有出口的午夜仪式。"
+      },
+      "also": [
+        {
+          "title": "Sedsumting",
+          "artist": "oOoOO",
+          "year": 2010
+        },
+        {
+          "title": "Lost",
+          "artist": "CRIM3S",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "chillwave",
+      "name": "寒潮",
+      "en": "Chillwave",
+      "branch": "合成器浪潮与复古",
+      "branchEn": "Synthwave & Retro",
+      "era": "2000s–2010s",
+      "origin": "美国",
+      "bpm": "90–115",
+      "energy": 42,
+      "tagline": "夏日卧室里的磁带噪音，像晒化的泳池。",
+      "description": "2009 年前后，博客音乐圈把 chillwave 推成潮流：Washed Out、Toro y Moi 与 Memory Tapes 在卧室用磁带、采样与合唱效果，做出被阳光晒褪色的合成器流行。它比 synthwave 柔软松散，是独立博客时代的夏日原声。",
+      "traits": [
+        "磁带噪音",
+        "合唱合成器",
+        "摇摆节拍",
+        "夏日朦胧"
+      ],
+      "artists": [
+        "Washed Out",
+        "Toro y Moi",
+        "Memory Tapes"
+      ],
+      "why": "Chillwave 是博客时代第一个完全由网络品味孵化的流派：它把八十年代的柔软记忆做成低保真夏日，也预演了后来卧室流行与 lo-fi 节拍的亲密感。",
+      "track": {
+        "title": "Feel It All Around",
+        "artist": "Washed Out",
+        "year": 2009,
+        "note": "晕开的合成器、缓慢鼓点与慵懒男声像透过起雾车窗看夏日泳池；磁带底噪把声音磨软，它成了《Portlandia》的主题曲。"
+      },
+      "also": [
+        {
+          "title": "Blessa",
+          "artist": "Toro y Moi",
+          "year": 2009
+        },
+        {
+          "title": "Polish Girl",
+          "artist": "Neon Indian",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "uk-garage",
+      "name": "英式车库",
+      "en": "UK Garage",
+      "branch": "车库与碎拍",
+      "branchEn": "Garage & Breaks",
+      "era": "1990s",
+      "origin": "伦敦",
+      "bpm": "128–135",
+      "energy": 68,
+      "tagline": "伦敦地下，把浩室剪成摇摆的闪电。",
+      "description": "1990 年代中，伦敦 DJ 把 garage house 的唱腔与 jungle 的碎鼓拼在一起，加速到 130 BPM，形成 UK Garage。它保留灵魂人声，又用跳跃鼓组让人群摇摆；Artful Dodger 的《Re-Rewind》把它带进流行榜。",
+      "traits": [
+        "切分鼓点",
+        "灵魂人声",
+        "跳跃低音",
+        "伦敦地下"
+      ],
+      "artists": [
+        "Artful Dodger",
+        "MJ Cole",
+        "Todd Edwards"
+      ],
+      "why": "UK Garage 是九十年代英国低音音乐的枢纽：它把浩室温度与 jungle 的节奏相接，否则就没有 2-Step、grime 与 dubstep。",
+      "track": {
+        "title": "Re-Rewind (The Crowd Say Bo Selecta)",
+        "artist": "Artful Dodger feat. Craig David",
+        "year": 1999,
+        "note": "Craig David 的顺滑人声刚落地，切分鼓点与弹跳低音立刻点亮舞池；这是九十年代末伦敦车库最明亮、最会唱的一刻。"
+      },
+      "also": [
+        {
+          "title": "Sincere",
+          "artist": "MJ Cole",
+          "year": 1998
+        },
+        {
+          "title": "Sweet Like Chocolate",
+          "artist": "Shanks & Bigfoot",
+          "year": 1999
+        }
+      ]
+    },
+    {
+      "id": "2-step",
+      "name": "两步",
+      "en": "2-Step",
+      "branch": "车库与碎拍",
+      "branchEn": "Garage & Breaks",
+      "era": "1990s–2000s",
+      "origin": "伦敦",
+      "bpm": "130–135",
+      "energy": 64,
+      "tagline": "鼓点跳过第二拍，空隙里全是低音与人声。",
+      "description": "1990 年代末，UK Garage 的鼓组被拆成“两步”：底鼓与军鼓错开，破碎的 hi-hat 与切分低音在空洞里穿梭。它给了 R&B 人声更多呼吸空间，催生 MJ Cole 等制作人；后来的 grime 与 dubstep 都从这片空隙里长出来。",
+      "traits": [
+        "错位鼓点",
+        "切分低音",
+        "灵魂唱腔",
+        "空间留白"
+      ],
+      "artists": [
+        "MJ Cole",
+        "Zed Bias",
+        "Artful Dodger"
+      ],
+      "why": "2-Step 用最少的鼓点制造最大的摇晃：它证明舞曲不必靠连续重拍，也能靠空隙与错位让人失控，是英国低音音乐最有辨识度的节奏发明之一。",
+      "track": {
+        "title": "Flowers",
+        "artist": "Sweet Female Attitude",
+        "year": 2000,
+        "note": "轻盈女声与钢琴动机飘在错位的两步鼓点上，低音在空隙里轻轻一推；甜美的流行旋律下面，是 2-Step 最典型的摇晃结构。"
+      },
+      "also": [
+        {
+          "title": "Do You Really Like It?",
+          "artist": "DJ Pied Piper & The Masters of Ceremonies",
+          "year": 2001
+        },
+        {
+          "title": "Stone Cold",
+          "artist": "Groove Chronicles",
+          "year": 1998
+        }
+      ]
+    },
+    {
+      "id": "speed-garage",
+      "name": "极速车库",
+      "en": "Speed Garage",
+      "branch": "车库与碎拍",
+      "branchEn": "Garage & Breaks",
+      "era": "1990s",
+      "origin": "伦敦 · 谢菲尔德",
+      "bpm": "130–140",
+      "energy": 79,
+      "tagline": "把低音拉长、鼓点压实，车库踩下油门。",
+      "description": "1990 年代中期，伦敦与谢菲尔德的 DJ 给 UK Garage 加上更重的 sub-bass、ragga 人声切片与 jungle 式鼓组，推到 135 BPM，形成 Speed Garage。它比 2-Step 更连续、更凶，把低音推进主流俱乐部。",
+      "traits": [
+        "深潜低音",
+        "雷鬼采样",
+        "连续鼓点",
+        "时间拉伸"
+      ],
+      "artists": [
+        "Armand Van Helden",
+        "Tuff Jam",
+        "Double 99"
+      ],
+      "why": "Speed Garage 把车库的优雅换成肾上腺素，把低音推到英国舞池中央；它是 jungle、garage 与 bassline 之间的关键一环。",
+      "track": {
+        "title": "RIP Groove",
+        "artist": "Double 99",
+        "year": 1997,
+        "note": "低音像拉长的橡皮筋从舞池底部弹起，时间拉伸的人声碎片与密集鼓点一路加速；这是 Speed Garage 最著名的重拳。"
+      },
+      "also": [
+        {
+          "title": "Gunman",
+          "artist": "187 Lockdown",
+          "year": 1997
+        },
+        {
+          "title": "Spin Spin Sugar (Armand's Dark Garage Mix)",
+          "artist": "Sneaker Pimps",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "bassline",
+      "name": "贝斯线",
+      "en": "Bassline",
+      "branch": "车库与碎拍",
+      "branchEn": "Garage & Breaks",
+      "era": "2000s",
+      "origin": "谢菲尔德 · 英格兰北部",
+      "bpm": "130–140",
+      "energy": 78,
+      "tagline": "谢菲尔德夜店里，低音像橡皮筋一样弹跳。",
+      "description": "2000 年代初，英格兰北部的谢菲尔德与利兹从车库与 2-Step 中长出一种更弹、更花哨的低音音乐，最初叫 bassline 或 Niche（得名于谢菲尔德夜店）。低音线像合成器独奏般翻滚，2007 年随 T2 的《Heartbroken》冲上主流。",
+      "traits": [
+        "弹跳低音",
+        "花哨合成",
+        "闪亮女声",
+        "北方夜店"
+      ],
+      "artists": [
+        "T2",
+        "DJ Q",
+        "Katy B"
+      ],
+      "why": "Bassline 把低音从节奏组里解放出来，变成主角般的旋律乐器；它在北部夜店培养出一代听众，也影响了 Katy B 与 bass house。",
+      "track": {
+        "title": "Heartbroken",
+        "artist": "T2 feat. Jodie Aysha",
+        "year": 2007,
+        "note": "Jodie Aysha 的嗓音委屈，低音线花哨地翻滚；伤心歌词与弹跳节奏的错位，正是 bassline 的迷人之处。"
+      },
+      "also": [
+        {
+          "title": "Katy On a Mission",
+          "artist": "Katy B",
+          "year": 2010
+        },
+        {
+          "title": "You Wot!",
+          "artist": "DJ Q feat. MC Bonez",
+          "year": 2008
+        }
+      ]
+    },
+    {
+      "id": "breakbeat",
+      "name": "碎拍",
+      "en": "Breakbeat",
+      "branch": "车库与碎拍",
+      "branchEn": "Garage & Breaks",
+      "era": "1980s–1990s",
+      "origin": "英国 · 美国",
+      "bpm": "125–150",
+      "energy": 76,
+      "tagline": "把鼓手的切分循环进机器，让舞池永远踩不稳。",
+      "description": "碎拍以采样《Amen, Brother》或《Funky Drummer》的放克鼓组为核心。1980 年代它进入嘻哈与 acid house，1990 年代在英国分化为 jungle、big beat 与 breaks，成为锐舞现场的暴力美学。",
+      "traits": [
+        "放克碎鼓",
+        "切分节奏",
+        "采样鼓组",
+        "锐舞能量"
+      ],
+      "artists": [
+        "The Prodigy",
+        "Leftfield",
+        "The Chemical Brothers"
+      ],
+      "why": "碎拍让电子舞曲重新拥有鼓手的汗水：它把被机器取代的现场鼓组变成可无限重组的素材，是 jungle、big beat、breakcore 与流行歌语法。",
+      "track": {
+        "title": "Breathe",
+        "artist": "The Prodigy",
+        "year": 1996,
+        "note": "失真贝斯与尖叫合成器压在碎鼓上，鼓手式重击被机器反复切割；摇滚的暴躁与锐舞的失控焊在一起，是 90 年代最猛的舞池记忆。"
+      },
+      "also": [
+        {
+          "title": "Open Up",
+          "artist": "Leftfield",
+          "year": 1993
+        },
+        {
+          "title": "Block Rockin' Beats",
+          "artist": "The Chemical Brothers",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "big-beat",
+      "name": "大节拍",
+      "en": "Big Beat",
+      "branch": "车库与碎拍",
+      "branchEn": "Garage & Breaks",
+      "era": "1990s",
+      "origin": "英国",
+      "bpm": "120–140",
+      "energy": 82,
+      "tagline": "肥厚碎拍配上摇滚吉他，锐舞变得可以砸墙。",
+      "description": "1990 年代中期，Skint 等厂牌把碎拍、acid、放克与摇滚采样塞进重型节拍，制造出 Big Beat；The Chemical Brothers 与 Fatboy Slim 把它带进体育场与广告，让英国锐舞在九十年代末再次统治流行。",
+      "traits": [
+        "重型碎拍",
+        "摇滚采样",
+        "酸性音效",
+        "球场体量"
+      ],
+      "artists": [
+        "The Chemical Brothers",
+        "Fatboy Slim",
+        "The Prodigy"
+      ],
+      "why": "Big Beat 是九十年代锐舞与摇滚能量的最后一次大众狂欢：它把地下碎拍压缩成三分钟重击，虽被广告用滥，却让一整代人感到电子乐可以如此蛮横。",
+      "track": {
+        "title": "Praise You",
+        "artist": "Fatboy Slim",
+        "year": 1998,
+        "note": "灵魂乐采样被剪成欢快口号，钢琴与厚重碎拍一同推进；又憨又燃，是 Big Beat 打进全球流行榜的完美样本。"
+      },
+      "also": [
+        {
+          "title": "The Rockafeller Skank",
+          "artist": "Fatboy Slim",
+          "year": 1998
+        },
+        {
+          "title": "Setting Sun",
+          "artist": "The Chemical Brothers",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "id": "nu-skool-breaks",
+      "name": "新派碎拍",
+      "en": "Nu Skool Breaks",
+      "branch": "车库与碎拍",
+      "branchEn": "Garage & Breaks",
+      "era": "1990s–2000s",
+      "origin": "英国",
+      "bpm": "130–145",
+      "energy": 84,
+      "tagline": "退去大节拍的广告味，碎拍重回地下与黑暗。",
+      "description": "1990 年代末，当 Big Beat 被广告消耗殆尽，英国与澳洲制作人把碎拍做回更硬更黑的地下版本：更重低音与酸性合成器，形成 Nu Skool Breaks；Plump DJs 与 Stanton Warriors 是代表，后来演化出 psybreaks。",
+      "traits": [
+        "黑暗碎拍",
+        "酸性合成器",
+        "超重低音",
+        "地下俱乐部"
+      ],
+      "artists": [
+        "Plump DJs",
+        "Stanton Warriors",
+        "Adam Freeland"
+      ],
+      "why": "Nu Skool Breaks 把碎拍从电视广告里救回仓库：它证明大节拍退潮后，breaks 仍能靠更坚硬的低音与更复杂的鼓组继续进化。",
+      "track": {
+        "title": "We Want Your Soul",
+        "artist": "Adam Freeland",
+        "year": 2003,
+        "note": "独白与扭曲人声压在碎拍上，低音像推土机碾过舞池；它带着反消费主义的怒气，是 Nu Skool Breaks 锋利的宣言。"
+      },
+      "also": [
+        {
+          "title": "The Push",
+          "artist": "Plump DJs",
+          "year": 2000
+        },
+        {
+          "title": "Finished Symphony",
+          "artist": "Hybrid",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "grime",
+      "name": "格莱姆",
+      "en": "Grime",
+      "branch": "车库与碎拍",
+      "branchEn": "Garage & Breaks",
+      "era": "2000s",
+      "origin": "伦敦东区",
+      "bpm": "138–142",
+      "energy": 70,
+      "tagline": "冰凉的合成器旋律，配上伦敦东区的快嘴。",
+      "description": "2001 年前后，伦敦东区的 Wiley、Dizzee Rascal 把车库的 2-Step 抽掉甜美人声，加速到 140 BPM，加入冰冷合成器与快速 MC 念白，形成 Grime。它从 pirate 电台与地下室出发，后来成为英国最重要的青年文化出口之一。",
+      "traits": [
+        "冰冷合成器",
+        "快速念白",
+        "碎拍底鼓",
+        "东伦敦"
+      ],
+      "artists": [
+        "Wiley",
+        "Dizzee Rascal",
+        "Skepta"
+      ],
+      "why": "Grime 让英国地下 MC 文化第一次拥有自己的节奏与美学：它粗糙、直接、带着伦敦冬天的冷气，后来通过 Skepta 与 Stormzy 反攻主流。",
+      "track": {
+        "title": "I Luv U",
+        "artist": "Dizzee Rascal",
+        "year": 2003,
+        "note": "机器人般重复的合成器与碎拍底鼓相撞，Dizzee 用近乎耳语的快嘴唱出少年心事；粗糙、紧张，却让英国地下说唱换了语言。"
+      },
+      "also": [
+        {
+          "title": "Wearing My Rolex",
+          "artist": "Wiley",
+          "year": 2008
+        },
+        {
+          "title": "That's Not Me",
+          "artist": "Skepta feat. JME",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "id": "afro-house",
+      "name": "非洲浩室",
+      "en": "Afro House",
+      "branch": "全球俱乐部",
+      "branchEn": "Global Club",
+      "era": "2000s–2010s",
+      "origin": "南非 · 安哥拉",
+      "bpm": "118–126",
+      "energy": 72,
+      "tagline": "南非的鼓点走进浩室，低音像草原的风。",
+      "description": "2000 年代，南非制作人把浩室四拍与非洲手鼓、部落吟唱、marimba 结合，形成 Afro House。Black Coffee 与 Culoe De Song 把它带向世界；2010 年代后期 Keinemusik 等厂牌又让它以旋律化版本进入舞池。",
+      "traits": [
+        "非洲手鼓",
+        "部落吟唱",
+        "灵魂和弦",
+        "四四拍"
+      ],
+      "artists": [
+        "Black Coffee",
+        "Culoe De Song",
+        "Da Capo"
+      ],
+      "why": "Afro House 把非洲大陆的节奏记忆接入浩室的时间线，让舞池不只是机械重复，也有土地与仪式的回响；它重新把非洲放回电子音乐叙事的中心。",
+      "track": {
+        "title": "We Dance Again",
+        "artist": "Black Coffee feat. Nakhane",
+        "year": 2015,
+        "note": "手鼓与沙锤铺开夜色，Nakhane 的歌声从深处升起，四四拍与和弦堆叠；Black Coffee 把南非仪式感送进舞池。"
+      },
+      "also": [
+        {
+          "title": "Turn Me On",
+          "artist": "Black Coffee feat. Bucie",
+          "year": 2009
+        },
+        {
+          "title": "The Bright Forest",
+          "artist": "Culoe De Song",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "amapiano",
+      "name": "阿马皮亚诺",
+      "en": "Amapiano",
+      "branch": "全球俱乐部",
+      "branchEn": "Global Club",
+      "era": "2010s",
+      "origin": "南非 · 比勒陀利亚",
+      "bpm": "110–118",
+      "energy": 58,
+      "tagline": "南非的慢燃舞池：深潜低音、钢琴与沙锤。",
+      "description": "2010 年代中期，南非比勒陀利亚的年轻人把 deep house 与 kwaito 慢下来，加上 log drum 低音、清脆钢琴与 shaker，创造 Amapiano。它先在 township 派对流传，2020 年前后随 TikTok 走红全球。",
+      "traits": [
+        "钢琴切片",
+        "沙锤律动",
+        "深潜低音",
+        "慢速浩室"
+      ],
+      "artists": [
+        "Kabza De Small",
+        "DJ Maphorisa",
+        "Focalistic"
+      ],
+      "why": "Amapiano 把南非 kwaito 与 deep house 熬成新俱乐部语言：log drum 低音与钢琴让舞池摇曳，是非洲流行走向世界的前线。",
+      "track": {
+        "title": "Tshwala Bam",
+        "artist": "TitoM & Yuppe feat. S.N.E & EeQue",
+        "year": 2024,
+        "note": "钢琴与沙锤先挠你的耳朵，随后松软厚重的 log drum 低音落下来，人声像朋友在耳边起哄；它让全世界学会了南非的慢摇。"
+      },
+      "also": [
+        {
+          "title": "eMcimbini",
+          "artist": "Kabza De Small & DJ Maphorisa",
+          "year": 2020
+        },
+        {
+          "title": "Water",
+          "artist": "Tyla",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "id": "gqom",
+      "name": "格孔",
+      "en": "Gqom",
+      "branch": "全球俱乐部",
+      "branchEn": "Global Club",
+      "era": "2010s",
+      "origin": "南非 · 德班",
+      "bpm": "120–135",
+      "energy": 76,
+      "tagline": "德班的夜色：只剩最原始的低音与鼓点。",
+      "description": "2010 年代初，德班制作人把 kwaito 与 house 剥到只剩鼓机和低音，做出 Gqom（祖鲁语“鼓”）。它没有旋律，靠黏稠底鼓、断裂敲击与巨大留白制造压迫感；2016 年后 DJ Lag 与 Babes Wodumo 的《Wololo》让它走向世界。",
+      "traits": [
+        "黏稠底鼓",
+        "极简留白",
+        "祖鲁说唱",
+        "德班夜店"
+      ],
+      "artists": [
+        "DJ Lag",
+        "Babes Wodumo",
+        "Distruction Boyz"
+      ],
+      "why": "Gqom 把舞曲削减到不能再减，找回最原始的冲击力：它让德班 township 的夜晚被世界听见，也为 afro-tech 提供模板。",
+      "track": {
+        "title": "Wololo",
+        "artist": "Babes Wodumo feat. Mampintsha",
+        "year": 2016,
+        "note": "黏稠底鼓与稀疏敲击留出大片黑洞，Babes Wodumo 的祖鲁语人声与口号像口令般落下；gqom 的力量来自“少”。"
+      },
+      "also": [
+        {
+          "title": "Ice Drop",
+          "artist": "DJ Lag",
+          "year": 2016
+        },
+        {
+          "title": "Trip to New York",
+          "artist": "DJ Lag",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "kuduro",
+      "name": "库杜罗",
+      "en": "Kuduro",
+      "branch": "全球俱乐部",
+      "branchEn": "Global Club",
+      "era": "1990s–2000s",
+      "origin": "安哥拉 · 罗安达",
+      "bpm": "140–150",
+      "energy": 88,
+      "tagline": "罗安达的街头，碎鼓与呐喊烧到 150 拍。",
+      "description": "1990 年代末，安哥拉罗安达的 DJ 与 MC 把 zouk、soca 与高速电子鼓机结合，配上葡语说唱与狂野舞蹈，创造 Kuduro。它速度快、鼓点硬、歌词直接，是安哥拉青年的声音；2000 年代后期随 Buraka Som Sistema 走向世界。",
+      "traits": [
+        "高速碎鼓",
+        "葡语说唱",
+        "街头舞蹈",
+        "非洲鼓机"
+      ],
+      "artists": [
+        "Buraka Som Sistema",
+        "Tony Amado",
+        "Dog Murras"
+      ],
+      "why": "Kuduro 是安哥拉内战后一代人用最便宜的设备和最大的音量喊出的城市宣言：它把非洲舞曲速度推到极限，并证明罗安达也在重写全球舞池。",
+      "track": {
+        "title": "Sound of Kuduro",
+        "artist": "Buraka Som Sistema feat. DJ Znobia, M.I.A., Saborosa & Puto Prata",
+        "year": 2008,
+        "note": "M.I.A. 的呐喊与葡语口令交替炸开，鼓点被推到 150 BPM；粗粝鼓机、口哨与人群合唱，让罗安达的热度冲出音箱。"
+      },
+      "also": [
+        {
+          "title": "Kalemba (Wegue-Wegue)",
+          "artist": "Buraka Som Sistema feat. Pongolove",
+          "year": 2008
+        },
+        {
+          "title": "Aqui Para Vocês",
+          "artist": "Buraka Som Sistema feat. Deize Tigrona",
+          "year": 2008
+        }
+      ]
+    },
+    {
+      "id": "shangaan-electro",
+      "name": "尚甘电子",
+      "en": "Shangaan Electro",
+      "branch": "全球俱乐部",
+      "branchEn": "Global Club",
+      "era": "2000s–2010s",
+      "origin": "南非 · 林波波",
+      "bpm": "180–200",
+      "energy": 92,
+      "tagline": "180 拍的南非未来舞曲，快得让人睁大眼睛。",
+      "description": "2000 年代，南非林波波省制作人 Nozinja 把尚甘（Tsonga）音乐的马林巴节奏与电子鼓机加速到近 190 BPM，形成 Shangaan Electro。它快得像快进：尖锐合成器与密集鼓点；2010 年经 Honest Jon's 合辑走向世界。",
+      "traits": [
+        "超高速节拍",
+        "马林巴旋律",
+        "尚甘语人声",
+        "快进感"
+      ],
+      "artists": [
+        "Nozinja",
+        "Tshetsha Boys",
+        "Mancingelani"
+      ],
+      "why": "Shangaan Electro 把非洲舞曲推到舞步的边界，却异常快乐：它启发了 footwork、实验俱乐部与全球南方未来主义，让“快”成为宣言。",
+      "track": {
+        "title": "Nwampfundla",
+        "artist": "Tshetsha Boys",
+        "year": 2010,
+        "note": "鼓机以近乎 190 BPM 狂奔，马林巴般的合成器旋律与尚甘语人声紧贴其上；快得让人来不及呼吸，身体会自动跟着节拍抖动。"
+      },
+      "also": [
+        {
+          "title": "Uya Kwihi Ka Rose",
+          "artist": "Tshetsha Boys",
+          "year": 2010
+        },
+        {
+          "title": "Tsekeleke",
+          "artist": "Nozinja",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "latin-house",
+      "name": "拉丁浩室",
+      "en": "Latin House",
+      "branch": "全球俱乐部",
+      "branchEn": "Global Club",
+      "era": "1990s–2000s",
+      "origin": "纽约 · 芝加哥 · 迈阿密",
+      "bpm": "120–130",
+      "energy": 82,
+      "tagline": "莎莎钢琴、拉丁鼓与四四拍，舞池瞬间升温。",
+      "description": "1990 年代，纽约与迈阿密的拉丁裔 DJ 把莎莎、mambo 的打击乐叠在浩室四四拍上，形成 Latin House。它比浩室更热烈，满是 conga、timbal 与钢琴 montuno；1990 年代中期的“Latin 爆炸”把它带进主流。",
+      "traits": [
+        "拉丁打击乐",
+        "莎莎钢琴",
+        "铜管采样",
+        "火热四四拍"
+      ],
+      "artists": [
+        "Masters at Work",
+        "Ralphi Rosario",
+        "Marc Anthony"
+      ],
+      "why": "Latin House 让拉丁打击乐与旋律在舞池里获得新生命：它连接纽约拉丁社区与芝加哥浩室，也证明全球化不是空话，而是一对对 conga 与钢琴。",
+      "track": {
+        "title": "To Be in Love",
+        "artist": "Masters at Work feat. India",
+        "year": 1997,
+        "note": "歌声带着拉丁夜湿度，conga 与 timbal 翻滚，钢琴与铜管把舞池烧热；这是 Latin House 的华丽样本。"
+      },
+      "also": [
+        {
+          "title": "I Can't Get No Sleep",
+          "artist": "Masters at Work feat. India",
+          "year": 1993
+        },
+        {
+          "title": "Runaway",
+          "artist": "Nuyorican Soul feat. India",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "id": "tribal-guarachero",
+      "name": "部落瓜拉切罗",
+      "en": "Tribal Guarachero",
+      "branch": "全球俱乐部",
+      "branchEn": "Global Club",
+      "era": "2000s–2010s",
+      "origin": "墨西哥 · 蒙特雷",
+      "bpm": "130–140",
+      "energy": 86,
+      "tagline": "蒙特雷的碎鼓，把部落节拍与刮瓜混在一起。",
+      "description": "2000 年代中期，蒙特雷的 DJ 把 cumbia 的 guacharaca 节奏、部落鼓组与电子浩室拼在一起，创造 Tribal Guarachero。它起于社交媒体的玩笑实验，2010 年前后随 3Ball MTY 崛起进入主流，成为墨西哥青年的派对声。",
+      "traits": [
+        "刮瓜节奏",
+        "部落鼓组",
+        "昆比亚低音",
+        "蒙特雷"
+      ],
+      "artists": [
+        "3Ball MTY",
+        "DJ Erick Rincon",
+        "DJ Otto"
+      ],
+      "why": "Tribal Guarachero 是拉美数字时代鲜活的底层发明：它把墨西哥乡村的刮瓜声交给合成器与社交网络，让蒙特雷的派对节奏反向输入电子俱乐部。",
+      "track": {
+        "title": "Inténtalo",
+        "artist": "3Ball MTY feat. América Sierra & El Bebeto",
+        "year": 2011,
+        "note": "刮瓜声像节拍器一样高速摩擦，部落鼓与昆比亚低音推着男女声对唱往前冲；土气与未来感同时拉满，让整个墨西哥跟着跳起来。"
+      },
+      "also": [
+        {
+          "title": "Ritmo Alterado",
+          "artist": "3Ball MTY feat. DJ Otto",
+          "year": 2011
+        },
+        {
+          "title": "Tribal Guarachoso",
+          "artist": "3Ball MTY feat. DJ Otto",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "cumbia-digital",
+      "name": "数字昆比亚",
+      "en": "Cumbia Digital",
+      "branch": "全球俱乐部",
+      "branchEn": "Global Club",
+      "era": "2000s",
+      "origin": "阿根廷 · 布宜诺斯艾利斯",
+      "bpm": "90–110",
+      "energy": 66,
+      "tagline": "布宜诺斯艾利斯：昆比亚被合成器染成未来色。",
+      "description": "2000 年代，布宜诺斯艾利斯的俱乐部把 cumbia 的手风琴与刮瓜放进电子节拍，混入 dub 与迷幻摇滚，形成 Cumbia Digital。Zizek Collective 与 Chancha Vía Circuito 把乡愁与实验并置，让它传到全球。",
+      "traits": [
+        "手风琴采样",
+        "数字刮瓜",
+        "迷幻低音",
+        "热带电子"
+      ],
+      "artists": [
+        "Chancha Vía Circuito",
+        "Zizek Collective",
+        "El Remolón"
+      ],
+      "why": "Cumbia Digital 让拉美舞曲不必在传统与未来间二选一：它把祖先的节奏带进俱乐部，是 global bass 与热带电子浪潮里最鲜活的一支。",
+      "track": {
+        "title": "Sueño en Paraguay",
+        "artist": "Chancha Vía Circuito",
+        "year": 2014,
+        "note": "手风琴与刮瓜从迷雾般的采样里浮现，低频像雨林湿气缓缓下沉；它既像古老乡愁，又像午夜电台，是数字昆比亚最温柔的时刻。"
+      },
+      "also": [
+        {
+          "title": "Jardines",
+          "artist": "Chancha Vía Circuito feat. Lido Pimienta",
+          "year": 2014
+        },
+        {
+          "title": "Ilaló",
+          "artist": "Chancha Vía Circuito feat. Mateo Kingman",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "footwork",
+      "name": "足步",
+      "en": "Footwork",
+      "branch": "足步与俱乐部",
+      "branchEn": "Footwork & Club",
+      "era": "2000s–2010s",
+      "origin": "芝加哥",
+      "bpm": "155–165",
+      "energy": 76,
+      "tagline": "芝加哥的舞步快到模糊，碎拍只剩心跳的留白。",
+      "description": "1990 年代末，芝加哥的舞者发展出极快的足部对决，DJ 为给舞步留白，把 160 BPM 的碎拍削减成稀疏鼓点、循环人声与低音，形成 Footwork。2010 年 Planet Mu 的《Bangs & Works Vol. 1》让这种声音走向全球。",
+      "traits": [
+        "稀疏碎拍",
+        "循环人声",
+        "160 拍",
+        "舞者对决"
+      ],
+      "artists": [
+        "DJ Rashad",
+        "RP Boo",
+        "Traxman"
+      ],
+      "why": "Footwork 把舞池从“跟着拍子点头”变成“身体与拍子搏斗”：它重新发明舞曲的留白，并把芝加哥黑人青年网络里的舞蹈变成全球实验电子最兴奋的出口。",
+      "track": {
+        "title": "Feelin",
+        "artist": "DJ Rashad feat. DJ Spinn & Taso",
+        "year": 2013,
+        "note": "循环的人声切片在稀疏鼓点间闪烁，低音像暗流托住全曲；没有连续重拍，却让舞者脚尖停不下来，是 footwork 的呼吸感。"
+      },
+      "also": [
+        {
+          "title": "Baby Come On",
+          "artist": "RP Boo",
+          "year": 1997
+        },
+        {
+          "title": "I Don't Give a Fuck",
+          "artist": "DJ Rashad",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "juke",
+      "name": "朱克",
+      "en": "Juke",
+      "branch": "足步与俱乐部",
+      "branchEn": "Footwork & Club",
+      "era": "1990s–2000s",
+      "origin": "芝加哥",
+      "bpm": "155–165",
+      "energy": 85,
+      "tagline": "160 拍的芝加哥舞池，鼓机与咒语一起加速。",
+      "description": "1990 年代，芝加哥制作人把 Ghetto House 提速到 160 BPM，加入清脆 hi-hat、“juke on”人声切片与踢踏舞步，形成 Juke。它也是 Footwork 的前身：最简单的鼓机与咒语把人逼到极限，许多曲目后来成为足步战曲。",
+      "traits": [
+        "超快鼓机",
+        "密集踩镲",
+        "重复咒语",
+        "芝加哥"
+      ],
+      "artists": [
+        "DJ Funk",
+        "DJ Deeon",
+        "DJ Clent"
+      ],
+      "why": "Juke 是芝加哥浩室极端的一次加速：它把舞曲削成鼓机、咒语与汗水，证明速度本身即身体语言；没有 juke，就没有后来 footwork 的全球回响。",
+      "track": {
+        "title": "Juke Dat Girl",
+        "artist": "DJ Gant-Man",
+        "year": 2009,
+        "note": "人声口号被切成短促咒语，超快鼓机与密集踩镲推着舞步；这首三分钟的曲子把 juke 的疯狂压缩得让人喘不过气却停不下来。"
+      },
+      "also": [
+        {
+          "title": "Back Up Off Me",
+          "artist": "DJ Clent",
+          "year": 2004
+        },
+        {
+          "title": "Juke Appeal",
+          "artist": "DJ Rashad",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "ghetto-house",
+      "name": "贫民窟浩室",
+      "en": "Ghetto House",
+      "branch": "足步与俱乐部",
+      "branchEn": "Footwork & Club",
+      "era": "1990s",
+      "origin": "芝加哥",
+      "bpm": "130–145",
+      "energy": 81,
+      "tagline": "芝加哥南区的派对：鼓机、粗口与露骨律动。",
+      "description": "1990 年代初，芝加哥 DJ 把浩室剥离旋律，只留下 909 鼓机、粗野低音与露骨口号，创造 Ghetto House。DJ Deeon、DJ Funk 与 Parris Mitchell 把街头欲望按进鼓机，后来它加速成 juke 与 footwork。",
+      "traits": [
+        "鼓机直给",
+        "粗口采样",
+        "露骨口号",
+        "南区派对"
+      ],
+      "artists": [
+        "DJ Deeon",
+        "DJ Funk",
+        "Parris Mitchell"
+      ],
+      "why": "Ghetto House 是浩室最粗粝也最真诚的一面：它拒绝精致，把芝加哥街头的欲望与愤怒按进鼓机，成为 juke、footwork 与美国低音的根。",
+      "track": {
+        "title": "Freak Like Me",
+        "artist": "DJ Deeon",
+        "year": 1996,
+        "note": "鼓机直白得像一记耳光，粗野低音与露骨口号在四四拍上反复挑衅；没有修饰，只有芝加哥地下派对的汗味与笑声。"
+      },
+      "also": [
+        {
+          "title": "House-O-Matic",
+          "artist": "DJ Deeon",
+          "year": 1994
+        },
+        {
+          "title": "Run (U.K.)",
+          "artist": "DJ Funk",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "ghetto-tech",
+      "name": "贫民窟科技",
+      "en": "Ghetto Tech",
+      "branch": "足步与俱乐部",
+      "branchEn": "Footwork & Club",
+      "era": "1990s–2000s",
+      "origin": "底特律",
+      "bpm": "145–170",
+      "energy": 89,
+      "tagline": "底特律 150 拍：科技骨架配上露骨念白。",
+      "description": "1990 年代中期，底特律的 DJ Assault 与 DJ Godfather 把 techno 推快，混入 Miami bass 的 808 低音与露骨口号，形成 Ghetto Tech。它更粗俗、更快、更有派对感，在底特律与迈阿密地下流传。",
+      "traits": [
+        "高速鼓机",
+        "808 低音",
+        "露骨念白",
+        "底特律"
+      ],
+      "artists": [
+        "DJ Assault",
+        "DJ Godfather",
+        "Disco D"
+      ],
+      "why": "Ghetto Tech 把机器美学拉回身体：高速鼓点加露骨念白，是 techno 另一面，也是 juke、footwork 与 bass 的源头。",
+      "track": {
+        "title": "Ass-N-Titties",
+        "artist": "DJ Assault",
+        "year": 1996,
+        "note": "高速鼓机与 808 低音撞击，露骨的口令式念白在头顶弹跳；它粗俗、直接、毫不掩饰，是 ghetto tech 的名片。"
+      },
+      "also": [
+        {
+          "title": "Sex on the Beach",
+          "artist": "DJ Assault",
+          "year": 1996
+        },
+        {
+          "title": "Uhh-Ohh- Work It, Work It",
+          "artist": "DJ Godfather & Tha Bushman",
+          "year": 1999
+        }
+      ]
+    },
+    {
+      "id": "jersey-club",
+      "name": "泽西俱乐部",
+      "en": "Jersey Club",
+      "branch": "足步与俱乐部",
+      "branchEn": "Footwork & Club",
+      "era": "2000s–2010s",
+      "origin": "新泽西 · 纽瓦克",
+      "bpm": "130–140",
+      "energy": 82,
+      "tagline": "纽瓦克的碎拍三连音，配上切碎人声与哨声。",
+      "description": "2000 年代，纽瓦克的 DJ 把 Baltimore Club 的碎拍加速、重组成三连踢鼓与切碎人声，形成 Jersey Club。它最初在中学走廊与派对流传，由纽瓦克 DJ 奠定基础，2010 年代经 DJ Sliink 与 Nadus 变成全球网络舞曲。",
+      "traits": [
+        "三连踢鼓",
+        "切碎人声",
+        "哨声采样",
+        "纽瓦克"
+      ],
+      "artists": [
+        "DJ Tameil",
+        "DJ Sliink",
+        "Nadus"
+      ],
+      "why": "Jersey Club 是互联网时代最成功的美国地方舞曲：它把三连音踢鼓变成可识别的全球节奏梗，从纽瓦克地下室一路进入流行榜与 TikTok 舞步。",
+      "track": {
+        "title": "Nxwxrk",
+        "artist": "Nadus",
+        "year": 2014,
+        "note": "三连音踢鼓像机关枪扫过，切碎人声在缝隙里尖叫；短短三分钟全是派对指令，让人明白 Jersey Club 为何能席卷网络。"
+      },
+      "also": [
+        {
+          "title": "Vibrate",
+          "artist": "DJ Sliink",
+          "year": 2012
+        },
+        {
+          "title": "Rude Boy Giddy Up",
+          "artist": "DJ Tameil",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "baltimore-club",
+      "name": "巴尔的摩俱乐部",
+      "en": "Baltimore Club",
+      "branch": "足步与俱乐部",
+      "branchEn": "Footwork & Club",
+      "era": "1990s",
+      "origin": "巴尔的摩",
+      "bpm": "125–135",
+      "energy": 84,
+      "tagline": "巴尔的摩街头，碎拍循环像机关枪一样扫射舞池。",
+      "description": "1990 年代初，巴尔的摩 DJ 把 breakbeat、Miami bass 与嘻哈拼成碎拍 Club 音乐，强调循环鼓点与重复口号。《Let Me Clear My Throat》让它成为城市国歌，并影响了 Jersey 与 Philly Club。",
+      "traits": [
+        "碎拍循环",
+        "重复口号",
+        "低频 808",
+        "街头国歌"
+      ],
+      "artists": [
+        "DJ Kool",
+        "Miss Tony",
+        "Scottie B."
+      ],
+      "why": "Baltimore Club 证明东岸城市用自己的碎拍说话：粗糙、重复、有效，是 Jersey 与 Philly Club 的祖先，也是黑人舞曲基石。",
+      "track": {
+        "title": "Let Me Clear My Throat",
+        "artist": "DJ Kool",
+        "year": 1996,
+        "note": "萨克斯与鼓机挑起全场，DJ Kool 的口令一落，人群就跟着吼；它把俱乐部循环精神带进主流，至今仍是派对的万能开关。"
+      },
+      "also": [
+        {
+          "title": "Doo Doo Brown",
+          "artist": "2 Hyped Brothers & A Dog",
+          "year": 1991
+        },
+        {
+          "title": "Dance My Pain Away",
+          "artist": "Rod Lee",
+          "year": 2005
+        }
+      ]
+    },
+    {
+      "id": "philly-club",
+      "name": "费城俱乐部",
+      "en": "Philly Club",
+      "branch": "足步与俱乐部",
+      "branchEn": "Footwork & Club",
+      "era": "2000s–2010s",
+      "origin": "费城",
+      "bpm": "130–140",
+      "energy": 78,
+      "tagline": "费城的舞池：更快的鼓点，更疯的滑冰派对。",
+      "description": "2000 年代，费城 DJ 把 Baltimore Club 加速，加入激进人声切片与 EDM 采样，形成 Philly Club。它从费城溜冰场与青少年派对流传开来；2010 年代，它的节奏被流行与 Jersey Club 广泛借用。",
+      "traits": [
+        "加速碎拍",
+        "激进切片",
+        "哨声警报",
+        "费城派对"
+      ],
+      "artists": [
+        "DJ Sega",
+        "DJ Dwizz",
+        "Swizzymack"
+      ],
+      "why": "Philly Club 把巴尔的摩骨架加速加辣，与费城溜冰场文化互相滋养：它不如 Jersey Club 闻名，却塑造了低音舞曲的语汇。",
+      "track": {
+        "title": "Everybody Handz Up",
+        "artist": "DJ Sega",
+        "year": 2008,
+        "note": "加速鼓点与机关枪般的循环切片扫过舞池，经典喊声被反复点燃；DJ Sega 把巴尔的摩节奏加辣成费城战歌。"
+      },
+      "also": [
+        {
+          "title": "Bouncin",
+          "artist": "Swizzymack",
+          "year": 2013
+        },
+        {
+          "title": "Clout (Philly Club Remix)",
+          "artist": "Swizzymack",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "ballroom",
+      "name": "舞厅",
+      "en": "Ballroom",
+      "branch": "足步与俱乐部",
+      "branchEn": "Footwork & Club",
+      "era": "1980s–2010s",
+      "origin": "纽约 · 哈莱姆",
+      "bpm": "110–130",
+      "energy": 72,
+      "tagline": "vogue 鼓点响起，身体与身份被改写。",
+      "description": "1980s，哈莱姆的 LGBTQ 社群在舞厅发展出 vogue 与走秀，混合 disco、house 与 ballroom beat，围绕 walk 与 serve 形成传统。2000 年代后 DJ MikeQ 把它带进俱乐部，Beyoncé 又让它回到主流。",
+      "traits": [
+        "走秀鼓点",
+        "变装对决",
+        "浩室根基",
+        "现场念白"
+      ],
+      "artists": [
+        "Masters at Work",
+        "DJ MikeQ",
+        "Vjuan Allure"
+      ],
+      "why": "Ballroom 把舞厅变成少数族群重新发明自己的法庭与圣殿：它的鼓点与宣言被时装、流行巨星与全球俱乐部不断引用，是酷儿文化对电子舞曲最深刻的改写。",
+      "track": {
+        "title": "The Ha Dance",
+        "artist": "Masters at Work",
+        "year": 1991,
+        "note": "house 鼓点与连续拍手像聚光灯打在身上；它原本只是舞池工具，却成了 vogue 与 ballroom 的经典节拍。"
+      },
+      "also": [
+        {
+          "title": "Cunty",
+          "artist": "Kevin Aviance",
+          "year": 1999
+        },
+        {
+          "title": "Break My Soul",
+          "artist": "Beyoncé",
+          "year": 2022
+        }
+      ]
+    }
+  ]
+}

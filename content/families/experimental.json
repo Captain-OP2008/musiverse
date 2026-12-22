@@ -1,0 +1,1156 @@
+{
+  "id": "experimental",
+  "name": "实验与声音艺术",
+  "en": "EXPERIMENTAL & SOUND ART",
+  "epithet": "把声音拆开，再重新发明一次",
+  "tagline": "当旋律退场，录音机、反馈与寂静开始说话，音乐变成一场关于听觉本身的实验。",
+  "era": "1940s — 至今",
+  "origin": "欧美实验音乐圈 · 全球",
+  "intro": "实验与声音艺术不是一种曲风，而是一片拆解“音乐”定义的试验场：从巴黎录音室里的磁带到纽约无声的音乐厅，从谢菲尔德的工业噪音到东京近乎无声的即兴。它不断追问声音从哪里来、能变成什么、又该在哪里被听见；每一次对规则的拆解，都会为后来的电子、嘻哈与声音设计留下新的语汇。",
+  "manifesto": "先怀疑耳朵，再重新发明音乐。",
+  "history": [
+    {
+      "year": "1940s–1950s",
+      "title": "磁带与具体音乐的诞生",
+      "text": "一九四八年，法国工程师皮埃尔·舍费尔在巴黎广播电台的录音室里，用蜡盘与磁带拼接火车、铁锅与人声，写出《火车练习曲》，并把这种直接用现成声音作曲的方式称为“具体音乐”。同年他与皮埃尔·亨利开始合作，后来共同完成《孤独者交响曲》，巴黎的具体音乐研究小组也在战后逐渐演变为 GRM。一九五一年，纽约的哥伦比亚—普林斯顿电子音乐中心成立，卢宁与乌萨切夫斯基用磁带做出《低速》与《音之轮廓》；一九五六年，施托克豪森在科隆完成《少年之歌》，把人声与电子音响混合。一九五八年，瓦雷兹为布鲁塞尔世博会创作的《电子之诗》借数百只扬声器响彻展馆，电声音乐由此成为战后前卫音乐最通用的语言之一，也为后来的电子音乐留下了技术与听觉遗产。"
+    },
+    {
+      "year": "1950s–1960s",
+      "title": "凯奇、激浪派与图形谱",
+      "text": "一九五二年，约翰·凯奇在纽约州伍德斯托克的排练厅里静坐四分三十三秒，让听众第一次“听”到音乐厅的呼吸与咳嗽；同一年，他用磁带剪出《威廉斯混音》。整个五十年代，他依据《易经》掷币写作，并把螺丝、橡皮与铁钉塞进钢琴琴弦，让预制钢琴发出打击乐般的异域音色。受他启发的欧美与日本艺术家在六十年代汇成激浪派：马修纳斯一九六二年在威斯巴登策划“最新音乐国际节”，白南准在钢琴上做行为、砸碎小提琴，小野洋子请观众剪开她的衣服，拉蒙特·扬与特里·赖利把长音与重复推向极简主义。与此同时，厄尔·布朗、施托克豪森与科尼利厄斯·卡杜用图形与文字代替五线谱，让演奏者在符号与自由之间自行决定声音。"
+    },
+    {
+      "year": "1970s",
+      "title": "工业音乐与噪音的暴动",
+      "text": "一九七三年，谢菲尔德的卡巴莱·伏尔泰在磁带拼贴与合成器失真里摸出工业音乐的雏形；一九七六年，创世纪·P-奥里奇与柯西·范妮·图蒂、克里斯·卡特、彼得·克里斯托弗森成立“抽动痉挛乐队”（Throbbing Gristle），并创办 Industrial Records，用工厂噪音、磁带、极权符号与挑衅现场反对摇滚乐的商品化。一九七八年，SPK 在悉尼成立后移师伦敦；一九八〇年，柏林的无建筑乐队把废铁、电钻与金属管搬上舞台，同一年怀特豪斯以《生死体验》确立强力电子的尖叫与扭曲合成器。工业音乐很快分成两条路：一条走向实验噪音与身体冲击，一条被后来的工业摇滚与电子舞曲吸收，成为八十年代地下文化最黑暗的底色。"
+    },
+    {
+      "year": "1980s–1990s",
+      "title": "日式噪音与寂静的音响派",
+      "text": "一九八〇年代，廉价磁带、效果器与自制反馈设备在日本地下圈掀起“日式噪音”：秋田昌美的 Merzbow 把音量与密度推到极限，京都的非常阶段（Hijokaidan）与关西的 Boredoms、Masonna、KK Null 把现场变成冲撞，随后经由 Release、Relapse 等欧美厂牌输出海外。与这股震耳欲聋的潮流相反，九十年代的东京与京都出现了“音响派”（Onkyo）：大友良英、松原幸子、中村としまる与杉本拓把音量压到几乎听不见，让正弦波、无输入调音台与静默成为主角；中村把不接任何音源的调音台当作乐器，松原幸子则只用正弦波与采样碎片演奏。同期，柯蒂斯·罗兹提出“微声”概念，Oval 的跳针、池田亮司与 Alva Noto 的正弦波脉冲为后数字声响铺路。"
+    },
+    {
+      "year": "1990s–至今",
+      "title": "声音艺术、后数字与掠夺采样",
+      "text": "九十年代，声音彻底走出音乐厅：马克斯·纽豪斯把一段嗡嗡声埋进纽约时代广场的地下，比尔·丰塔纳把旧金山湾的雾号实时送进展厅，珍妮特·卡迪夫用四十只扬声器围成没有歌者的唱诗班，让“声音装置”成为美术馆常客。唱片领域同时爆发两场挪用实验：一九八九年约翰·奥斯瓦尔德把迈克尔·杰克逊的《Bad》剪成《Dab》，内加蒂夫兰因采样 U2 惹来诉讼，“掠夺采样”由此得名；金·卡斯康在二〇〇〇年写下《失败的美学》，把死机、坏轨与压缩错误命名为“后数字”倾向。此后，池田亮司与 Alva Noto 把故障变成精确的舞台语言，田野录音、声景与声音行走把耳朵带向雨林、冰川与城市深处，实验的火种散入当代艺术、电子游戏与流行制作。"
+    }
+  ],
+  "dna": {
+    "bpm": "无固定–160",
+    "energy": 58,
+    "groove": 22,
+    "acoustic": 60,
+    "experiment": 98,
+    "dance": 14
+  },
+  "instruments": [
+    "磁带机",
+    "模块合成器",
+    "接触麦克风",
+    "预制钢琴",
+    "电路弯曲玩具",
+    "笔记本电脑"
+  ],
+  "keywords": [
+    "噪音",
+    "拼贴",
+    "聆听",
+    "偶然",
+    "解构"
+  ],
+  "didYouKnow": "约翰·凯奇的《4′33″》并不是一首“无声”的作品：1952 年首演时，钢琴家大卫·都铎合上琴盖又打开，用秒表计时走过三段静默，观众听见的咳嗽、风声与自己的不安才是乐曲本身。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "先把耳朵交给静谧：《Kits Beach Soundwalk》教你在海浪与藤壶声里辨认城市，再听《I Am Sitting in a Room》如何让一句话在房间共振中融成钟声。"
+    },
+    {
+      "title": "再听什么",
+      "text": "再把音量拧大：从 Whitehouse 的尖叫、Merzbow 的噪音洪流一路听到日式噪音现场，最后回到 Onkyo 的近乎无声——同一副耳朵，在两端都被重新校准。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "electroacoustic",
+      "name": "电声音乐",
+      "en": "Electroacoustic Music",
+      "branch": "磁带与电声",
+      "branchEn": "Tape & Electroacoustic",
+      "era": "1940s–至今",
+      "origin": "巴黎 · 科隆 · 纽约",
+      "bpm": "无固定–140",
+      "energy": 52,
+      "tagline": "把录音机、振荡器与音乐厅，接进同一条信号线。",
+      "description": "电声音乐是战后录音室技术与电子音乐的总称：一九四八年舍费尔在巴黎用磁带拼出具体音乐，五十年代施托克豪森在科隆混合人声与合成音，瓦雷兹与卢宁在纽约拓展磁带。它不依赖传统乐器，而以扬声器、录音与声音变形为核心，比具体音乐宽泛，也不同于后来按节拍运作的电子舞曲。",
+      "traits": [
+        "磁带剪辑",
+        "合成音色",
+        "空间投射",
+        "无固定节拍"
+      ],
+      "artists": [
+        "Karlheinz Stockhausen",
+        "Pierre Henry",
+        "Iannis Xenakis"
+      ],
+      "why": "电声音乐第一次把“声音本身”而非旋律与和声放上作曲台，证明录音机也能成为乐器；今天所有电子音乐、声音设计与噪音实验，都仍在使用它打开的技术与耳朵。",
+      "track": {
+        "title": "Gesang der Jünglinge",
+        "artist": "Karlheinz Stockhausen",
+        "year": 1956,
+        "note": "童声吟唱被切碎、倒放，与电子脉冲在五个声道间游走；听人声如何从教堂圣咏逐渐溶化成纯粹的电光。"
+      },
+      "also": [
+        {
+          "title": "Concret PH",
+          "artist": "Iannis Xenakis",
+          "year": 1958
+        },
+        {
+          "title": "Variations pour une porte et un soupir: Chant 2",
+          "artist": "Pierre Henry",
+          "year": 1963
+        }
+      ]
+    },
+    {
+      "id": "acousmatic",
+      "name": "声学幻听音乐",
+      "en": "Acousmatic Music",
+      "branch": "磁带与电声",
+      "branchEn": "Tape & Electroacoustic",
+      "era": "1950s–至今",
+      "origin": "巴黎 · 布尔日 · 蒙特勒伊",
+      "bpm": "无固定节拍",
+      "energy": 40,
+      "tagline": "闭上眼睛，声音在黑暗里自己长出形状。",
+      "description": "“声学幻听”源自毕达哥拉斯学派隔着幕布听讲的传统。五十年代舍费尔在巴黎主张只聆听声音本身、不追问声源；七十年代弗朗索瓦·贝尔在 GRM 将它体系化，并推动“声学幻听乐团”把声音投到数十只扬声器上，比具体音乐更强调听知觉与空间运动。",
+      "traits": [
+        "声音客体",
+        "盲听体验",
+        "空间运动",
+        "扬声器乐团"
+      ],
+      "artists": [
+        "François Bayle",
+        "Bernard Parmegiani",
+        "Francis Dhomont"
+      ],
+      "why": "声学幻听把听众从“看见谁在演奏”的依赖里解放出来，迫使耳朵独立辨认音色、空间与运动；它是声音艺术与沉浸式音频的隐形源头，也是训练聆听的最佳课堂。",
+      "track": {
+        "title": "De Natura Sonorum: Matières Induites",
+        "artist": "Bernard Parmegiani",
+        "year": 1975,
+        "note": "钟声、摩擦与水滴被折叠成一座会呼吸的声场；听混响如何把熟悉的音源推远，只剩纯粹的音响雕塑。"
+      },
+      "also": [
+        {
+          "title": "À l’Orée du Conte",
+          "artist": "Francis Dhomont",
+          "year": 1996
+        },
+        {
+          "title": "Pentes",
+          "artist": "Denis Smalley",
+          "year": 1974
+        }
+      ]
+    },
+    {
+      "id": "tape-music",
+      "name": "磁带音乐",
+      "en": "Tape Music",
+      "branch": "磁带与电声",
+      "branchEn": "Tape & Electroacoustic",
+      "era": "1950s–1970s",
+      "origin": "纽约 · 科隆 · 巴黎",
+      "bpm": "无固定–130",
+      "energy": 50,
+      "tagline": "一把剪刀、一台开盘机，就是最早的采样器。",
+      "description": "磁带音乐是五十年代随磁带机普及诞生的作曲分支：作曲家把录制的声音剪接、倒放、变速、叠录，再在音乐会上用扬声器播放。一九五一年纽约哥伦比亚—普林斯顿电子音乐中心成立，卢宁与乌萨切夫斯基写出《低速》与《音之轮廓》，凯奇则剪出《威廉斯混音》，预示了日后的采样与拼贴。",
+      "traits": [
+        "开盘磁带",
+        "剪接叠录",
+        "倒放变速",
+        "扬声器播放"
+      ],
+      "artists": [
+        "John Cage",
+        "Otto Luening",
+        "Vladimir Ussachevsky"
+      ],
+      "why": "磁带音乐把“剪辑”变成作曲动作：拼接、倒放与循环这些当年需要刀片和胶带的手艺，正是今天数字音频工作站里每个人的肌肉记忆，也是采样文化的真正起点。",
+      "track": {
+        "title": "Williams Mix",
+        "artist": "John Cage",
+        "year": 1952,
+        "note": "数百段街头、风声与乐器录音被剪成数百片，再按弯曲线条拼接；听混乱的碎片如何堆出一座声音都市。"
+      },
+      "also": [
+        {
+          "title": "Low Speed",
+          "artist": "Otto Luening",
+          "year": 1952
+        },
+        {
+          "title": "Sonic Contours",
+          "artist": "Vladimir Ussachevsky",
+          "year": 1952
+        }
+      ]
+    },
+    {
+      "id": "field-recording",
+      "name": "田野录音",
+      "en": "Field Recording",
+      "branch": "磁带与电声",
+      "branchEn": "Tape & Electroacoustic",
+      "era": "1960s–至今",
+      "origin": "欧美 · 全球",
+      "bpm": "无固定节拍",
+      "energy": 28,
+      "tagline": "背着麦克风去野外，录下人类缺席时的世界。",
+      "description": "田野录音是用麦克风、水听器与接触麦克风记录自然、城市与人群声响的实践。它早期服务于声景研究，七十年代后成为独立的聆听艺术：克里斯·沃森录制冰川与墨西哥铁路，雅娜·温德伦用水听器录下峡湾虾群，角田俊也把振动传感器伸进沙流与港口。它比声景音乐更强调现场与素材质感。",
+      "traits": [
+        "户外采录",
+        "水听器",
+        "自然环境",
+        "未经编排"
+      ],
+      "artists": [
+        "Chris Watson",
+        "Jana Winderen",
+        "Toshiya Tsunoda"
+      ],
+      "why": "田野录音提醒我们：世界就是一张巨大的唱片，虾群、冰川、铁轨与风都在发声。它不仅是声景艺术的原料库，也是一种谦逊的聆听伦理：先别说话，把麦克风递过去。",
+      "track": {
+        "title": "Low Pressure: Glen Cannich, Inverness-shire, Scotland",
+        "artist": "Chris Watson",
+        "year": 1996,
+        "note": "苏格兰高地的雨、溪流与远风被贴在耳边；听水珠打在叶片上的方位感，像把整座山谷折进耳机。"
+      },
+      "also": [
+        {
+          "title": "The Noisiest Guys on the Planet, Pt. 1",
+          "artist": "Jana Winderen",
+          "year": 2010
+        },
+        {
+          "title": "Small Sand-Stream On Beach",
+          "artist": "Toshiya Tsunoda",
+          "year": 2008
+        }
+      ]
+    },
+    {
+      "id": "soundscape",
+      "name": "声景音乐",
+      "en": "Soundscape Composition",
+      "branch": "磁带与电声",
+      "branchEn": "Tape & Electroacoustic",
+      "era": "1970s–至今",
+      "origin": "温哥华 · 加拿大",
+      "bpm": "无固定节拍",
+      "energy": 34,
+      "tagline": "把一座城市的海浪、汽笛与脚步写成总谱。",
+      "description": "七十年代，默里·谢弗在温哥华的西蒙弗雷泽大学发起“世界声景计划”，提出高保真与低保真声景、标志声与声景生态学。他的学生韦斯特坎普把广播节目《声音行走》发展成声景作曲，特鲁阿克斯用颗粒合成把河流写成交响；与田野录音相比，它更强调剪辑、变形与叙事。",
+      "traits": [
+        "世界声景计划",
+        "声音行走",
+        "生态聆听",
+        "录音变形"
+      ],
+      "artists": [
+        "R. Murray Schafer",
+        "Hildegard Westerkamp",
+        "Barry Truax"
+      ],
+      "why": "声景音乐把“环境”从背景推到作品中央，让城市噪声、海浪与鸟鸣成为可分析、可编排的文本；在噪声污染与生态危机时代，它提供了一套用耳朵理解世界的语言。",
+      "track": {
+        "title": "Talking Rain",
+        "artist": "Hildegard Westerkamp",
+        "year": 1998,
+        "note": "温哥华的雨声被层层叠进庭院与屋檐的滴水；听细密的雨点如何从背景噪音变成有方位、有呼吸的节奏织物。"
+      },
+      "also": [
+        {
+          "title": "Riverrun",
+          "artist": "Barry Truax",
+          "year": 1986
+        },
+        {
+          "title": "Chihuahua",
+          "artist": "Chris Watson",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "sound-art",
+      "name": "声音艺术",
+      "en": "Sound Art",
+      "branch": "磁带与电声",
+      "branchEn": "Tape & Electroacoustic",
+      "era": "1960s–至今",
+      "origin": "纽约 · 欧洲",
+      "bpm": "无固定节拍",
+      "energy": 38,
+      "tagline": "声音不只被听见，还被走进、触摸与居住。",
+      "description": "声音艺术是六十年代随观念艺术、极简主义与激浪派兴起的跨媒介实践：它把声音当作雕塑、建筑与现场关系来处理，而非写成乐曲。卢西尔让人声在房间共振里风化成钟声，纽豪斯把声场埋进时代广场地下，库比施让观众戴感应耳机在街上听见电磁场。它比实验音乐更在意空间与感知。",
+      "traits": [
+        "场域特定",
+        "观念优先",
+        "空间声场",
+        "跨媒介"
+      ],
+      "artists": [
+        "Max Neuhaus",
+        "Alvin Lucier",
+        "Christina Kubisch"
+      ],
+      "why": "声音艺术把“听”从音乐会的礼仪里拿出来，放回街道、建筑与身体之中；它让声音成为可以居住的空间，也为后来的沉浸式展览、装置与公共艺术打开了听觉维度。",
+      "track": {
+        "title": "I Am Sitting in a Room",
+        "artist": "Alvin Lucier",
+        "year": 1969,
+        "note": "一句口吃者的独白被反复录进同一间房，辅音与语义逐轮消失；听语言怎样溶解成房间自己的共鸣旋律。"
+      },
+      "also": [
+        {
+          "title": "The Cat’s Dream",
+          "artist": "Christina Kubisch",
+          "year": 1987
+        },
+        {
+          "title": "Wire I",
+          "artist": "Alvin Lucier",
+          "year": 1980
+        }
+      ]
+    },
+    {
+      "id": "harsh-noise-wall",
+      "name": "噪音墙",
+      "en": "Harsh Noise Wall",
+      "branch": "噪音与工业",
+      "branchEn": "Noise & Industrial",
+      "era": "2000s–至今",
+      "origin": "法国 · 美国 · 日本",
+      "bpm": "无固定节拍",
+      "energy": 97,
+      "tagline": "没有起伏、没有旋律，只有一堵压过来的声墙。",
+      "description": "噪音墙是 2000 年代前后从极端噪音中分出的分支：整首作品由几乎不变、厚重压抑的失真噪音层堆叠而成，拒绝高潮与结构变化。法国乐手 Vomir 是公认的旗手，Merzbow 的《Pulse Demon》是先声；它比日式噪音更慢、更静止，也更接近一堵真正的墙。",
+      "traits": [
+        "固定音墙",
+        "零动态",
+        "厚重失真",
+        "长时间"
+      ],
+      "artists": [
+        "Vomir",
+        "The Rita",
+        "Richard Ramirez"
+      ],
+      "why": "噪音墙把音乐削减到只剩“持续”与“音量”，逼听者放弃旋律与叙事，改以身体承受声音的密度；它是极端聆听的试炼场，也照出信息过载时代的某种精神状况。",
+      "track": {
+        "title": "Proanomie",
+        "artist": "Vomir",
+        "year": 2009,
+        "note": "七十多分钟几乎没有转折的闷响音墙，像把人按进深海；别找节拍，听失真层里缓慢游移的细微频谱。"
+      },
+      "also": [
+        {
+          "title": "Mary Kerridge",
+          "artist": "The Rita",
+          "year": 2020
+        },
+        {
+          "title": "Pt. I",
+          "artist": "Werewolf Jerusalem",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "power-electronics",
+      "name": "强力电子",
+      "en": "Power Electronics",
+      "branch": "噪音与工业",
+      "branchEn": "Noise & Industrial",
+      "era": "1980s–至今",
+      "origin": "伦敦 · 英国",
+      "bpm": "无固定–100",
+      "energy": 93,
+      "tagline": "失真合成器、尖叫与极端词句，正面撞向神经。",
+      "description": "一九八〇年，威廉·贝内特组建 Whitehouse，用失真合成器与尖叫奠定强力电子：它继承 Throbbing Gristle 的工业挑衅，把歌词推向暴力与禁忌。此后它发展成跨国地下传统；与噪音墙不同，它保留人声与攻击性。",
+      "traits": [
+        "失真合成器",
+        "尖叫念白",
+        "极端歌词",
+        "高音量冲击"
+      ],
+      "artists": [
+        "Whitehouse",
+        "Sutcliffe Jugend",
+        "Prurient"
+      ],
+      "why": "强力电子是工业音乐最不妥协的继承者：它把噪音从氛围里拽出来，重新装上牙齿、人声与挑衅，影响了从工业金属到实验电子的无数后来者，也逼人直视声音的暴力。",
+      "track": {
+        "title": "Many Jewels Surround the Crown",
+        "artist": "Prurient",
+        "year": 2011,
+        "note": "低频脉冲像铁幕压来，Dominick Fernow 的嘶吼被失真裹住；听噪声层层逼近时，缝隙里竟露出一段阴郁旋律。"
+      },
+      "also": [
+        {
+          "title": "Ripper Victims I",
+          "artist": "Sutcliffe Jugend",
+          "year": 1997
+        },
+        {
+          "title": "Product of Fear",
+          "artist": "Ramleh",
+          "year": 1987
+        }
+      ]
+    },
+    {
+      "id": "death-industrial",
+      "name": "死亡工业",
+      "en": "Death Industrial",
+      "branch": "噪音与工业",
+      "branchEn": "Noise & Industrial",
+      "era": "1980s–1990s",
+      "origin": "瑞典 · 德国 · 意大利",
+      "bpm": "无固定–90",
+      "energy": 70,
+      "tagline": "把葬礼钟声、低频与腐坏合成器埋进地窖。",
+      "description": "死亡工业兴起于八十年代末的欧洲地下，以瑞典厂牌 Cold Meat Industry 与 Brighter Death Now 为核心：缓慢的合成器、闷响鼓机、扭曲人声与葬礼钟声，把工业噪音压成阴冷病态的仪式。它比暗黑氛围更具侵略性，又比强力电子更慢、氛围化。",
+      "traits": [
+        "葬礼合成器",
+        "病态人声",
+        "缓慢低频",
+        "地窖氛围"
+      ],
+      "artists": [
+        "Brighter Death Now",
+        "MZ.412",
+        "Anenzephalia"
+      ],
+      "why": "死亡工业把工业音乐的暴力慢放成一场漫长的窒息：它不靠速度与尖叫，而以低频、重复与阴冷音色制造压迫感，是暗黑氛围、工业金属与极端电子之间一条隐秘的暗河。",
+      "track": {
+        "title": "Soul In Flames",
+        "artist": "Brighter Death Now",
+        "year": 1995,
+        "note": "阴冷的合成器铺底、缓慢鼓机与扭曲人声层层压来；听低频像潮气从地窖墙角渗出，把整间屋子慢慢灌满。"
+      },
+      "also": [
+        {
+          "title": "Deklaration of Holy War",
+          "artist": "MZ.412",
+          "year": 1996
+        },
+        {
+          "title": "Beneath the Shroud",
+          "artist": "Anenzephalia",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "japanoise",
+      "name": "日式噪音",
+      "en": "Japanoise",
+      "branch": "噪音与工业",
+      "branchEn": "Noise & Industrial",
+      "era": "1980s–至今",
+      "origin": "东京 · 大阪 · 京都",
+      "bpm": "无固定–200",
+      "energy": 95,
+      "tagline": "把音量、速度与身体一起推到爆裂的临界点。",
+      "description": "八十年代，日本地下圈爆发出高速度、高密度的噪音：秋田昌美的 Merzbow 用合成器与反馈堆出洪流，非常阶段、Boredoms 与 Masonna 把现场变成危险的极限运动。九十年代经欧美厂牌传遍世界；它比噪音墙更混乱多变，比强力电子更少阴郁，核心是过量能量。",
+      "traits": [
+        "高速爆发",
+        "过量失真",
+        "现场冲撞",
+        "磁带美学"
+      ],
+      "artists": [
+        "Merzbow",
+        "Masonna",
+        "Boredoms"
+      ],
+      "why": "日式噪音把战后日本对速度、噪音与身体极限的迷恋推到台前；它既是全球噪音场景最鲜明的出口，也证明最吵的声音同样可以是精确的即兴语言，影响了无数后来者。",
+      "track": {
+        "title": "Rainbow Electronics",
+        "artist": "Merzbow",
+        "year": 1990,
+        "note": "七十多分钟不停翻涌的电子噪音洪流；别等旋律，听高频啸叫与低频轰鸣如何互相挤压出新的质感。"
+      },
+      "also": [
+        {
+          "title": "Domsbore",
+          "artist": "Boredoms",
+          "year": 1993
+        },
+        {
+          "title": "Postal Savings & Postal Insurance",
+          "artist": "Incapacitants",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "industrial-music",
+      "name": "工业音乐",
+      "en": "Industrial Music",
+      "branch": "噪音与工业",
+      "branchEn": "Noise & Industrial",
+      "era": "1976–1980s",
+      "origin": "谢菲尔德 · 伦敦 · 柏林",
+      "bpm": "90–160",
+      "energy": 78,
+      "tagline": "工厂、磁带与极权美学，拼成反摇滚的宣言。",
+      "description": "一九七六年，奥里奇等人在谢菲尔德成立 Throbbing Gristle 并创办 Industrial Records，用工厂噪音、磁带与挑衅歌词反对摇滚商品化。Cabaret Voltaire 与无建筑乐队把金属撞击推入舞池；它比工业摇滚更实验、更观念化。",
+      "traits": [
+        "工厂噪音",
+        "磁带拼贴",
+        "金属撞击",
+        "反体制"
+      ],
+      "artists": [
+        "Throbbing Gristle",
+        "Cabaret Voltaire",
+        "Einstürzende Neubauten"
+      ],
+      "why": "工业音乐把噪音从“效果”升级为世界观：它让都市异化、机械暴力与媒体操控变成可听的声音，也为九寸钉、Ministry 等工业摇滚与实验电子铺好了路。",
+      "track": {
+        "title": "Hot On Heels of Love",
+        "artist": "Throbbing Gristle",
+        "year": 1979,
+        "note": "合成器与鼓机踩出冷冰冰的迪斯科步伐，Cosey 的气声在失真边缘游走；听工业乐队如何把舞池也变成实验场。"
+      },
+      "also": [
+        {
+          "title": "Nag Nag Nag",
+          "artist": "Cabaret Voltaire",
+          "year": 1979
+        },
+        {
+          "title": "Tanz Debil",
+          "artist": "Einstürzende Neubauten",
+          "year": 1981
+        }
+      ]
+    },
+    {
+      "id": "martial-industrial",
+      "name": "军事工业",
+      "en": "Martial Industrial",
+      "branch": "噪音与工业",
+      "branchEn": "Noise & Industrial",
+      "era": "1980s–2000s",
+      "origin": "卢布尔雅那 · 伦敦 · 维也纳",
+      "bpm": "70–130",
+      "energy": 62,
+      "tagline": "军鼓、铜管与诵唱，把历史伤口排成进行曲。",
+      "description": "Laibach 以进行曲鼓点、铜管与诵唱闯进欧洲视野，一九八七年的翻唱单曲打入英国榜。受其启发，Death in June、Sol Invictus 等把军鼓、弦乐与民谣采样拼成“军事工业”；它比工业音乐更旋律化、更仪式化，也因挪用战争美学而争议不断。",
+      "traits": [
+        "军鼓进行曲",
+        "铜管齐奏",
+        "低沉诵唱",
+        "威权美学"
+      ],
+      "artists": [
+        "Laibach",
+        "Death in June",
+        "Der Blutharsch"
+      ],
+      "why": "军事工业把二十世纪的战争宣传、群众仪式与进行曲美学拆开重组，像一面不安的镜子照出集体狂热如何被声音煽动；它逼人思考音乐与权力之间的暧昧关系。",
+      "track": {
+        "title": "Geburt einer Nation",
+        "artist": "Laibach",
+        "year": 1987,
+        "note": "Queen 的《One Vision》被改写成德语进行曲：铜管如军号压顶，男声齐唱与行进鼓点把体育场欢呼变成阅兵场。"
+      },
+      "also": [
+        {
+          "title": "The Calling (Mk II)",
+          "artist": "Death in June",
+          "year": 1985
+        },
+        {
+          "title": "Against the Modern World",
+          "artist": "Sol Invictus",
+          "year": 1988
+        }
+      ]
+    },
+    {
+      "id": "plunderphonics",
+      "name": "掠夺采样",
+      "en": "Plunderphonics",
+      "branch": "拼贴与观念",
+      "branchEn": "Collage & Conceptual",
+      "era": "1985–1990s",
+      "origin": "多伦多 · 旧金山 · 伦敦",
+      "bpm": "80–150",
+      "energy": 68,
+      "tagline": "不录音，只“抢”唱片：把别人的歌剪成新歌。",
+      "description": "一九八五年，约翰·奥斯瓦尔德造出“plunderphonics”一词，指拆用现成唱片再剪碎重组；一九八九年他把迈克尔·杰克逊的《Bad》剪成《Dab》，因版权压力被销毁。Negativland 等延续了这条挑衅路线；它比嘻哈采样更彻底地拆解原曲。",
+      "traits": [
+        "现成唱片",
+        "剪碎重组",
+        "版权挑衅",
+        "声音拼贴"
+      ],
+      "artists": [
+        "John Oswald",
+        "Negativland",
+        "The Tape-beatles"
+      ],
+      "why": "掠夺采样提前预演了混剪、mashup 与短视频二创的文化：它质问“谁拥有声音”，把流行金曲变成可拆装的积木，让版权与原创的定义从此不再安稳。",
+      "track": {
+        "title": "Christianity Is Stupid",
+        "artist": "Negativland",
+        "year": 1987,
+        "note": "《Escape from Noise》的拼贴名曲：新闻播报、布道与流行旋律被剪成一场荒诞广播剧；听现成声音如何变成讽刺。"
+      },
+      "also": [
+        {
+          "title": "Dab",
+          "artist": "John Oswald",
+          "year": 1989
+        },
+        {
+          "title": "Listen To the Radio",
+          "artist": "The Tape-beatles",
+          "year": 1989
+        }
+      ]
+    },
+    {
+      "id": "sound-poetry",
+      "name": "声音诗",
+      "en": "Sound Poetry",
+      "branch": "拼贴与观念",
+      "branchEn": "Collage & Conceptual",
+      "era": "1950s–至今",
+      "origin": "巴黎 · 多伦多 · 纽约",
+      "bpm": "无固定–120",
+      "energy": 64,
+      "tagline": "把词语拆回气息与音节，让舌头先于意义说话。",
+      "description": "声音诗把语音从语义里解放出来，以气息、音节与嘶吼本身作诗；源头可追到未来主义与达达的“音响诗”，战后磁带机让它进入唱片。亨利·肖潘用身体发声与磁带变形做出《Rouge》，埃德塞克剪贴城市噪音，“四骑士”与焦尔诺把它带进现场。它比实验音乐更以人声为核心。",
+      "traits": [
+        "语音解体",
+        "磁带人声",
+        "气息噪音",
+        "现场朗诵"
+      ],
+      "artists": [
+        "Henri Chopin",
+        "Bernard Heidsieck",
+        "John Giorno"
+      ],
+      "why": "声音诗证明诗歌不必依赖印刷与意义：一口气、一段咳嗽或一个拉长的元音就能构成作品。它滋养了行为艺术、嘻哈念白与实验人声，也让人重新听见语言的肉体力量。",
+      "track": {
+        "title": "Rouge",
+        "artist": "Henri Chopin",
+        "year": 1956,
+        "note": "三分钟的人声实验：气息、喉音与嘴唇的声响被磁带放大、叠加，像从体内敲出的鼓点；几乎听不出词，却像听见整具身体。"
+      },
+      "also": [
+        {
+          "title": "Give It to Me, Baby",
+          "artist": "John Giorno",
+          "year": 1973
+        },
+        {
+          "title": "Canal Street No. 19",
+          "artist": "Bernard Heidsieck",
+          "year": 1978
+        }
+      ]
+    },
+    {
+      "id": "graphic-notation",
+      "name": "图形谱",
+      "en": "Graphic Notation",
+      "branch": "拼贴与观念",
+      "branchEn": "Collage & Conceptual",
+      "era": "1950s–1960s",
+      "origin": "纽约 · 达姆施塔特 · 伦敦",
+      "bpm": "无固定–150",
+      "energy": 46,
+      "tagline": "乐谱不再是音符，而是一幅等待被演奏的画。",
+      "description": "五十年代起，作曲家嫌五线谱管得太多，改用线条、色块与文字写下提示：凯奇的《丰塔纳混合》由透明片叠合决定演奏，卡杜的《Treatise》更是数百页纯图形，厄尔·布朗的《1952 年 12 月》只有粗细不一的矩形。演奏由此变成解读与即兴，也把视觉与声音真正接通。",
+      "traits": [
+        "图形乐谱",
+        "演奏者决策",
+        "开放结构",
+        "视觉艺术"
+      ],
+      "artists": [
+        "John Cage",
+        "Earle Brown",
+        "Cornelius Cardew"
+      ],
+      "why": "图形谱把“作曲家写、演奏者照做”改成合作：面对一幅抽象图形，每位演奏者都得自己决定声音。它拓宽了记谱的边界，也让音乐、绘画与行为艺术在六十年代交汇。",
+      "track": {
+        "title": "Fontana Mix",
+        "artist": "John Cage",
+        "year": 1958,
+        "note": "透明胶片、点与曲线随机叠合，决定磁带拼贴的每个参数；听不同声响在规则与偶然之间漂浮，像观看一张会发声的制图。"
+      },
+      "also": [
+        {
+          "title": "December 1952",
+          "artist": "Earle Brown",
+          "year": 1952
+        },
+        {
+          "title": "Treatise (1963-67): I",
+          "artist": "Cornelius Cardew",
+          "year": 1967
+        }
+      ]
+    },
+    {
+      "id": "fluxus",
+      "name": "激浪派",
+      "en": "Fluxus",
+      "branch": "拼贴与观念",
+      "branchEn": "Collage & Conceptual",
+      "era": "1960s–1970s",
+      "origin": "纽约 · 威斯巴登 · 杜塞尔多夫",
+      "bpm": "无固定–140",
+      "energy": 56,
+      "tagline": "把音乐会变成恶作剧：砸钢琴、剪衣服、听水声。",
+      "description": "六十年代，马修纳斯在威斯巴登与纽约组织激浪派，把音乐、行为与日常动作混在一起，反对艺术商品化。白南准一九五九年的《向约翰·凯奇致敬》用磁带、尖叫与砸琴震惊杜塞尔多夫；小野洋子请观众剪衣，诺尔斯把煮豆子写成乐谱。它短暂、幽默，是顽皮的艺术游击战。",
+      "traits": [
+        "事件乐谱",
+        "行为音乐",
+        "日常动作",
+        "幽默反叛"
+      ],
+      "artists": [
+        "Nam June Paik",
+        "Yoko Ono",
+        "La Monte Young"
+      ],
+      "why": "激浪派把“什么都行”变成手术刀：只要写一句“把钢琴推到墙边再推回来”，音乐就能脱离技巧与乐谱。它让幽默与日常物件成为严肃艺术，是行为与观念艺术的源头。",
+      "track": {
+        "title": "Hommage à John Cage",
+        "artist": "Nam June Paik",
+        "year": 1959,
+        "note": "钢琴、贝多芬、尖叫、玩具车与彩票开奖被剪进同一盘磁带；听古典的庄严怎样被杂音撕开，又滑稽地拼回去。"
+      },
+      "also": [
+        {
+          "title": "Toilet Piece / Unknown",
+          "artist": "Yoko Ono",
+          "year": 1971
+        },
+        {
+          "title": "Elektronicher Dé-collage. Happening Raum",
+          "artist": "Wolf Vostell",
+          "year": 1968
+        }
+      ]
+    },
+    {
+      "id": "no-input-mixing",
+      "name": "无输入混音",
+      "en": "No-Input Mixing",
+      "branch": "拼贴与观念",
+      "branchEn": "Collage & Conceptual",
+      "era": "1990s–至今",
+      "origin": "东京 · 京都",
+      "bpm": "无固定节拍",
+      "energy": 44,
+      "tagline": "调音台什么都不接，却自己唱出一整支乐队。",
+      "description": "无输入混音是把调音台当作乐器：不接麦克风或任何音源，只靠内部增益、均衡与线路回路自激振荡，演奏者用旋钮“雕刻”反馈。九十年代，中村としまる把它发展成成熟的独奏媒介，并在两千年的同名专辑中完整呈现；它比 Onkyo 更专注单一设备的极限。",
+      "traits": [
+        "自激振荡",
+        "调音台独奏",
+        "反馈雕刻",
+        "极简操作"
+      ],
+      "artists": [
+        "Toshimaru Nakamura",
+        "Sachiko M",
+        "Otomo Yoshihide"
+      ],
+      "why": "无输入混音证明乐器不必发出“设计好的声音”：一台抽空的调音台，也能靠反馈发出细密多变的音流。它把电子设备变成合作者，是自由即兴的迷人发明。",
+      "track": {
+        "title": "Nimb #1",
+        "artist": "Toshimaru Nakamura",
+        "year": 2000,
+        "note": "没有任何外部音源，只有调音台自身的电流在鸣响；听那些细小的嗡鸣、脉冲与频率漂移如天气般缓慢变化。"
+      },
+      "also": [
+        {
+          "title": "Filament 1 - 2",
+          "artist": "Yoshihide Otomo & Sachiko M",
+          "year": 1998
+        },
+        {
+          "title": "Track 1",
+          "artist": "Tetuzi Akiyama + Toshimaru Nakamura",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "onkyo",
+      "name": "音响派",
+      "en": "Onkyo",
+      "branch": "拼贴与观念",
+      "branchEn": "Collage & Conceptual",
+      "era": "1990s–2000s",
+      "origin": "东京 · 京都 · 大阪",
+      "bpm": "无固定节拍",
+      "energy": 24,
+      "tagline": "把音量拧到几乎听不见，剩下的全是注意力。",
+      "description": "“Onkyo”（音响）是九十年代日本即兴圈对极静演奏的称呼：音量低到接近环境声，音符稀疏，听众须屏息辨认最微弱的变化。大友良英、松原幸子、中村としまると杉本拓在小场地实验，大友与松原的《Filament》成为标志；与噪音相反，它把“少”与“静”推到极致。",
+      "traits": [
+        "极低音量",
+        "稀疏音符",
+        "空间聆听",
+        "静止即兴"
+      ],
+      "artists": [
+        "Otomo Yoshihide",
+        "Sachiko M",
+        "Taku Sugimoto"
+      ],
+      "why": "音响派把实验音乐从“更大声、更快”的竞赛里拽出来，转向音量与注意力的极限。当环境声与音乐几乎混在一起，聆听本身就成了全身参与的修行，并影响了自由即兴。",
+      "track": {
+        "title": "Filament 1 - 1",
+        "artist": "Otomo Yoshihide & Sachiko M",
+        "year": 1998,
+        "note": "大友的唱盘噪音与松原幸子的正弦波、采样碎片在极小音量里相互试探；把音量调大，听寂静边缘的电流与空气。"
+      },
+      "also": [
+        {
+          "title": "Bells Of...",
+          "artist": "Taku Sugimoto",
+          "year": 1998
+        },
+        {
+          "title": "Don’t Ask",
+          "artist": "Sachiko M",
+          "year": 1999
+        }
+      ]
+    },
+    {
+      "id": "circuit-bending",
+      "name": "电路弯曲",
+      "en": "Circuit Bending",
+      "branch": "后数字与装置",
+      "branchEn": "Post-Digital & Installation",
+      "era": "1990s–至今",
+      "origin": "美国 · 全球",
+      "bpm": "无固定–160",
+      "energy": 66,
+      "tagline": "给玩具短路，让它发出设计师从未听过的怪声。",
+      "description": "电路弯曲是给音频玩具、电子琴与效果器加装短路、电阻与开关，让它发出设计之外的声音。六十年代，里德·加扎拉在短路的玩具放大器上发现这种玩法，并在一九九二年命名为 circuit bending；此后尼古拉斯·柯林斯通过《手工电子音乐》把它变成全球 DIY 运动。",
+      "traits": [
+        "短路改造",
+        "玩具发声",
+        "手工电路",
+        "不可预测"
+      ],
+      "artists": [
+        "Nicolas Collins",
+        "Reed Ghazala",
+        "David Tudor"
+      ],
+      "why": "电路弯曲把“错误”变成创作方法：不必懂乐理或买贵设备，一把螺丝刀和一只旧玩具就能造出新乐器。它体现了 DIY 电子的民主精神：技术用法不止说明书一种。",
+      "track": {
+        "title": "Pea Soup + Mortal Coil",
+        "artist": "Nicolas Collins",
+        "year": 2014,
+        "note": "一九七四年首演的反馈回路名作：相位偏移器把麦克风啸叫驯成空心长音，像房间自己在演奏，忽高忽低地游走。"
+      },
+      "also": [
+        {
+          "title": "Rainforest I",
+          "artist": "Takehisa Kosugi & David Tudor",
+          "year": 1998
+        },
+        {
+          "title": "V V Vtech",
+          "artist": "Circuit Bending Fool",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "id": "microsound",
+      "name": "微声",
+      "en": "Microsound",
+      "branch": "后数字与装置",
+      "branchEn": "Post-Digital & Installation",
+      "era": "1990s–2000s",
+      "origin": "维也纳 · 柏林 · 北美",
+      "bpm": "无固定节拍",
+      "energy": 32,
+      "tagline": "把一秒钟切成一千片，听声音的微粒在耳边闪烁。",
+      "description": "微声以毫秒级的声音粒子、正弦波与极低音量为材料，术语由柯蒂斯·罗兹在九十年代末提出。两千年前后，Mille Plateaux 的《Clicks & Cuts》系列与 Raster-Noton 把它推成潮流。它与故障音乐相邻，却更强调颗粒与声音的微观结构。",
+      "traits": [
+        "声音微粒",
+        "正弦波",
+        "极短脉冲",
+        "安静聆听"
+      ],
+      "artists": [
+        "Steve Roden",
+        "Alva Noto",
+        "Taylor Deupree"
+      ],
+      "why": "微声把耳朵调到显微镜级别：听见声音的边缘、衰减与空气，而不只是旋律。它影响了氛围电子、声音设计与装置艺术，也提供了信息过载时代重新学习专注的方式。",
+      "track": {
+        "title": "Forms of Paper",
+        "artist": "Steve Roden",
+        "year": 2001,
+        "note": "五十四分钟只有纸张摩擦、折叠与翻动，被麦克风放大成细密的颗粒风暴；把音量调小，听纸纤维的呼吸。"
+      },
+      "also": [
+        {
+          "title": "Stil.",
+          "artist": "Taylor Deupree",
+          "year": 1998
+        },
+        {
+          "title": "Bluecube",
+          "artist": "Kim Cascone",
+          "year": 1999
+        }
+      ]
+    },
+    {
+      "id": "glitch-art",
+      "name": "故障艺术",
+      "en": "Glitch Art",
+      "branch": "后数字与装置",
+      "branchEn": "Post-Digital & Installation",
+      "era": "1990s–至今",
+      "origin": "柏林 · 东京 · 全球",
+      "bpm": "无固定–140",
+      "energy": 60,
+      "tagline": "死机、卡顿与坏点，被供成数字时代的新美学。",
+      "description": "故障艺术把数字设备的出错——卡顿、坏点与数据损坏——当作创作材料：九十年代 Oval 划伤 CD，池田亮司与 Carsten Nicolai 把错误变成精确脉冲，金·卡斯康二〇〇〇年发表《失败的美学》，为“后数字”定名。它比微声更强调“损坏”母题与硬节拍。",
+      "traits": [
+        "数字故障",
+        "卡顿节奏",
+        "像素音色",
+        "后数字"
+      ],
+      "artists": [
+        "Ryoji Ikeda",
+        "Alva Noto",
+        "Oval"
+      ],
+      "why": "故障艺术把故障从事故变成风格：数字媒介并非透明窗口，而是会出错、会磨损的材质。它既是“后数字”的宣言，也为视觉文化、电子音乐与界面美学提供了语汇。",
+      "track": {
+        "title": "test pattern #0111",
+        "artist": "Ryoji Ikeda",
+        "year": 2008,
+        "note": "为视听演出《test pattern》而作的极简脉冲：低频敲击、白噪与数字错位同步；听极快的颗粒排列如何让耳朵看见画面。"
+      },
+      "also": [
+        {
+          "title": "U_06",
+          "artist": "Alva Noto",
+          "year": 2008
+        },
+        {
+          "title": "Minim: Part I",
+          "artist": "Yasunao Tone",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "sound-installation",
+      "name": "声音装置",
+      "en": "Sound Installation",
+      "branch": "后数字与装置",
+      "branchEn": "Post-Digital & Installation",
+      "era": "1960s–至今",
+      "origin": "纽约 · 柏林 · 全球",
+      "bpm": "无固定节拍",
+      "energy": 36,
+      "tagline": "走进作品，声音从四面八方来，听多久由你决定。",
+      "description": "声音装置把声音放进特定空间，让观众在行走与停留中聆听：《Dream House》用长音与光影造出可居住的声场，纽豪斯把嗡嗡声埋进时代广场地下，丰塔纳把海湾雾号实时送进展厅，卡迪夫用四十只扬声器围成没有歌者的唱诗班。它比声音艺术更强调场域与身体移动。",
+      "traits": [
+        "场域特定",
+        "多声道",
+        "观众漫游",
+        "空间体验"
+      ],
+      "artists": [
+        "Bill Fontana",
+        "Janet Cardiff",
+        "Zimoun"
+      ],
+      "why": "声音装置把听众请离椅子：作品没有固定开头结尾，每个人按脚步混音。它让声音回到建筑与公共空间，改写了美术馆里“看”与“听”的关系，是当代艺术最活跃媒介。",
+      "track": {
+        "title": "Landscape Sculpture with Fog Horns (Installation Version, 1981)",
+        "artist": "Bill Fontana",
+        "year": 1981,
+        "note": "旧金山湾的雾号被实时引入展厅，低沉的长音随海雾与船行起伏；听城市基础设施的呼吸怎样变成一件会变化的雕塑。"
+      },
+      "also": [
+        {
+          "title": "Guitar Studies 2.02",
+          "artist": "Zimoun",
+          "year": 2022
+        },
+        {
+          "title": "Magnetic Flights",
+          "artist": "Christina Kubisch",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "radio-art",
+      "name": "广播艺术",
+      "en": "Radio Art",
+      "branch": "后数字与装置",
+      "branchEn": "Post-Digital & Installation",
+      "era": "1950s–至今",
+      "origin": "欧洲 · 北美",
+      "bpm": "无固定–130",
+      "energy": 48,
+      "tagline": "把电台当乐器：在调频噪点里打捞隐藏的叙事。",
+      "description": "广播艺术专为电台、电波与听觉空间而作，源头是魏玛时期的广播剧与布莱希特的电台论述。一九五一年，凯奇用十二台收音机写出《意象风景第四号》，把调频噪音与新闻变成作曲；此后怀特黑德的广播剧与《Conet Project》的念数声成为经典。它比广播剧更关心媒介本身。",
+      "traits": [
+        "电台媒介",
+        "短波噪音",
+        "声音拼贴",
+        "实时播出"
+      ],
+      "artists": [
+        "John Cage",
+        "Negativland",
+        "Gregory Whitehead"
+      ],
+      "why": "广播艺术把客厅里的收音机变成前卫现场：电波、干扰、秘密电台与陌生人声都是作品的一部分。它提醒我们“收听”不只是消费内容，也是与看不见的频率发生关系。",
+      "track": {
+        "title": "Imaginary Landscape No. 4 (March No. 2)",
+        "artist": "Ensemble Prometeo & Marco Angius",
+        "year": 2012,
+        "note": "十二台收音机由两位演奏者拧动旋钮，音量和音调按乐谱变化；听新闻、广告与杂音在瞬间拼成一首无法重演的合奏。"
+      },
+      "also": [
+        {
+          "title": "Principia Schizophonica",
+          "artist": "Gregory Whitehead",
+          "year": 1993
+        },
+        {
+          "title": "The Lincolnshire Poacher",
+          "artist": "The Conet Project",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "live-electronic",
+      "name": "现场电子",
+      "en": "Live Electronic",
+      "branch": "后数字与装置",
+      "branchEn": "Post-Digital & Installation",
+      "era": "1960s–至今",
+      "origin": "纽约 · 科隆 · 巴黎",
+      "bpm": "无固定–140",
+      "energy": 58,
+      "tagline": "电子设备走上舞台，在观众面前实时生成声音。",
+      "description": "现场电子把振荡器、反馈与合成器搬上舞台，让声音在演奏当下生成并回应空间。六十年代，凯奇与都铎用接触麦克风与收音机即兴，施托克豪森在《麦克风 I》里用麦克风敲击锣面，都铎的《Rainforest》把共振的物件变成乐器。它的核心是实时反馈与现场。",
+      "traits": [
+        "实时处理",
+        "反馈回路",
+        "现场即兴",
+        "设备即乐器"
+      ],
+      "artists": [
+        "David Tudor",
+        "Gordon Mumma",
+        "Karlheinz Stockhausen"
+      ],
+      "why": "现场电子把电子音乐从录音室母带变成一次性的现场事件：设备会失灵、房间会反馈，演奏者必须即时倾听。它奠定了今天笔记本即兴与模块合成器现场的舞台语法。",
+      "track": {
+        "title": "Rainforest IV",
+        "artist": "David Tudor",
+        "year": 1973,
+        "note": "声音经换能器穿过金属、木桶与废铁，再由接触麦克风拾起；听日常材料被激发出管钟般的共鸣，观众可穿行在悬挂的雕塑扬声器之间。"
+      },
+      "also": [
+        {
+          "title": "Cybersonic Cantilevers",
+          "artist": "Gordon Mumma",
+          "year": 1973
+        },
+        {
+          "title": "Variations IV: Excerpts 7pm To 8pm (Live)",
+          "artist": "John Cage & David Tudor",
+          "year": 1965
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "预制钢琴",
+      "en": "Prepared Piano",
+      "desc": "凯奇把螺丝、橡皮与铁钉塞进钢琴弦间，让一件键盘乐器变成会敲鼓、会嗡鸣的小型打击乐团。",
+      "track": "John Cage — Bacchanale (1940)"
+    },
+    {
+      "name": "磁带循环",
+      "en": "Tape Loop",
+      "desc": "把一小段磁带首尾相接或绕成闭环，让它无止境地重复；极简主义与氛围音乐都从这截魔圈里长出来。",
+      "track": "Steve Reich — It’s Gonna Rain (1965)"
+    },
+    {
+      "name": "声音行走",
+      "en": "Sound Walk",
+      "desc": "以行走为形式的聆听实践：把整座城市当作乐谱，让脚步决定节奏，让街角与风决定下一段旋律。",
+      "track": "Hildegard Westerkamp — Kits Beach Soundwalk (1989)"
+    },
+    {
+      "name": "静默作品",
+      "en": "Silent Piece",
+      "desc": "以“不演奏”为内容的作品：凯奇《4′33″》让听众在四分三十三秒里听见环境声与自己的呼吸。",
+      "track": "John Cage — 4′33″ (1952)"
+    },
+    {
+      "name": "声音明信片",
+      "en": "Sound Postcard",
+      "desc": "用一两分钟录下某个地点的声音，像寄一张会发声的明信片；从城市声响计划到田野录音日记都爱这种短格式。",
+      "track": "Toshiya Tsunoda — At the Port (2022)"
+    },
+    {
+      "name": "实验广播",
+      "en": "Experimental Radio",
+      "desc": "把电台频道、短波干扰、念数电台与直播拼贴当作乐器，专为耳朵而不是画面制作的广播作品。",
+      "track": "The Conet Project — The Swedish Rhapsody (1997)"
+    },
+    {
+      "name": "声音雕塑",
+      "en": "Sound Sculpture",
+      "desc": "让声音通过实体材料发声：都铎把换能器装进金属、木桶与床簧，使雕塑本身成为会共鸣的扬声器。",
+      "track": "David Tudor — Rainforest IV (1973)"
+    },
+    {
+      "name": "错误美学",
+      "en": "Error Aesthetics",
+      "desc": "把死机、坏轨、卡顿与压缩失真当作风格资源；后数字时代的美学宣言说，故障不是意外而是材料。",
+      "track": "Kim Cascone — Cathodeflower (1999)"
+    }
+  ]
+}

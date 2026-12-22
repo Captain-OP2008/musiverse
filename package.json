@@ -1,0 +1,16 @@
+{
+  "name": "musiverse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MUSIVERSE 声域 — 一张可以聆听的音乐风格星图（20 大声域 / 92 条分支 / 584 种子风格 / 584 首 30 秒试听）",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "merge": "node scripts/merge-electronic.mjs",
+    "merge:timeline": "node scripts/merge-timeline-history.mjs",
+    "build": "node scripts/build-data.mjs",
+    "tracks": "node scripts/resolve-all-tracks.mjs",
+    "tracks:resolve": "node scripts/resolve-all-tracks.mjs --resolve-only",
+    "tracks:download": "node scripts/resolve-all-tracks.mjs --download-only",
+    "merge:timeline-new": "node scripts/merge-timeline-new.mjs"
+  }
+}

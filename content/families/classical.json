@@ -1,0 +1,1156 @@
+{
+  "id": "classical",
+  "name": "古典音乐",
+  "en": "CLASSICAL",
+  "epithet": "五百年西方音乐的底层语法",
+  "tagline": "从教堂穹顶到电影院，五百年里，人类把时间雕成了声音。",
+  "era": "1600 — 至今",
+  "origin": "欧洲 · 维也纳 · 巴黎",
+  "intro": "古典音乐不是博物馆里的标本，而是一部仍在书写的西方音乐正史。它用记谱法把灵感钉在纸上，再交给指挥、独奏家和上百人的乐队重新点燃；从巴赫的赋格到斯特拉文斯基的噪音，每一次反叛最后都成了后人的必修课。",
+  "manifesto": "把时间写成建筑，让沉默也有余响。",
+  "history": [
+    {
+      "year": "1600",
+      "title": "歌剧诞生",
+      "text": "十六世纪末，佛罗伦萨的卡梅拉塔（Camerata Fiorentina）在巴尔迪伯爵府邸聚会，文人、作曲家和乐手试图复兴古希腊戏剧的朗诵与歌唱，相信单声部旋律比层层复调更能把歌词送进听众耳中。一五九七年前后，Jacopo Peri 的《达芙妮》（Dafne）常被称为第一部歌剧，可惜乐谱散佚；一六〇〇年，为美第奇家族婚礼排演的《尤丽狄茜》（L'Euridice）由 Peri 与 Giulio Caccini 谱写，以单声歌曲和通奏低音撑起全剧，成为现存最早完整流传的歌剧。七年后，Claudio Monteverdi 的《奥菲欧》（L'Orfeo）以更丰满的乐队与更强烈的戏剧冲突在曼图亚宫廷首演；歌剧这个新体裁由此站上巴洛克舞台，并为后来的清唱剧、康塔塔与正歌剧铺好道路。"
+    },
+    {
+      "year": "1750s–1820s",
+      "title": "维也纳三巨头",
+      "text": "十八世纪后半叶，海顿在埃斯特哈齐宫廷任职近三十年，写下逾百部交响曲和大量弦乐四重奏，把呈示、发展、再现的奏鸣曲式磨成清晰而富有弹性的结构；莫扎特从萨尔茨堡走进维也纳，用歌剧、钢琴协奏曲与晚期交响曲把对位、旋律与戏剧感熔于一炉。贝多芬接过海顿的衣钵，却让动机发展更执拗、力度对比更剧烈：一八〇三年前后写下的《第三交响曲“英雄”》、一八〇八年的《第五交响曲》与一八二四年的《第九交响曲》把古典形式推到爆裂边缘。与此同时，莱比锡布商大厦的音乐会、伦敦所罗门音乐会与维也纳的公开售票演出吸引了越来越多市民，买票进音乐厅听交响曲成为新的公共仪式，取代了贵族沙龙里的私密聚会。这一套体裁、编制与聆听礼仪，后来成为舒伯特、勃拉姆斯与整个十九世纪管弦乐的出发点。"
+    },
+    {
+      "year": "1820s–1900s",
+      "title": "浪漫主义扩张",
+      "text": "一八三〇年，柏辽兹的《幻想交响曲》在巴黎首演，他用“固定乐思”把失恋、舞会与断头台的幻想写进五个乐章，标题音乐与庞大乐队从此有了样板。瓦格纳则以“整体艺术”的理想把歌剧扩成音乐、诗与舞台合一的音乐戏剧，一八七六年更在拜罗伊特节日剧院首演全本《尼伯龙根的指环》，把这种野心推上顶峰。李斯特在魏玛的指挥台上发明交响诗，用单乐章主题变形讲故事；肖邦则避开宏大舞台，把夜曲、玛祖卡、波罗乃兹与叙事曲写成钢琴上的私密独白，让踏板、自由速度与半音化和声替个人呼吸。工业革命带来的阀键铜管、更大的弦乐编制与改良铁架钢琴，使音响更响、色彩更浓；这股从理性转向情感、传说与民族叙事的浪潮，催生了民族乐派，其和声与配器语汇又滋养了后来的电影配乐。"
+    },
+    {
+      "year": "1913",
+      "title": "春之祭骚动",
+      "text": "一九一三年五月二十九日，佳吉列夫的俄罗斯芭蕾舞团在刚启用的巴黎香榭丽舍剧院首演《春之祭》，编舞是尼金斯基，脚本与舞台设计出自尼古拉斯·罗里奇之手。斯特拉文斯基让巴松管在极高音区吹出诡异引子，随后用不断变换的拍号、原始主义的重音和块状和弦猛砸下来，弦乐劈砍般的和弦与圆号的粗野重音把全场气氛推到爆裂边缘。演出开始不久，观众席便嘘声与笑声四起，现代派拥趸与反对者当场对骂，据说连警察都赶来维持秩序，这一夜后来被视作现代主义音乐的出生证明。其实音乐并未彻底抛弃调性，但它让节奏成为结构动力，把音色与不协和推到前台，连同同期勋伯格的无调性探索，动摇了以德奥功能和声为中心的旧秩序，并为巴托克、普罗科菲耶夫乃至后来的电影配乐留下语法。"
+    },
+    {
+      "year": "1950s–至今",
+      "title": "先锋与银幕",
+      "text": "二战后，达姆施塔特暑期班把十二音序列推广到节奏、力度与音色，布列兹、施托克豪森与诺诺写出整体序列作品；约翰·凯奇则反其道而行，一九五一年依《易经》掷币写成《变化的音乐》，一九五二年的《4′33″》把环境声与静默请进音乐，偶然音乐由此成形。同一时期，皮埃尔·舍费尔从一九四八年的《铁路练习曲》开始剪贴录音，具体音乐、科隆的电子音乐实验与电子合成器一道，把“声音”变成作曲材料；七十年代巴黎 IRCAM 的频谱主义用计算机拆解泛音，纽约的极简主义与后极简主义则用重复脉冲和调性长句重建秩序。另一条大众支线从好莱坞铺开：科恩戈尔德、赫尔曼把欧洲交响技法写成电影配乐，莫里康内、约翰·威廉姆斯与汉斯·季默把它推向全球影院，随后又流进游戏配乐、预告片音乐与新古典播放列表。“作品”的边界因此在先锋实验与银幕工业之间被反复改写，古典语法也继续活在当代流行文化里。"
+    }
+  ],
+  "dna": {
+    "bpm": "40–200",
+    "energy": 58,
+    "groove": 35,
+    "acoustic": 85,
+    "experiment": 72,
+    "dance": 28
+  },
+  "instruments": [
+    "管弦乐队",
+    "钢琴",
+    "小提琴",
+    "大提琴",
+    "管风琴",
+    "定音鼓"
+  ],
+  "keywords": [
+    "记谱法",
+    "对位",
+    "奏鸣曲式",
+    "主题动机",
+    "音乐会礼仪"
+  ],
+  "didYouKnow": "贝多芬《第五交响曲》开头的'三短一长'常被解释为'命运在敲门'，但这句著名注解来自他助手申德勒的转述，学界一直存疑；音乐本身的冲击力并不需要这个故事。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "从旋律明确的管弦乐小品入门：穆索尔斯基《图画展览会》、格里格《培尔·金特》组曲，先跟着主题走，别急着分析结构。"
+    },
+    {
+      "title": "再听什么",
+      "text": "挑一部交响曲反复听，比如贝多芬《第五》或德沃夏克《第九》，对照四个乐章的情绪起伏，再进入巴赫的赋格与斯特拉文斯基的节奏。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "baroque",
+      "name": "巴洛克",
+      "en": "Baroque",
+      "branch": "早期与巴洛克",
+      "branchEn": "Early & Baroque",
+      "era": "1600–1750",
+      "origin": "欧洲",
+      "bpm": "50–130",
+      "energy": 55,
+      "tagline": "镀金的教堂里，音符织成繁复的挂毯。",
+      "description": "1600 到 1750 年间，天主教会与欧洲宫廷的赞助养出了这种以通奏低音为地基、上方声部层层对位的音乐。它爱装饰、爱延展，一段旋律可以被赋格反复拆解；与后来古典主义追求清晰对称不同，巴洛克要的是不断向前滚动的繁复。",
+      "traits": [
+        "通奏低音",
+        "复调对位",
+        "装饰音",
+        "大协奏曲"
+      ],
+      "artists": [
+        "J.S. Bach",
+        "George Frideric Handel",
+        "Antonio Vivaldi"
+      ],
+      "why": "巴洛克把和声、对位与乐队编制一次性推到成熟，巴赫的赋格至今仍是作曲课的终极考题，也是所有古典训练的起点。",
+      "track": {
+        "title": "Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro",
+        "artist": "J.S. Bach",
+        "year": 1721,
+        "note": "三组弦乐九件乐器平等对话，没有独奏主角；听开头的十六分音符如何像齿轮一样咬合，中间转为属和弦的停顿。"
+      },
+      "also": [
+        {
+          "title": "The Four Seasons: 'Spring' (La primavera), RV 269: I. Allegro",
+          "artist": "Antonio Vivaldi",
+          "year": 1725
+        },
+        {
+          "title": "Messiah, HWV 56: Hallelujah Chorus",
+          "artist": "George Frideric Handel",
+          "year": 1742
+        }
+      ]
+    },
+    {
+      "id": "gregorian-chant",
+      "name": "格里高利圣咏",
+      "en": "Gregorian Chant",
+      "branch": "早期与巴洛克",
+      "branchEn": "Early & Baroque",
+      "era": "800–1200",
+      "origin": "欧洲修道院",
+      "bpm": "50–90",
+      "energy": 15,
+      "tagline": "没有伴奏，只有人声在石墙间祈祷。",
+      "description": "中世纪修道院的男声单声圣咏，起源于罗马礼仪，约 9 世纪在法兰克帝国整理成形。它没有和声与节拍，只靠拉丁经文的重音组织旋律，用八种教会调式把祷词唱成一条起伏的线；后来所有的西方记谱法与多声部音乐，都从这里长出第一根枝条。",
+      "traits": [
+        "单声部",
+        "拉丁经文",
+        "教会调式",
+        "无伴奏"
+      ],
+      "artists": [
+        "Benedictine Monks of Solesmes",
+        "Benedictine Monks of Santo Domingo de Silos",
+        "Marcel Pérès"
+      ],
+      "why": "它是西方音乐的第一份手稿，把记谱法、调式与礼拜音乐一并留给后世；今天听到的任何一段中世纪合唱，几乎都站在它的肩膀上。",
+      "track": {
+        "title": "Puer Natus Est Nobis",
+        "artist": "Benedictine Monks of Santo Domingo de Silos",
+        "year": 1994,
+        "note": "1994 年狂销数百万张的修道院录音；听男声齐唱如何在单线旋律里分出起承转合，句尾拖腔像回声落进拱顶。"
+      },
+      "also": [
+        {
+          "title": "Os Iusti",
+          "artist": "Benedictine Monks of Santo Domingo de Silos",
+          "year": 1994
+        },
+        {
+          "title": "Kyrie XI, A",
+          "artist": "Benedictine Monks of Santo Domingo de Silos",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "renaissance",
+      "name": "文艺复兴",
+      "en": "Renaissance",
+      "branch": "早期与巴洛克",
+      "branchEn": "Early & Baroque",
+      "era": "1400–1600",
+      "origin": "佛兰德斯与意大利",
+      "bpm": "50–120",
+      "energy": 35,
+      "tagline": "人声分成四部，在教堂里搭起透明的穹顶。",
+      "description": "15 至 16 世纪，佛兰德斯与意大利的作曲家用模仿复调把多条人声写成彼此追逐的对话。帕莱斯特里那让弥撒在特伦托公会议后变得清澈克制，若斯坎与拉索则把世俗歌谣和牧歌带进宫廷；印刷术让乐谱第一次可以批量流通，音乐从此不再只属于修道院。",
+      "traits": [
+        "模仿复调",
+        "四声部人声",
+        "弥撒与牧歌",
+        "乐谱印刷"
+      ],
+      "artists": [
+        "Josquin des Prez",
+        "Giovanni Pierluigi da Palestrina",
+        "Orlande de Lassus"
+      ],
+      "why": "文艺复兴把多声部人声推到均衡与透明的极致，也借印刷术让作品脱离地域流传；今天合唱团唱的每一首无伴奏作品，都在沿用它定下的声部秩序。",
+      "track": {
+        "title": "Missa Papae Marcelli: Kyrie",
+        "artist": "Giovanni Pierluigi da Palestrina",
+        "year": 1562,
+        "note": "听六个声部依次进入，像光束穿过彩窗；没有乐器伴奏，和声却靠声部交错保持丰润，注意'Kyrie'三段的节奏对比。"
+      },
+      "also": [
+        {
+          "title": "El grillo",
+          "artist": "Josquin des Prez",
+          "year": 1505
+        },
+        {
+          "title": "Lagrime di San Pietro: Il magnanimo Pietro",
+          "artist": "Orlande de Lassus",
+          "year": 1595
+        }
+      ]
+    },
+    {
+      "id": "medieval",
+      "name": "中世纪",
+      "en": "Medieval",
+      "branch": "早期与巴洛克",
+      "branchEn": "Early & Baroque",
+      "era": "1100–1400",
+      "origin": "法国与意大利",
+      "bpm": "50–110",
+      "energy": 28,
+      "tagline": "游吟诗人拨动琴弦，圣咏里长出第二声部。",
+      "description": "12 至 14 世纪，巴黎圣母院乐派的莱奥南与佩罗坦把圣咏拉长成持续音，上方叠加越来越活跃的节奏声部，奥尔加农由此变成早期复调。南法的游吟诗人与德国的恋诗歌手抱着维埃尔琴巡游城堡，把骑士爱情唱成俗语歌谣；记谱法也在此时学会划分节拍。",
+      "traits": [
+        "奥尔加农",
+        "游吟诗人",
+        "等节奏经文歌",
+        "古乐器"
+      ],
+      "artists": [
+        "Hildegard von Bingen",
+        "Guillaume de Machaut",
+        "Pérotin"
+      ],
+      "why": "中世纪是复调与节拍记谱的实验室：持续圣咏上生长出的节奏声部，让西方音乐第一次学会让两个以上声部同时思考，后来的对位法都从这里起步。",
+      "track": {
+        "title": "Viderunt omnes",
+        "artist": "Pérotin",
+        "year": 1198,
+        "note": "为巴黎圣母院而作的节庆经文歌；听男声圣咏长音托底，上方三个声部用越来越短的音符追逐，结尾拉成绵长的花唱。"
+      },
+      "also": [
+        {
+          "title": "Ave Maria, o auctrix vite",
+          "artist": "Hildegard von Bingen",
+          "year": 1150
+        },
+        {
+          "title": "Messe de Nostre Dame: Kyrie",
+          "artist": "Guillaume de Machaut",
+          "year": 1365
+        }
+      ]
+    },
+    {
+      "id": "opera",
+      "name": "歌剧",
+      "en": "Opera",
+      "branch": "早期与巴洛克",
+      "branchEn": "Early & Baroque",
+      "era": "1600–至今",
+      "origin": "意大利佛罗伦萨",
+      "bpm": "50–180",
+      "energy": 72,
+      "tagline": "把戏剧、诗歌与乐队，全押在一条人声上。",
+      "description": "1600 年前后，佛罗伦萨的卡梅拉塔社团为复兴古希腊悲剧写出《尤丽狄茜》，宣叙调让歌词清晰、情感直达。蒙特威尔第的《奥菲欧》把乐队与戏剧真正缝合；此后三百年，从亨德尔、莫扎特到威尔第与瓦格纳，歌剧院成了作曲家最昂贵也最煽情的试验场。",
+      "traits": [
+        "宣叙调",
+        "咏叹调",
+        "重唱与合唱",
+        "序曲"
+      ],
+      "artists": [
+        "Claudio Monteverdi",
+        "Giuseppe Verdi",
+        "Giacomo Puccini"
+      ],
+      "why": "歌剧把音乐、文学、舞台设计与乐团管理拧成一个工业体系，也是古典音乐最大众化的入口；那些咏叹调至今仍是体育场和广告里被一眼认出的旋律。",
+      "track": {
+        "title": "L'Orfeo: Toccata",
+        "artist": "Claudio Monteverdi",
+        "year": 1607,
+        "note": "《奥菲欧》开场的铜管托卡塔；听短促的号角动机三度重复，像幕布拉开前全场熄灯的一瞬，随后直接转入宣叙调。"
+      },
+      "also": [
+        {
+          "title": "La traviata: Libiamo ne' lieti calici",
+          "artist": "Giuseppe Verdi",
+          "year": 1853
+        },
+        {
+          "title": "Turandot: Nessun dorma",
+          "artist": "Giacomo Puccini",
+          "year": 1926
+        }
+      ]
+    },
+    {
+      "id": "concerto-grosso",
+      "name": "大协奏曲",
+      "en": "Concerto Grosso",
+      "branch": "早期与巴洛克",
+      "branchEn": "Early & Baroque",
+      "era": "1680–1750",
+      "origin": "意大利罗马",
+      "bpm": "60–140",
+      "energy": 58,
+      "tagline": "小编组与大乐队，在同一个舞台上轮流答话。",
+      "description": "17 世纪末的罗马，科雷利把独奏组（concertino）与全奏组（ripieno）的交替写成固定格式：两把小提琴加低音提琴领奏，其余弦乐负责应答。亨德尔与巴赫把它带到伦敦与莱比锡，巴赫的《勃兰登堡协奏曲》更让不同乐器组合轮番上阵，成为巴洛克合奏艺术的顶点。",
+      "traits": [
+        "独奏组与全奏",
+        "通奏低音",
+        "分乐章",
+        "赋格式竞奏"
+      ],
+      "artists": [
+        "Arcangelo Corelli",
+        "George Frideric Handel",
+        "Johann Sebastian Bach"
+      ],
+      "why": "大协奏曲确立了'独奏对抗合奏'的戏剧性，是现代协奏曲与管弦乐队声部布局的前身；它也让器乐第一次不靠人声、不靠歌词，独立撑起整场演出。",
+      "track": {
+        "title": "Concerto Grosso in G Minor, Op. 6, No. 8 'Christmas Concerto': I. Vivace – Grave",
+        "artist": "Arcangelo Corelli",
+        "year": 1714,
+        "note": "科雷利《圣诞协奏曲》开场；听两把小提琴与低音如何一唱一和，全奏组插入时像教堂大门被推开，随后转入庄严的慢板。"
+      },
+      "also": [
+        {
+          "title": "Concerto Grosso in B-flat Major, Op. 3, No. 1, HWV 312: I. Allegro",
+          "artist": "George Frideric Handel",
+          "year": 1734
+        },
+        {
+          "title": "Brandenburg Concerto No. 5 in D Major, BWV 1050: I. Allegro",
+          "artist": "J.S. Bach",
+          "year": 1721
+        }
+      ]
+    },
+    {
+      "id": "classical-period",
+      "name": "古典主义",
+      "en": "Classical Period",
+      "branch": "古典与浪漫",
+      "branchEn": "Classical & Romantic",
+      "era": "1750–1820",
+      "origin": "维也纳",
+      "bpm": "60–160",
+      "energy": 62,
+      "tagline": "理性的天平上，情感第一次被精确称重。",
+      "description": "18 世纪后半叶，维也纳的宫廷与市民音乐会之间，海顿和莫扎特用主调织体和奏鸣曲式写出了清晰、均衡、比例优雅的音乐。贝多芬站在这个时代的尽头：他沿用古典骨架，却把力度与冲突推到极限，一脚已经踏进浪漫主义。",
+      "traits": [
+        "奏鸣曲式",
+        "主调织体",
+        "动机发展",
+        "均衡乐句"
+      ],
+      "artists": [
+        "Joseph Haydn",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven"
+      ],
+      "why": "古典主义确立了交响曲、弦乐四重奏与协奏曲的标准形制，今天音乐厅里的曲目单和乐队座位表，基本仍是维也纳留下的模板。",
+      "track": {
+        "title": "Symphony No. 5 in C Minor, Op. 67: I. Allegro con brio",
+        "artist": "Ludwig van Beethoven",
+        "year": 1808,
+        "note": "开头'三短一长'的命运动机只用四个音，却在全乐章被拆开、放大、追逐；听木管与弦乐如何一呼一应。"
+      },
+      "also": [
+        {
+          "title": "Symphony No. 40 in G Minor, K. 550: I. Molto allegro",
+          "artist": "Wolfgang Amadeus Mozart",
+          "year": 1788
+        },
+        {
+          "title": "Symphony No. 94 in G Major, Hob. I:94 'Surprise': II. Andante",
+          "artist": "Joseph Haydn",
+          "year": 1791
+        }
+      ]
+    },
+    {
+      "id": "romantic",
+      "name": "浪漫主义",
+      "en": "Romantic",
+      "branch": "古典与浪漫",
+      "branchEn": "Classical & Romantic",
+      "era": "1820–1900",
+      "origin": "欧洲",
+      "bpm": "40–180",
+      "energy": 68,
+      "tagline": "把个人的心跳，放大成整支乐队的音量。",
+      "description": "1820 年代起，工业革命与民族思潮改变了欧洲，作曲家从宫廷雇员变成自由创作者。浪漫主义拆掉古典的对称框架，让和声更暧昧、编制更庞大，标题音乐与艺术歌曲并起；肖邦、瓦格纳与柴可夫斯基都在用声音写自传。",
+      "traits": [
+        "标题音乐",
+        "半音化和声",
+        "庞大编制",
+        "个人抒情"
+      ],
+      "artists": [
+        "Frédéric Chopin",
+        "Richard Wagner",
+        "Pyotr Ilyich Tchaikovsky"
+      ],
+      "why": "浪漫主义把作曲家变成了偶像式的作者，也让交响乐队膨胀成今天的规模；电影配乐里每一次煽情的弦乐齐奏，都是它留下的遗产。",
+      "track": {
+        "title": "Symphony No. 9 in E Minor, Op. 95 \"From the New World\": IV. Allegro con fuoco",
+        "artist": "Antonín Dvořák",
+        "year": 1893,
+        "note": "火热的终乐章；听圆号奏出'新世界'主题后，弦乐如何接力，把波希米亚舞曲节奏和美国灵歌味道拧在一起。"
+      },
+      "also": [
+        {
+          "title": "Symphonie fantastique, Op. 14: V. Songe d'une nuit du sabbat",
+          "artist": "Hector Berlioz",
+          "year": 1830
+        },
+        {
+          "title": "Piano Concerto No. 1 in B-flat Minor, Op. 23: I. Allegro non troppo",
+          "artist": "Pyotr Ilyich Tchaikovsky",
+          "year": 1875
+        }
+      ]
+    },
+    {
+      "id": "nationalism",
+      "name": "民族乐派",
+      "en": "Nationalism",
+      "branch": "古典与浪漫",
+      "branchEn": "Classical & Romantic",
+      "era": "1860s–1900s",
+      "origin": "东欧与北欧",
+      "bpm": "60–170",
+      "energy": 66,
+      "tagline": "用民间曲调，给地图上的小国一个声部。",
+      "description": "19 世纪后半叶，东欧与北欧的作曲家不甘只做德奥音乐的模仿者，从民歌、舞曲与民族史诗里提炼语汇。斯美塔那、德沃夏克、格里格与西贝柳斯把乡土旋律写进交响诗和组曲，在民族独立运动高涨的年代，用声音为'我们是谁'作答。",
+      "traits": [
+        "民间旋律",
+        "民族史诗",
+        "交响诗",
+        "舞曲节奏"
+      ],
+      "artists": [
+        "Bedřich Smetana",
+        "Antonín Dvořák",
+        "Jean Sibelius"
+      ],
+      "why": "民族乐派证明交响乐不必只讲德奥的抽象美，也可以讲述一条河、一片森林和一个民族的记忆，为 20 世纪各地本土音乐复兴提供了范本。",
+      "track": {
+        "title": "The Moldau (Vltava)",
+        "artist": "Bedřich Smetana",
+        "year": 1874,
+        "note": "沃尔塔瓦河从两股冷泉汇成大河；听弦乐起伏的波浪音型、猎人号角与月光下的水仙女，最后冲过圣约翰急流。"
+      },
+      "also": [
+        {
+          "title": "Slavonic Dance No. 1 in C Major, Op. 46",
+          "artist": "Antonín Dvořák",
+          "year": 1878
+        },
+        {
+          "title": "Peer Gynt Suite No. 1, Op. 46: IV. In the Hall of the Mountain King",
+          "artist": "Edvard Grieg",
+          "year": 1888
+        }
+      ]
+    },
+    {
+      "id": "chamber-music",
+      "name": "室内乐",
+      "en": "Chamber Music",
+      "branch": "古典与浪漫",
+      "branchEn": "Classical & Romantic",
+      "era": "1750–至今",
+      "origin": "维也纳与欧洲",
+      "bpm": "50–160",
+      "energy": 46,
+      "tagline": "一间客厅，四位乐手，谁也不能藏起来。",
+      "description": "古典时期，贵族沙龙里兴起为少量听众演奏的器乐，海顿把弦乐四重奏打磨成'四个聪明人交谈'的形式。没有指挥，每件乐器都既要领唱又要伴奏；贝多芬后期的四重奏把这种私密体裁推向哲思的极限，舒伯特与勃拉姆斯则在室内乐里写下最私人的告白。",
+      "traits": [
+        "弦乐四重奏",
+        "钢琴三重奏",
+        "声部对话",
+        "无指挥"
+      ],
+      "artists": [
+        "Joseph Haydn",
+        "Ludwig van Beethoven",
+        "Franz Schubert"
+      ],
+      "why": "室内乐是作曲家的实验室：预算小、编制灵活，却能试验最复杂的对位与最细微的情绪；今天的弦乐四重奏组合仍是古典训练里最难的团队考试。",
+      "track": {
+        "title": "String Quartet No. 14 in D Minor, D. 810 'Death and the Maiden': I. Allegro",
+        "artist": "Franz Schubert",
+        "year": 1824,
+        "note": "舒伯特《死神与少女》第一乐章；听开头弦乐齐奏的附点节奏像敲门，第一小提琴随即拉出哀歌，四个声部在紧张与叹息间拉扯。"
+      },
+      "also": [
+        {
+          "title": "String Quartet No. 62 in C Major, Op. 76, No. 3 'Emperor': II. Poco adagio, cantabile",
+          "artist": "Joseph Haydn",
+          "year": 1797
+        },
+        {
+          "title": "String Quartet No. 14 in C-sharp Minor, Op. 131: I. Adagio ma non troppo e molto espressivo",
+          "artist": "Ludwig van Beethoven",
+          "year": 1826
+        }
+      ]
+    },
+    {
+      "id": "symphonic-poem",
+      "name": "交响诗",
+      "en": "Symphonic Poem",
+      "branch": "古典与浪漫",
+      "branchEn": "Classical & Romantic",
+      "era": "1848–1900s",
+      "origin": "魏玛与巴黎",
+      "bpm": "40–170",
+      "energy": 65,
+      "tagline": "用一支乐队，讲完一首诗、一幅画或一座山。",
+      "description": "1848 年，李斯特在魏玛指挥首演《前奏曲》，把单乐章管弦乐与拉马丁的诗句捆在一起，'交响诗'由此得名。他主张音乐要随题材自由变形，主题可代表人物或情绪；理查·施特劳斯后来把这种手法用到极致，从《唐璜》到《查拉图斯特拉如是说》都用动机讲故事。",
+      "traits": [
+        "单乐章",
+        "标题叙事",
+        "主题变形",
+        "文学联想"
+      ],
+      "artists": [
+        "Franz Liszt",
+        "Richard Strauss",
+        "Bedřich Smetana"
+      ],
+      "why": "交响诗把文学与画面请进纯器乐，拆掉了乐章之间的围墙，也为电影配乐的主题写作和管弦乐叙事提供了最早、最完整的方法论。",
+      "track": {
+        "title": "Les préludes, S. 97",
+        "artist": "Franz Liszt",
+        "year": 1854,
+        "note": "据拉马丁诗作写成的单乐章；听低音弦乐引出'人生'主题，经铜管与竖琴一次次变形，最终在凯旋中收束，像一部没有台词的长片。"
+      },
+      "also": [
+        {
+          "title": "Don Juan, Op. 20",
+          "artist": "Richard Strauss",
+          "year": 1889
+        },
+        {
+          "title": "Also sprach Zarathustra, Op. 30: Einleitung (Sunrise)",
+          "artist": "Richard Strauss",
+          "year": 1896
+        }
+      ]
+    },
+    {
+      "id": "lied",
+      "name": "艺术歌曲",
+      "en": "Lied",
+      "branch": "古典与浪漫",
+      "branchEn": "Classical & Romantic",
+      "era": "1810s–1900s",
+      "origin": "奥地利与德国",
+      "bpm": "50–130",
+      "energy": 34,
+      "tagline": "一架钢琴与一个声音，把一首诗重新写一遍。",
+      "description": "18 世纪末，柏林与维也纳的作曲家开始把歌德、席勒的诗谱成供沙龙演唱的德语歌曲。舒伯特让钢琴不再只是伴奏：河水、纺车与马蹄都在琴键里流动，歌声则像一个人在读诗；舒曼、勃拉姆斯与沃尔夫继续把文学、和声与心理描写压进三五分钟的微型戏剧。",
+      "traits": [
+        "诗与歌",
+        "钢琴伴奏",
+        "诗词插图",
+        "沙龙演唱"
+      ],
+      "artists": [
+        "Franz Schubert",
+        "Robert Schumann",
+        "Hugo Wolf"
+      ],
+      "why": "艺术歌曲把'诗、声、琴'绑成不可拆的整体，证明最私密的小房间也能容纳最复杂的心理戏；它后来直接影响了流行歌曲的叙事唱法与民谣创作。",
+      "track": {
+        "title": "Erlkönig, D. 328",
+        "artist": "Franz Schubert",
+        "year": 1815,
+        "note": "歌德叙事诗《魔王》的谱曲；听钢琴右手疾驰的三连音像奔马，左手低音不断敲门，歌者一人分饰父亲、孩子与魔王三种声线。"
+      },
+      "also": [
+        {
+          "title": "Dichterliebe, Op. 48: Im wunderschönen Monat Mai",
+          "artist": "Robert Schumann",
+          "year": 1840
+        },
+        {
+          "title": "Vier ernste Gesänge, Op. 121: Denn es gehet dem Menschen",
+          "artist": "Johannes Brahms",
+          "year": 1896
+        }
+      ]
+    },
+    {
+      "id": "impressionism",
+      "name": "印象主义",
+      "en": "Impressionism",
+      "branch": "现代与先锋",
+      "branchEn": "Modern & Avant-Garde",
+      "era": "1890s–1910s",
+      "origin": "法国",
+      "bpm": "50–120",
+      "energy": 38,
+      "tagline": "光在水面上碎成和弦，轮廓故意模糊。",
+      "description": "1890 年代的巴黎，德彪西与拉威尔受象征主义诗歌与东方音乐启发，用全音音阶、平行和弦与飘忽的调性取代德奥式的动机展开。他们的音乐像莫奈的画：不画轮廓，只画光线、湿度与瞬间的情绪，弱奏与踏板成了主角。",
+      "traits": [
+        "全音音阶",
+        "平行和弦",
+        "朦胧踏板",
+        "色彩优先"
+      ],
+      "artists": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Erik Satie"
+      ],
+      "why": "印象主义第一次让和声本身成为主角，而不是旋律的仆人；没有它，爵士的扩展和弦、电影配乐的氛围铺底与现代氛围音乐都难以想象。",
+      "track": {
+        "title": "Clair de Lune",
+        "artist": "Claude Debussy",
+        "year": 1905,
+        "note": "标题取自魏尔伦的诗；听开头双音如何像月光一样悬在半空，中段短暂明亮后，又落回极弱的高音区。"
+      },
+      "also": [
+        {
+          "title": "Prélude à l'après-midi d'un faune",
+          "artist": "Claude Debussy",
+          "year": 1894
+        },
+        {
+          "title": "Pavane pour une infante défunte",
+          "artist": "Maurice Ravel",
+          "year": 1899
+        }
+      ]
+    },
+    {
+      "id": "modernism",
+      "name": "现代主义",
+      "en": "Modernism",
+      "branch": "现代与先锋",
+      "branchEn": "Modern & Avant-Garde",
+      "era": "1900s–1950s",
+      "origin": "欧洲与美国",
+      "bpm": "40–200",
+      "energy": 82,
+      "tagline": "把调性炸开，碎片里长出新的耳朵。",
+      "description": "20 世纪前半叶，两次世界大战与录音、无线电的普及震碎了古典惯例。勋伯格放弃调性，斯特拉文斯基把不规则重音砸进舞曲，巴托克从民间与机械里找新材料；1913 年《春之祭》在巴黎首演引爆骚动，从此'难听'也成了一种立场。",
+      "traits": [
+        "无调性",
+        "不规则重音",
+        "复合节奏",
+        "音块与噪音"
+      ],
+      "artists": [
+        "Igor Stravinsky",
+        "Arnold Schoenberg",
+        "Béla Bartók"
+      ],
+      "why": "现代主义把节奏、音色和和声从'好听'的义务里解放出来，证明音乐也可以像科学一样实验；后来所有的先锋与实验音乐都在偿还这笔债。",
+      "track": {
+        "title": "The Rite of Spring: Part I · Introduction",
+        "artist": "Igor Stravinsky",
+        "year": 1913,
+        "note": "第一部分《大地的崇拜》引子；听巴松管在极高音区吹出的立陶宛民谣，像一根绷紧的弦，慢慢引出原始而粗粝的春天。"
+      },
+      "also": [
+        {
+          "title": "Pierrot Lunaire, Op. 21",
+          "artist": "Arnold Schoenberg",
+          "year": 1912
+        },
+        {
+          "title": "String Quartet No. 4, Sz. 91",
+          "artist": "Béla Bartók",
+          "year": 1928
+        }
+      ]
+    },
+    {
+      "id": "minimalism",
+      "name": "极简主义",
+      "en": "Minimalism",
+      "branch": "现代与先锋",
+      "branchEn": "Modern & Avant-Garde",
+      "era": "1960s–1970s",
+      "origin": "美国",
+      "bpm": "60–160",
+      "energy": 60,
+      "tagline": "只用几个音，让它们在时间里慢慢变形。",
+      "description": "1960 年代的纽约下城，拉蒙特·扬、特里·赖利、史蒂夫·赖希与菲利普·格拉斯反叛序列主义的晦涩，用重复音型、缓慢移相与稳定脉冲重建可听的秩序。它更接近瑜伽与钟表，而不是戏剧；在摇滚、电子与电影配乐里都能找到它的回声。",
+      "traits": [
+        "重复音型",
+        "缓慢移相",
+        "稳定脉冲",
+        "过程音乐"
+      ],
+      "artists": [
+        "Steve Reich",
+        "Philip Glass",
+        "Terry Riley"
+      ],
+      "why": "极简主义把'过程'本身当作作品：音乐不再奔向高潮，而是让你在重复中听见细微变化。它让严肃音乐重新被摇滚乐手和舞池听懂。",
+      "track": {
+        "title": "Clapping Music",
+        "artist": "Steve Reich",
+        "year": 1972,
+        "note": "两个人、只靠拍手；一人保持固定节奏，另一人逐次错开一个八分音符，十二次移位后回到起点，听相位如何制造幻觉。"
+      },
+      "also": [
+        {
+          "title": "In C",
+          "artist": "Terry Riley",
+          "year": 1964
+        },
+        {
+          "title": "Einstein on the Beach: Knee Play 1",
+          "artist": "Philip Glass",
+          "year": 1976
+        }
+      ]
+    },
+    {
+      "id": "serialism",
+      "name": "序列主义",
+      "en": "Serialism",
+      "branch": "现代与先锋",
+      "branchEn": "Modern & Avant-Garde",
+      "era": "1920s–1960s",
+      "origin": "维也纳与达姆施塔特",
+      "bpm": "50–160",
+      "energy": 56,
+      "tagline": "把十二个音排成队，一个也不许多说。",
+      "description": "1920 年代，勋伯格与韦伯恩把八度内的十二个半音编成固定顺序，音序未走完前不得重复，无调性由此变成可操作的方法。二战后，布列兹与施托克豪森在达姆施塔特暑期班把序列原则推广到节奏、力度与音色，整体序列成为 1950 年代前卫音乐的共同语言。",
+      "traits": [
+        "十二音技法",
+        "音列",
+        "整体序列",
+        "无调性"
+      ],
+      "artists": [
+        "Arnold Schoenberg",
+        "Anton Webern",
+        "Pierre Boulez"
+      ],
+      "why": "序列主义把作曲变成一场精密的排列实验，彻底切断音乐与调性中心的脐带；它训练出整整一代作曲家的耳朵，也让'音乐可以完全理性设计'成为值得辩论的命题。",
+      "track": {
+        "title": "Suite for Piano, Op. 25: I. Präludium",
+        "artist": "Arnold Schoenberg",
+        "year": 1925,
+        "note": "勋伯格第一部长篇十二音作品的开场；听短短二十多小节里，音列被拆成断句，右手像在点数，左手拒绝给出任何稳定和声。"
+      },
+      "also": [
+        {
+          "title": "Variations for Piano, Op. 27: I. Sehr mäßig",
+          "artist": "Anton Webern",
+          "year": 1936
+        },
+        {
+          "title": "Le marteau sans maître: I. L'Artisanat furieux",
+          "artist": "Pierre Boulez",
+          "year": 1955
+        }
+      ]
+    },
+    {
+      "id": "aleatoric-music",
+      "name": "偶然音乐",
+      "en": "Aleatoric Music",
+      "branch": "现代与先锋",
+      "branchEn": "Modern & Avant-Garde",
+      "era": "1950s–1970s",
+      "origin": "纽约与科隆",
+      "bpm": "40–180",
+      "energy": 44,
+      "tagline": "掷一次骰子，让音乐替你决定下一步。",
+      "description": "1950 年代，约翰·凯奇用《易经》掷币决定《变化的音乐》的音高与时长，把偶然写成乐谱；布列兹与施托克豪森也允许演奏者在给定材料里自由选路。它反对整体序列的过度控制，认为作曲家可以放手，让演奏者、观众甚至天气共同完成作品，音乐因此变成一次性的事件。",
+      "traits": [
+        "机遇操作",
+        "开放曲式",
+        "图式记谱",
+        "即兴参与"
+      ],
+      "artists": [
+        "John Cage",
+        "Karlheinz Stockhausen",
+        "Morton Feldman"
+      ],
+      "why": "偶然音乐把'作者唯一说了算'的信念撬开一条缝，让演奏现场重新拥有不确定性和游戏感；今天的实验音乐、声音艺术和互动装置仍在沿用它的思路。",
+      "track": {
+        "title": "Music of Changes: Book I",
+        "artist": "John Cage",
+        "year": 1951,
+        "note": "凯奇用《易经》硬币决定音高、时值与力度；听钢琴单个音符与静默彼此试探，没有旋律可抓，每一秒都是掷骰子后不可复现的结果。"
+      },
+      "also": [
+        {
+          "title": "Klavierstück XI",
+          "artist": "Karlheinz Stockhausen",
+          "year": 1956
+        },
+        {
+          "title": "The King of Denmark",
+          "artist": "Morton Feldman",
+          "year": 1964
+        }
+      ]
+    },
+    {
+      "id": "spectralism",
+      "name": "频谱主义",
+      "en": "Spectralism",
+      "branch": "现代与先锋",
+      "branchEn": "Modern & Avant-Garde",
+      "era": "1970s–至今",
+      "origin": "法国巴黎",
+      "bpm": "40–140",
+      "energy": 50,
+      "tagline": "用计算机拆开一个音，再从里面造出乐队。",
+      "description": "1970 年代，巴黎的 IRCAM 声学研究所里，格里塞、缪拉耶与杜福尔用计算机分析钟声、铜管与人声的泛音列，再把频谱数据反过来写成乐谱。乐队不再按旋律与和弦思考，而是把一个音的明暗、粗糙与拍频慢慢拉开；它被称为'后序列主义'，却让和声重新回到耳朵的中心。",
+      "traits": [
+        "泛音分析",
+        "音色和声",
+        "拍频",
+        "微分音滑移"
+      ],
+      "artists": [
+        "Gérard Grisey",
+        "Tristan Murail",
+        "Kaija Saariaho"
+      ],
+      "why": "频谱主义把声学实验室的发现翻译成乐队写法，让和声从'音的堆叠'变成'声音内部的展开'；它教会作曲家倾听音色本身，也影响了当代电影配乐。",
+      "track": {
+        "title": "Les espaces acoustiques: Partiels",
+        "artist": "Gérard Grisey",
+        "year": 1975,
+        "note": "为十八件乐器而作；开头从长号低音 E 的频谱取样，弦乐与木管逐层叠加泛音，听粗粝的低音如何慢慢变成透明的合奏。"
+      },
+      "also": [
+        {
+          "title": "Gondwana",
+          "artist": "Tristan Murail",
+          "year": 1980
+        },
+        {
+          "title": "Lichtbogen",
+          "artist": "Kaija Saariaho",
+          "year": 1986
+        }
+      ]
+    },
+    {
+      "id": "film-score",
+      "name": "电影配乐",
+      "en": "Film Score",
+      "branch": "当代与银幕",
+      "branchEn": "Contemporary & Screen",
+      "era": "1930s–至今",
+      "origin": "好莱坞与全球",
+      "bpm": "50–180",
+      "energy": 64,
+      "tagline": "黑暗中，是它在替你决定何时屏住呼吸。",
+      "description": "1930 年代有声片成熟，好莱坞把欧洲流亡作曲家的交响技法收编成工业：科恩戈尔德、赫尔曼用主导动机给银幕角色配音。从黄金时代的大乐队到莫里康内的口哨与电吉他，电影配乐既是古典传统的延续，也是最赚钱的当代管弦乐现场。",
+      "traits": [
+        "主导动机",
+        "画面同步",
+        "情绪铺底",
+        "主题变奏"
+      ],
+      "artists": [
+        "Ennio Morricone",
+        "John Williams",
+        "Bernard Herrmann"
+      ],
+      "why": "电影配乐让交响乐团在唱片工业里活了下来，也教会大众用耳朵读故事；今天大多数人第一次听到完整管弦乐，都是在电影院里。",
+      "track": {
+        "title": "The Ecstasy of Gold",
+        "artist": "Ennio Morricone",
+        "year": 1966,
+        "note": "《黄金三镖客》盗墓场景；听女高音无词吟唱如何随口哨与电吉他层层攀升，弦乐推进像马蹄越跑越急，直到骤然收束。"
+      },
+      "also": [
+        {
+          "title": "Vertigo: Prelude and Rooftop",
+          "artist": "Bernard Herrmann",
+          "year": 1958
+        },
+        {
+          "title": "Star Wars: Main Title",
+          "artist": "John Williams",
+          "year": 1977
+        }
+      ]
+    },
+    {
+      "id": "video-game-music",
+      "name": "游戏配乐",
+      "en": "Video Game Music",
+      "branch": "当代与银幕",
+      "branchEn": "Contemporary & Screen",
+      "era": "1980s–至今",
+      "origin": "日本与欧美",
+      "bpm": "60–180",
+      "energy": 76,
+      "tagline": "这一关的 boss，靠一段旋律让你记住。",
+      "description": "1980 年代，红白机只有几个单声道芯片音源，作曲家却用有限的方波写出可循环一下午的旋律。随着 CD 与采样普及，植松伸夫、近藤浩治与光田康典把管弦乐、凯尔特民谣与电子节拍装进游戏；今天 3A 大作动辄动用百人乐团，游戏配乐已是管弦乐最大的舞台之一。",
+      "traits": [
+        "芯片音源",
+        "循环结构",
+        "互动分层",
+        "主题角色曲"
+      ],
+      "artists": [
+        "Nobuo Uematsu",
+        "Koji Kondo",
+        "Yasunori Mitsuda"
+      ],
+      "why": "游戏配乐取消了'坐着听完'的前提，让音乐在探索与战斗间循环变形；它培养了对管弦乐与电子音色毫无偏见的新听众，也让作曲家成为玩家青春记忆的一部分。",
+      "track": {
+        "title": "Final Fantasy VII: One-Winged Angel",
+        "artist": "Nobuo Uematsu",
+        "year": 1997,
+        "note": "萨菲罗斯主题；听男声合唱用拉丁文念出'Sephiroth'，管风琴与定音鼓压阵，电吉他和鼓机又在和弦里插入摇滚的锋利。"
+      },
+      "also": [
+        {
+          "title": "Super Mario Bros.: Ground Theme",
+          "artist": "Koji Kondo",
+          "year": 1985
+        },
+        {
+          "title": "Final Fantasy X: To Zanarkand",
+          "artist": "Nobuo Uematsu",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "musical-theatre",
+      "name": "音乐剧",
+      "en": "Musical Theatre",
+      "branch": "当代与银幕",
+      "branchEn": "Contemporary & Screen",
+      "era": "1920s–至今",
+      "origin": "纽约百老汇与伦敦西区",
+      "bpm": "60–170",
+      "energy": 68,
+      "tagline": "对白说不出口的，就交给一整首歌来唱。",
+      "description": "从 1920 年代百老汇的歌舞喜剧，到 1950 年代《西区故事》把爵士、拉丁与芭蕾编进剧情，音乐剧逐渐学会用歌曲推动叙事。桑德海姆拆掉大团圆，韦伯与勋伯格用流行旋律和摇滚配器扩张观众；它夹在古典、爵士与流行之间，是 20 世纪最擅长讲大众故事的音乐形式。",
+      "traits": [
+        "叙事歌曲",
+        "舞台调度",
+        "群唱与重唱",
+        "流行配器"
+      ],
+      "artists": [
+        "Stephen Sondheim",
+        "Andrew Lloyd Webber",
+        "Leonard Bernstein"
+      ],
+      "why": "音乐剧把古典的声乐训练、爵士的节奏与流行歌曲的传播力焊在一起，让剧场成了流行金曲的孵化器；《西区故事》与《歌剧魅影》的旋律至今仍在全球巡演。",
+      "track": {
+        "title": "West Side Story: America",
+        "artist": "Leonard Bernstein",
+        "year": 1957,
+        "note": "《西区故事》的拉丁节奏段落；听女孩与男孩用交错的重音互相顶嘴，拍手与舞步踩在复合拍上，把移民身份争论唱成一团火。"
+      },
+      "also": [
+        {
+          "title": "The Phantom of the Opera: The Music of the Night",
+          "artist": "Andrew Lloyd Webber",
+          "year": 1986
+        },
+        {
+          "title": "Sweeney Todd: Epiphany",
+          "artist": "Stephen Sondheim",
+          "year": 1979
+        }
+      ]
+    },
+    {
+      "id": "post-minimalism",
+      "name": "后极简主义",
+      "en": "Post-Minimalism",
+      "branch": "当代与银幕",
+      "branchEn": "Contemporary & Screen",
+      "era": "1970s–1990s",
+      "origin": "美国纽约",
+      "bpm": "60–170",
+      "energy": 62,
+      "tagline": "重复还在继续，但心跳与和声回来了。",
+      "description": "1970 年代后期，赖希、格拉斯与约翰·亚当斯不再满足于纯粹的过程音乐：他们保留极简主义的重复脉冲，却把和声进行、旋律长句与情感高潮重新请回作品。亚当斯的《快机器上的短途旅行》与格拉斯的歌剧《海滩上的爱因斯坦》让这种语言走进音乐厅，也流入电影配乐与摇滚编曲。",
+      "traits": [
+        "重复脉冲",
+        "调性和声",
+        "长旋律弧线",
+        "管弦乐化"
+      ],
+      "artists": [
+        "John Adams",
+        "Steve Reich",
+        "Philip Glass"
+      ],
+      "why": "后极简主义把极简的节奏发动机装进交响乐队与歌剧院，证明重复不等于单调；它是当代'新古典'与电影配乐里大段渐强弦乐的直接源头。",
+      "track": {
+        "title": "Short Ride in a Fast Machine",
+        "artist": "John Adams",
+        "year": 1986,
+        "note": "题献给'坐进朋友的法拉利'的体验；听木管不停吹奏的十六分音符像引擎，铜管与打击乐不断插入，全曲四分钟只踩油门不刹车。"
+      },
+      "also": [
+        {
+          "title": "City Life: I. Check It Out",
+          "artist": "Steve Reich",
+          "year": 1995
+        },
+        {
+          "title": "Glassworks: Opening",
+          "artist": "Philip Glass",
+          "year": 1982
+        }
+      ]
+    },
+    {
+      "id": "new-classical",
+      "name": "新古典",
+      "en": "New Classical",
+      "branch": "当代与银幕",
+      "branchEn": "Contemporary & Screen",
+      "era": "2000s–至今",
+      "origin": "冰岛与欧洲",
+      "bpm": "50–120",
+      "energy": 38,
+      "tagline": "钢琴、弦乐与一点电子雾气，安静地流行起来。",
+      "description": "2000 年代，流媒体让拒绝'当代古典'标签的作曲家和制作人走红：奥拉维尔德与艾奥迪用钢琴短曲直接发行专辑，尼尔斯·弗拉姆与 Hildur Guðnadóttir 把弦乐、电子脉冲与极简重复揉成氛围。它不追求先锋突破，而是把调性、旋律与音色重新交给普通听众。",
+      "traits": [
+        "钢琴短曲",
+        "氛围弦乐",
+        "电子叠层",
+        "旋律优先"
+      ],
+      "artists": [
+        "Ólafur Arnalds",
+        "Ludovico Einaudi",
+        "Nils Frahm"
+      ],
+      "why": "新古典让严肃器乐绕过音乐厅与唱片公司，直接在播放列表和电影里找到听众；它证明温柔、简单的旋律在噪音过剩的时代仍然有巨大的市场。",
+      "track": {
+        "title": "Saman",
+        "artist": "Ólafur Arnalds",
+        "year": 2018,
+        "note": "《re:member》中的安静曲目，标题意为'在一起'；听近距拾音的立式钢琴轻敲同一动机，低音与高音彼此靠拢。"
+      },
+      "also": [
+        {
+          "title": "Nuvole Bianche",
+          "artist": "Ludovico Einaudi",
+          "year": 2004
+        },
+        {
+          "title": "Says",
+          "artist": "Nils Frahm",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "trailer-music",
+      "name": "预告片音乐",
+      "en": "Trailer Music",
+      "branch": "当代与银幕",
+      "branchEn": "Contemporary & Screen",
+      "era": "1990s–至今",
+      "origin": "洛杉矶",
+      "bpm": "70–180",
+      "energy": 92,
+      "tagline": "两分钟里，把世界末日预告给你看。",
+      "description": "1990 年代，好莱坞发现预告片的印象一半来自声音：低频轰鸣、上升音效与合唱堆叠能让两分钟剪辑变成史诗。Remote Control 等公司把布拉姆式铜管、合成器脉动与女声圣咏做成流水线，汉斯·季默与 Two Steps From Hell 把它带进音乐厅。",
+      "traits": [
+        "低频轰鸣",
+        "上升音效",
+        "史诗合唱",
+        "三段式爆发"
+      ],
+      "artists": [
+        "Hans Zimmer",
+        "Two Steps From Hell",
+        "Thomas Bergersen"
+      ],
+      "why": "预告片音乐把古典管弦、电子音效与工业制作压成一种高度功能化的声音语言，它是当代大众最容易接触到的'史诗交响'，也重塑了游戏、广告与体育转播的听觉习惯。",
+      "track": {
+        "title": "Heart of Courage",
+        "artist": "Two Steps From Hell",
+        "year": 2010,
+        "note": "最著名的预告片配乐之一；听开头的合成器脉冲与空灵女声逐层加码，合唱与铜管在中段同时砸下，像镜头切进最后一行片名。"
+      },
+      "also": [
+        {
+          "title": "Protectors of the Earth",
+          "artist": "Two Steps From Hell",
+          "year": 2010
+        },
+        {
+          "title": "Dream Is Collapsing",
+          "artist": "Hans Zimmer",
+          "year": 2010
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "清唱剧",
+      "en": "Oratorio",
+      "desc": "亨德尔与海顿把宗教剧写成音乐会规模的合唱史诗，没有布景与戏服，全靠独唱、合唱与乐队讲述《圣经》故事；《弥赛亚》让'哈利路亚'成为全场起立的仪式。",
+      "track": "Joseph Haydn — Die Schöpfung (The Creation), Hob. XXI:2 (1798)"
+    },
+    {
+      "name": "新古典主义",
+      "en": "Neoclassicism",
+      "desc": "1920 年代斯特拉文斯基、普罗科菲耶夫与欣德米特回到巴赫与古典形式，却用错位节奏与现代和声重新打磨，是先锋与传统之间的一次冷静回摆。",
+      "track": "Igor Stravinsky — Pulcinella Suite: I. Sinfonia (1920)"
+    },
+    {
+      "name": "微分音音乐",
+      "en": "Microtonal Music",
+      "desc": "把八度切成四分之一音甚至更细的音阶：从哈巴的微分音歌剧到帕奇自制的四十三音乐器，它挑战钢琴键盘的垄断，也扩展了人类对音准的想象。",
+      "track": "György Ligeti — Ramifications (1969)"
+    },
+    {
+      "name": "具体音乐",
+      "en": "Musique Concrète",
+      "desc": "1948 年皮埃尔·舍费尔在巴黎用火车、锅盖与人声的录音拼出《铁路练习曲》，作曲家第一次不写音符，而是直接剪辑声音本身。",
+      "track": "Pierre Schaeffer & Pierre Henry — Symphonie pour un homme seul (1950)"
+    },
+    {
+      "name": "新复杂主义",
+      "en": "New Complexity",
+      "desc": "1970 年代起，芬尼豪、芬尼西与迪伦把乐谱写成密集的线条与嵌套节奏，演奏者要在几秒内处理成串的三十二分音符，是先锋音乐最难啃的一支。",
+      "track": "Brian Ferneyhough — String Quartet No. 2 (1980)"
+    },
+    {
+      "name": "交响曲",
+      "en": "Symphony",
+      "desc": "从海顿定型的四乐章框架，到贝多芬、勃拉姆斯与马勒把它扩成近百人的时间建筑，交响曲一直是作曲家证明自己最大野心的体裁。",
+      "track": "Ludwig van Beethoven — Symphony No. 9 in D Minor, Op. 125: IV. Finale (1824)"
+    },
+    {
+      "name": "协奏曲",
+      "en": "Concerto",
+      "desc": "一件独奏乐器与整支乐队既合作又对抗：从巴赫的键盘协奏曲到拉赫玛尼诺夫、柴可夫斯基的钢琴协奏曲，协奏曲是炫技与抒情的竞技场。",
+      "track": "Sergei Rachmaninoff — Piano Concerto No. 2 in C Minor, Op. 18: I. Moderato (1901)"
+    },
+    {
+      "name": "芭蕾音乐",
+      "en": "Ballet Music",
+      "desc": "从柴可夫斯基的三大芭蕾到斯特拉文斯基与普罗科菲耶夫，芭蕾音乐让舞步、舞台与管弦乐一起呼吸，也常被改写成音乐会组曲。",
+      "track": "Pyotr Ilyich Tchaikovsky — Swan Lake, Op. 20: Act II, No. 10 Scène (1877)"
+    }
+  ]
+}

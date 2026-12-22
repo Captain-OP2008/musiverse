@@ -1,0 +1,299 @@
+{
+  "eras": [
+    {
+      "id": "digital",
+      "summary": "音乐被翻译成0和1，唱片工业的旧秩序随之松动。CD把专辑拉长到七十多分钟，采样器与一纸判决逼嘻哈制作人从随手剪走向逐秒清算版权；Napster把MP3撒进互联网，笔记本电脑又把录音棚缩进卧室。徐太志、H.O.T.与周杰伦改写亚洲流行语法，初音未来让虚拟歌声拥有真实歌迷；《Nevermind》与Korn把另类摇滚和新金属推上主流，Trance、Jungle、Dubstep在各自城市点亮舞池。听歌与做歌的门槛同时塌陷，自由与混乱一起到来。"
+    },
+    {
+      "id": "algorithm",
+      "summary": "算法与短视频接管了耳朵。Spotify的个性化歌单取代电台主播，YouTube与TikTok把一首歌的命运压进十五秒副歌；K-Pop、雷鬼顿、Afrobeats与拉丁流行沿屏幕越过语言边界，BTS与Bad Bunny把韩语和西语送上全球榜首。从AI翻唱到Suno、Udio一键成曲，机器开始写歌也模仿声带，“声音属于谁”成了新战场。曲库无限大，注意力成了稀缺货币，作者、版权与聆听的关系被重新谈判。"
+    }
+  ],
+  "events": [
+    {
+      "year": 1991,
+      "era": "digital",
+      "title": "CD接管唱片店",
+      "families": [
+        "pop",
+        "classical"
+      ],
+      "text": "1991年前后，CD凭借无噪声音质、随机跳曲，以及Discman随身听与汽车音响的热潮成为唱片店主角，古典乐迷最先拥抱这种没有爆豆声的介质，黑胶与卡带节节退场。索尼、飞利浦等大厂把古典目录整批重制，歌剧与交响曲不必再翻面中断，长篇协奏曲和整套歌剧终于能一口气听完；流行专辑则被塞满七十多分钟，附赠曲、隐藏轨与再版套盒成了促销惯例。黑胶压片厂接连熄火，嘻哈与浩室的DJ只能守着二手唱片淘采样，封面缩成塑料盒里的小册子，唱片店把整面墙让给CD。音乐被装进纯数字母版，为日后的MP3、流媒体与“专辑该多长”的新标准铺路。"
+    },
+    {
+      "year": 1991,
+      "era": "digital",
+      "title": "一纸判决改写采样规则",
+      "families": [
+        "hiphop",
+        "soul"
+      ],
+      "text": "1991年12月，奥沙利文的版权方状告Biz Markie，指其专辑《I Need a Haircut》里的《Alone Again》未经许可采样了《Alone Again (Naturally)》。法官以“你不可偷盗”判唱片公司侵权，专辑被召回重压，整座嘻哈圈为之一震。此后制作人须逐秒清算版权，大段采样的成本陡增，有人转向重录或请乐手复奏，有人把灵魂乐切片切得更细，催生黄金时代与Boom Bap更精巧的手艺，也把灵魂乐采样推向嘻哈灵魂与新灵魂乐。采样从“随手剪”变成“先签字再进棚”。"
+    },
+    {
+      "year": 1991,
+      "era": "digital",
+      "title": "《Nevermind》把另类摇滚推上主流",
+      "families": [
+        "rock",
+        "pop"
+      ],
+      "text": "1991年9月24日，Nirvana 发行《Nevermind》，制作人布奇·维格把柯本粗糙的吉他、压抑的低唱与突然爆裂的副歌收进干净录音里；《Smells Like Teen Spirit》的MV在MTV反复播放，把西雅图的阴雨带进全美客厅。1992年初，专辑挤下迈克尔·杰克逊的《Dangerous》登顶公告牌，垃圾摇滚一夜成为主流，长发金属的浮华妆容迅速过时。大厂牌争相签下西雅图乐队，另类摇滚、自赏与后垃圾摇滚由此进入主流视野，也证明地下乐队的失真可以卖出千万张；法兰绒衬衫、破洞牛仔裤与“无所谓”的姿态成了世代制服。"
+    },
+    {
+      "year": 1992,
+      "era": "digital",
+      "title": "徐太志与孩子们改写韩国乐坛",
+      "families": [
+        "eastasia",
+        "hiphop",
+        "pop"
+      ],
+      "text": "1992年，徐太志与孩子们在MBC的选秀节目唱出《난 알아요（我知道）》，把说唱、摇滚吉他、Techno采样与韩语歌词装进同一首歌，打破了抒情歌与演歌对韩国舞台的统治。成员李朱诺、梁铉锡与他一道染发、跳街舞，用街头造型冲撞整齐划一的电视审美；次年《何如歌》把国乐与嘻哈拼在一起，1994年的《교실 이데아》更把矛头指向应试教育，徐太志被媒体称为“文化大总统”。他们让韩国青少年第一次拥有自己的叛逆声音，也预演了K-Pop的舞曲、说唱与视觉包装；组合1996年解散后，徐太志转向个人实验摇滚，梁铉锡创办YG娱乐，为H.O.T.等偶像与K-Hip-Hop铺路。"
+    },
+    {
+      "year": 1993,
+      "era": "digital",
+      "title": "Trance 从法兰克福舞池成形",
+      "families": [
+        "electronic"
+      ],
+      "text": "1990年代初，法兰克福的Eye Q、Harthouse等厂牌把Techno的机械鼓点、旋律化合成器琶音与不断上扬的breakdown拼在一起，Sven Väth、Dance 2 Trance、Jam & Spoon与Hardfloor等人先后试出雏形。1993年前后Trance成形，速度更快、情绪更亮，1995年Robert Miles的《Children》把它送进全欧电台。此后振奋出神、人声出神与欧陆出神把这套“蓄力—爆发”的公式带上万人音乐节，前卫出神与科技出神各自分化，出神成为九十年代欧洲锐舞最主流的语言。"
+    },
+    {
+      "year": 1994,
+      "era": "digital",
+      "title": "Jungle 与 Drum & Bass 在伦敦裂变",
+      "families": [
+        "electronic"
+      ],
+      "text": "1992到1994年，伦敦的碎拍场景加速裂变：制作人从硬核碎拍出发，把牙买加舞厅的ragga人声、嘻哈采样与深潜低音叠上160至170 BPM的断拍，Amen break被切成刀子般的切分。1994年前后Jungle在伦敦仓库与海盗电台成形，Shy FX、General Levy等音乐人与Metalheadz、Good Looking等厂牌让它自成一派；Goldie的《Timeless》把这种音乐推入专辑时代，Drum & Bass成为总称。此后液态放克、科技步、神经放克与跳跃鼓打贝斯分头生长，Roni Size/Reprazent在1997年拿下水星奖，英国低音音乐自此深远影响了Dubstep、Grime与后世电子舞曲。"
+    },
+    {
+      "year": 1994,
+      "era": "digital",
+      "title": "魔岩三杰与唐朝登上红磡",
+      "families": [
+        "eastasia",
+        "rock"
+      ],
+      "text": "1994年12月17日，魔岩文化制作人张培仁把窦唯、张楚、何勇与唐朝乐队请上香港红磡体育馆的舞台，举行“摇滚中国乐势力”演唱会。唐朝的重金属、窦唯梦呓般的后朋克、张楚的民谣摇滚与何勇的朋克嘶吼轮番上阵，窦唯的《黑梦》、张楚的《孤独的人是可耻的》、何勇的《垃圾场》与唐朝的《梦回唐朝》在长发、失控的互动里引爆全场，何勇穿着海魂衫向台下喊话，“魔岩三杰”之名随录像传开。满场香港观众第一次成规模看见内地摇滚，演出经由录像与盗版磁带传回内地，成为华语摇滚的成人礼，也让另类摇滚、硬摇滚与后来的独立乐队有了共同的参照。"
+    },
+    {
+      "year": 1994,
+      "era": "digital",
+      "title": "Korn 首专开启新金属",
+      "families": [
+        "metal",
+        "rock"
+      ],
+      "text": "1994年7月，加州贝克斯菲尔德的Korn发行同名首专，制作人罗斯·罗宾逊把乔纳森·戴维斯哽咽、念白式的唱腔推到最前，吉他手Munky与Head用降调的七弦琴与闷音riff搭上Fieldy的拍击贝斯和嘻哈鼓点。戴维斯写家庭暴力、校园霸凌与自我厌恶，阴郁得像少年卧室里的日记。专辑卖出百万张，新金属由此诞生；罗斯·罗宾逊接着制作了Limp Bizkit与Slipknot，Deftones与Linkin Park也把这种阴郁与律动推上主流，金属从此第一次大规模接上嘻哈的鼓点与演绎方式。"
+    },
+    {
+      "year": 1996,
+      "era": "digital",
+      "title": "H.O.T. 出道与第一代偶像",
+      "families": [
+        "eastasia",
+        "pop",
+        "hiphop"
+      ],
+      "text": "1996年，李秀满的SM娱乐推出五人男团H.O.T.，首专《We Hate All Kinds of Violence》的主打《전사의 후예（战士的后裔）》用说唱、硬朗舞曲与少年愤怒批判校园暴力，专辑里的《Candy》又把他们变成万人追捧的甜心偶像。水晶男孩、S.E.S.与神话接连登场，选拔、长期训练、统一造型、编舞与应援色由此成为“偶像”的标准配置。H.O.T.让K-Pop第一次拥有完整的青训流水线，也为后来的K-Hip-Hop、青少年流行与全球偶像工业立下模板；2001年组合解散后，成员各自转向摇滚、solo与综艺，那套模板却被SM、YG与JYP一路沿用。"
+    },
+    {
+      "year": 1999,
+      "era": "digital",
+      "title": "Napster掀起免费下载",
+      "families": [
+        "pop",
+        "rock",
+        "hiphop"
+      ],
+      "text": "1999年6月，美国大学生肖恩·范宁写出Napster，把MP3文件共享变成人人可进的免费唱片库；它的目录靠用户电脑互传，巅峰时聚起数千万用户。1999年底美国唱片业协会起诉，2000年Metallica与德瑞博士更因未授权传播与泄露新歌先后起诉，唱片业关门打官司，2001年法院令其关闭服务器，公司随后破产。诉讼没能阻止“听歌不买唱片”的一代，反而催生iTunes单曲下载与iPod，也逼出后来流媒体的订阅模式；专辑捆绑销售开始松动，单曲与歌单时代由此发端，Kazaa、Gnutella等后续网络继续蔓延，唱片业不得不重新学习与互联网共处。"
+    },
+    {
+      "year": 2000,
+      "era": "digital",
+      "title": "周杰伦发行《Jay》",
+      "families": [
+        "eastasia",
+        "pop",
+        "hiphop"
+      ],
+      "text": "2000年11月，周杰伦发行首张专辑《Jay》，把R&B、说唱、古典钢琴与怪诞的咬字塞进同一张唱片：《可爱女人》《星晴》的情歌可以含糊不清，《娘子》《斗牛》让中文押韵在转音里打结，R&B与说唱第一次成了华语流行的主角之一。此前他在吴宗宪的阿尔发音乐写歌多年，被当作“口齿不清”的怪人；专辑由他亲手制作并包办全部作曲，钢琴、和声与说唱叠成一种前所未有的声响。罗大佑之后，华语流行又一次换了语法；隔年《范特西》进一步把说唱、R&B与东方元素推向全亚洲，为后来的华语R&B、国风与流行说唱开出主路。"
+    },
+    {
+      "year": 2004,
+      "era": "digital",
+      "title": "卧室制作人的时代",
+      "families": [
+        "electronic",
+        "rock",
+        "pop"
+      ],
+      "text": "2004年，苹果把GarageBand免费装进每台Mac，预置的软件音色与循环乐段让不会乐器的人也能用鼠标点出鼓与和弦，人声在衣柜里录，多轨录音、采样与混音第一次真正缩进卧室书桌；Ableton Live、FL Studio与便宜的USB声卡也在同期下沉。当进棚按小时计费仍是常态，MySpace与音乐博客提供了绕过唱片公司的出口，Danger Mouse在卧室剪出的《The Grey Album》传遍网络，卧室流行与独立电子开始登上公告牌。一个人就能完成写歌、编曲、录音与发行，唱片公司不再是唯一入口，卧室制作人成了流行、摇滚与电子共同的新面孔。"
+    },
+    {
+      "year": 2004,
+      "era": "digital",
+      "title": "Kanye West 用灵魂采样改写嘻哈",
+      "families": [
+        "hiphop",
+        "soul"
+      ],
+      "text": "2004年，Kanye West 发行《The College Dropout》：他用加速的灵魂乐与福音高音采样、笨拙却真诚的自嘲，写消费主义、信仰、校园与自我怀疑。此前他因不够“街头”被多家厂牌拒绝，只能为Jay-Z等做制作人；车祸后他绑着钢丝录下《Through the Wire》，《Jesus Walks》把福音合唱带进电台，《All Falls Down》则把消费焦虑写成自嘲。专辑拿下格莱美最佳说唱专辑，把“有灵魂的采样”与私人自白变成主流配方，证明嘻哈可以既畅销又不装狠，并为意识说唱、福音说唱与灵魂采样的复兴、情绪说唱打开门路。"
+    },
+    {
+      "year": 2005,
+      "era": "digital",
+      "title": "Dubstep 在伦敦南部成形",
+      "families": [
+        "electronic"
+      ],
+      "text": "2005年前后，伦敦南部克罗伊登与布里克斯顿的派对里，Skream、Benga、Digital Mystikz与Loefah等人把UK Garage与Grime的碎拍放慢，抽掉人声，让约140 BPM的半速鼓点与sub-bass像地震一样滚过舞池。Rinse FM的海盗电波、DMZ派对与Dub回响，让Dubstep成形；2006年Mary Anne Hobbs在BBC Radio 1的《Dubstep Warz》把它推给全国。数年后Brostep、Future Garage与Riddim从它分叉，英国低音音乐借此传遍欧美。"
+    },
+    {
+      "year": 2007,
+      "era": "digital",
+      "title": "初音未来诞生",
+      "families": [
+        "eastasia",
+        "electronic",
+        "pop"
+      ],
+      "text": "2007年8月31日，Crypton Future Media 发售基于Yamaha Vocaloid 2引擎的声库“初音未来”，声线取自声优藤田咲，形象是葱绿双马尾的虚拟少女。社长伊藤博之把原本面向专业音乐人的合成歌声包装成可同人二创的角色，网友在Niconico上投稿，让她的声音唱进上万首歌，《メルト》《World is Mine》等“ボカロ曲”捧红了一代词曲作者，唱见与二创文化随之兴起。歌手第一次可以不需要肉身，也不必等待唱片公司；虚拟歌手、同人音乐、音游音乐与虚拟偶像的产业链由此长成，后来还反过来启发了AI虚拟歌手。"
+    },
+    {
+      "year": 2007,
+      "era": "digital",
+      "title": "Synthwave 把八十年代重新点亮",
+      "families": [
+        "electronic",
+        "pop"
+      ],
+      "text": "2007年前后，Kavinsky、College、Danger等法国制作人在MySpace与博客上发布用模拟合成器、复古鼓机和失真贝斯做成的舞曲，声景来自1980年代的科幻片、电子游戏与《银翼杀手》的霓虹夜色。他们不追新，反而把Vangelis、John Carpenter与Giorgio Moroder的旋律重新擦亮。2011年《Drive》原声把Kavinsky的《Nightcall》带进主流，Synthwave随即分化出Darksynth与Outrun，并与Chillwave、Vaporwave共享同一片复古声景，持续喂养今天的复古合成器流行。"
+    },
+    {
+      "year": 2012,
+      "era": "algorithm",
+      "title": "《江南Style》席卷全球",
+      "families": [
+        "eastasia",
+        "pop"
+      ],
+      "text": "2012年7月，鸟叔（PSY）在YG娱乐旗下发行《江南Style》，用夸张的骑马舞和反讽的歌词嘲弄首尔江南区的暴发户生活；MV在YouTube被全球网友模仿翻跳，年底成为首支播放量破十亿的视频，逼得YouTube升级计数器。它登上公告牌单曲榜亚军，并在全美音乐奖与MC Hammer同台，把K-Pop第一次推成真正的全球话题；从综艺节目到体育场，各地都有人跟着副歌跳起骑马舞。从徐太志时代积累的韩国舞曲与说唱工业，借一段谁都能模仿的舞步越过语言门槛，也让后来BTS的屏幕战略与TikTok挑战提前看到了路径。"
+    },
+    {
+      "year": 2012,
+      "era": "algorithm",
+      "title": "Amapiano 从南非镇区升起",
+      "families": [
+        "electronic",
+        "soul"
+      ],
+      "text": "2012年前后，南非豪登省比勒陀利亚与约翰内斯堡镇区的制作人把慢速House、Kwaito人声与爵士和弦拼在一起，加上低沉的Log Drum、钢琴切句与竹笛，做出Amapiano。这套外号“钢琴”的声音先在酒馆与街头派对流传，DJ Maphorisa、Kabza De Small、DJ Stokie等人用合辑与电台把它带出镇区，2010年代末又随Kabza的专辑与TikTok舞蹈视频冲向海外。约110 BPM的松弛律动、灵魂乐温度与祖鲁语、英语混唱的歌词，让它成为南非对全球舞曲最响亮的一次输出，也为2020年代的Afrobeats与流行乐提供新配方。"
+    },
+    {
+      "year": 2015,
+      "era": "algorithm",
+      "title": "算法开始为你选歌",
+      "families": [
+        "pop",
+        "electronic"
+      ],
+      "text": "2015年，Spotify正式上线Discover Weekly：算法根据你的收听记录与相似听众的口味，每周一清晨推来三十首歌。它把“电台主播替你选歌”换成“协作过滤替你猜口味”，让算法歌单第一次拥有电台般的听众规模；同年Apple Music与Tidal相继入局，流媒体竞争把推荐系统推到产品核心。唱片公司开始研究算法偏好，前奏缩短、副歌提前、曲目被放进更多歌单成为新功课。此后Release Radar、Daily Mix等按艺人与场景定制，Spotify Wrapped把收听记录变成可分享的年度事件；算法歌单取代电台成为新入口，也为后来TikTok的分发逻辑与“为推荐而写”的流行、电音作品埋下伏笔。"
+    },
+    {
+      "year": 2015,
+      "era": "algorithm",
+      "title": "Kendrick Lamar 把爵士带回嘻哈",
+      "families": [
+        "hiphop",
+        "jazz",
+        "soul"
+      ],
+      "text": "2015年3月，Kendrick Lamar 发行《To Pimp a Butterfly》，把自由爵士、放克、新灵魂乐与口白缝进一首关于种族、名望与自爱的长诗。萨克斯手Kamasi Washington、贝斯手Thundercat与制作人Terrace Martin等爵士乐手走进录音室，《Alright》的呼喊成为“黑人的命也是命”抗议现场的战歌。专辑随后拿下格莱美最佳说唱专辑等奖项，让爵士乐手重新出现在嘻哈主角位置，直接带回之后数年的爵士嘻哈与爵士复兴，也证明说唱可以同时是政治宣言、文学与复杂的乐队音乐。"
+    },
+    {
+      "year": 2016,
+      "era": "algorithm",
+      "title": "Afrobeats走向世界",
+      "families": [
+        "pop",
+        "soul"
+      ],
+      "text": "2016年，尼日利亚歌手Wizkid与Drake合作的《One Dance》在公告牌单曲榜连冠十周，全球串流与电台同时听见拉各斯的弹跳节奏；Afrobeats一词由此进入主流词典。它不同于Fela Kuti的Afrobeat，把Afropop、舞厅雷鬼与电子节拍揉成轻快的舞曲，Burna Boy、Davido、Mr Eazi与Tekno随后把拉各斯的声音带向欧美音乐节与榜单。Wizkid的联名也让国际厂牌开始布局非洲，为2020年代Afrobeats、Amapiano与Afro House的全球化打开入口。"
+    },
+    {
+      "year": 2017,
+      "era": "algorithm",
+      "title": "雷鬼顿攻陷公告牌",
+      "families": [
+        "latin",
+        "pop"
+      ],
+      "text": "2017年1月，波多黎各歌手Luis Fonsi与Daddy Yankee发行《Despacito》，Erika Ender参与谱写，把雷鬼顿的Dem Bow节奏与拉丁流行旋律拧成一首黏人的夏日情歌；四月Justin Bieber加入混音版，让它在英语电台全面开花。单曲连霸公告牌十六周、入围格莱美年度制作，MV成为YouTube首支破三十亿播放的视频，西语歌上次登顶还是1996年。它把雷鬼顿从波多黎各与巴拿马的街头推进全球主流，为J Balvin、Ozuna与Bad Bunny铺路，也宣告拉丁流行与拉丁陷阱的时代到来。"
+    },
+    {
+      "year": 2019,
+      "era": "algorithm",
+      "title": "TikTok改写冠军单曲",
+      "families": [
+        "hiphop",
+        "pop"
+      ],
+      "text": "2018年底，亚特兰大新人Lil Nas X在网络上放出《Old Town Road》，2019年歌曲先被公告牌乡村榜除名，引发关于“什么算乡村”与黑人能否唱乡村的争论；随后它在TikTok的“Yeehaw Challenge”里滚成雪球，Billy Ray Cyrus助阵的混音版把它送上公告牌单曲榜十九周冠军，刷新当时的连冠纪录。Lil Nas X用班卓琴与陷阱鼓点做出“乡村陷阱”，歌曲还采样了Nine Inch Nails的器乐，让一首不到两分钟的歌靠十五秒视频击败电台体系。唱片公司由此明白：一首歌的命运可能由短视频决定，流派边界与发行策略都得改写。"
+    },
+    {
+      "year": 2020,
+      "era": "algorithm",
+      "title": "BTS《Dynamite》登顶公告牌",
+      "families": [
+        "eastasia",
+        "pop"
+      ],
+      "text": "2020年8月21日，BTS发行首支全英文单曲《Dynamite》，复古迪斯科贝斯、铜管与明亮假声对准疫情中的电台与短视频；MV首日播放破亿，单曲空降公告牌单曲榜冠军，成为韩国组合第一首冠军单曲，并在次年获得格莱美最佳流行组合表演提名。此前BTS已凭《Love Yourself》系列与ARMY的集体打榜攻入美国市场，这首歌则把“粉丝组织化收听、YouTube首日播放与TikTok舞蹈”合成标准战役。K-Pop的全球化由此成为事实，新迪斯科与舞曲流行回潮，也为之后同样空降冠军的《Butter》等英文单曲铺路。"
+    },
+    {
+      "year": 2021,
+      "era": "algorithm",
+      "title": "Afrobeats 借短视频再越洋",
+      "families": [
+        "pop",
+        "soul"
+      ],
+      "text": "2021年，Wizkid与Tems的《Essence》发行后在TikTok被反复二创，Tems的沙哑和声成为全球翻唱模板，混音版请来Justin Bieber，把这首歌一度推上公告牌前十；CKay更早发行的《Love Nwantiti》也在TikTok的舞蹈挑战里复活，冲进多国榜单。Afrobeats不再只靠电台与唱片公司，十五秒副歌、慢速Remix与Shazam识别让拉各斯直接抵达欧美听众。Tems、CKay与Burna Boy把Afro-R&B、alté与Afrobeats带进主流，也为南非Amapiano的越洋铺好同一条算法通道。"
+    },
+    {
+      "year": 2022,
+      "era": "algorithm",
+      "title": "Bad Bunny 让西语专辑登顶全球",
+      "families": [
+        "latin",
+        "pop"
+      ],
+      "text": "2022年5月，Bad Bunny发行《Un Verano Sin Ti》，二十三首歌把雷鬼顿、梅伦格、昆比亚、巴恰塔与浩室拼成一个波多黎各的漫长夏天，《Me Porto Bonito》与《Tití Me Preguntó》成为全球短视频的热门配乐。专辑拿下格莱美年度专辑提名，成为Spotify当年全球播放量最高的专辑，并长时间盘踞公告牌专辑榜榜首。他用西语不加翻译地唱岛屿的快乐与政治，《El Apagón》直指电力私有化，证明拉丁音乐不必为英语市场做妥协；雷鬼顿、拉丁陷阱与拉丁独立流行由此合流。"
+    },
+    {
+      "year": 2023,
+      "era": "algorithm",
+      "title": "AI翻唱震动唱片业",
+      "families": [
+        "pop",
+        "hiphop",
+        "electronic"
+      ],
+      "text": "2023年4月，匿名作者ghostwriter977上传《Heart on My Sleeve》，用AI语音模型克隆Drake与The Weeknd的嗓音对唱，几天内刷屏TikTok与YouTube，随后被环球音乐版权投诉下架。此前AI翻唱已在网络流传，这一次却因两位顶流的声音与足以乱真的制作成为分水岭。当机器能模仿任何声带，“声音属于谁”成了最尖锐的问题：歌手要求保护声音人格权，唱片公司追问训练数据是否侵权，平台开始收紧AI内容规则，生成音乐对授权、署名与分成规则的冲撞由此正面开场。"
+    },
+    {
+      "year": 2024,
+      "era": "algorithm",
+      "title": "Suno 与 Udio 把写歌压成一句话",
+      "families": [
+        "electronic",
+        "pop"
+      ],
+      "text": "2024年，Suno与Udio先后向公众开放整曲生成：输入一句风格描述，几秒钟就得到带人声、伴奏与完整编曲的歌曲，克隆明星嗓音的AI翻唱与洗脑副歌随即在TikTok刷屏，连儿歌与广告曲都开始由机器代劳。Udio由前DeepMind研究员创办，Suno则把模型接入微软Copilot等日常工具，作曲门槛被压到接近零。6月，环球、索尼与华纳唱片起诉两家公司，指其大规模侵权使用录音训练模型，并要求按每首作品赔偿；一场关于版权、署名与音乐劳动价值的战争正式开打。生成音乐、AI流行与虚拟歌手的边界从此重叠。"
+    }
+  ]
+}

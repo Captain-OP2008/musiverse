@@ -1,0 +1,1156 @@
+{
+  "id": "blues",
+  "name": "布鲁斯",
+  "en": "BLUES",
+  "epithet": "所有流行乐都欠它一声叹息",
+  "tagline": "从密西西比河畔的叹息出发，一根滑棒震动了整个二十世纪。",
+  "era": "1890s — 至今",
+  "origin": "美国南方 · 密西西比三角洲",
+  "intro": "布鲁斯诞生于美国南方黑人的劳作、祈祷与离别，用五声音阶、蓝调音和十二小节循环，把说不出口的苦变成可以合唱的节奏。它从三角洲的田埂一路走进芝加哥的放大器、伦敦的舞台和今天的耳机，是爵士、节奏布鲁斯、摇滚与灵魂乐共同的语法书。",
+  "manifesto": "把痛苦弹成节拍，把黑夜唱成明天。",
+  "history": [
+    {
+      "year": "1860s",
+      "title": "田间呼喊成形",
+      "text": "南北战争结束、奴隶制废除后，获得自由的黑人劳工留在密西西比河三角洲，靠分成租种棉花田、在伐木场和铁路上做工为生，把劳动号子、田野呼喊和教堂圣歌混在一起。没有乐谱，也没有舞台，只有一人领唱、众人应答的歌声，以及随手可得的单弦琴、班卓、吉他和口琴；巡回的游唱艺人背着琴沿河镇卖艺，在理发店、车站和乡村舞会间交换各地曲调，歌词离不开洪水、歉收、离别与心上人，常随日常起落即兴更改。歌手们开始把五声音阶里的三音和七音压低或滑上去，用滑棒、击弦与真假声交替撑起旋律，蓝调音和十二小节循环的雏形在门廊、营地与小酒馆里口耳相传。这套无谱的语汇后来长成三角洲布鲁斯与乡村布鲁斯，也成为爵士、节奏布鲁斯和摇滚乐共同的底层语法。"
+    },
+    {
+      "year": "1912",
+      "title": "乐谱让布鲁斯远行",
+      "text": "1912年，孟菲斯的乐队领班 W.C. Handy 把自己在密西西比车站听见的滑棒吉他叹息与街头弹唱，写成了《Memphis Blues》。这首曲子起初是他为当地竞选活动写的宣传歌，被出版商看中后印成活页乐谱，一路卖进全美琴行，连欧洲的乐团也开始把它排进舞会曲单。它并非第一首被出版的布鲁斯，却让原本只在乡镇口耳相传的音乐第一次有了可买卖、可翻奏的书面形态；两年后 Handy 又以《St. Louis Blues》证明这种曲式能写成流行金曲，并与人合伙在纽约开设音乐出版社，专门推广这类黑人流行曲。乐谱、自动钢琴纸卷与歌舞杂耍巡演接力，把布鲁斯从南方送往纽约的乐谱架，也替后来的经典女声布鲁斯和城市布鲁斯铺了路。"
+    },
+    {
+      "year": "1920s",
+      "title": "唱片里的南方",
+      "text": "1920年，Mamie Smith 在 Okeh 唱片录下 Perry Bradford 写的《Crazy Blues》，不到一年便卖出百万张，唱片业第一次看清黑人听众的购买力，随即开辟出所谓“种族唱片”（race records）的生意。此后十年，Paramount、Columbia 等厂牌带着便携录音设备南下，在孟菲斯、亚特兰大、达拉斯搭起临时录音棚，把盲柠檬·杰弗逊的德州吟唱、查理·帕顿的三角洲滑棒和 Bessie Smith 的剧院大嗓压进三分钟一面的78转虫胶唱片。唱片顺着邮购目录和点唱机走进全美客厅，让地方口音变成可流通的商品，也把布鲁斯从地区方言锤炼成一代人共享的曲目库，为后来的节奏布鲁斯和经典女声布鲁斯打下产业基础。"
+    },
+    {
+      "year": "1940s–1950s",
+      "title": "电流穿过芝加哥",
+      "text": "1940年代起，大迁徙把密西西比来的黑人送进芝加哥南区，乐手们在麦克斯韦街的露天市场和 47 街的夜总会里把木吉他插上放大器。1943年迁来的 Muddy Waters 先为 Aristocrat 录音，1950年该厂牌改名 Chess，他与贝斯手兼词曲作者 Willie Dixon、口琴手 Little Walter、钢琴手 Otis Spann 一起，用鼓、贝斯、钢琴和咆哮的口琴把三角洲滑棒组装成轰鸣的电声乐队。唱片经由 Al Benson 等 DJ 的深夜电台节目传开，不少白人青少年隔着种族界线偷听，从中学会了后来摇滚乐最核心的节奏与音色。芝加哥布鲁斯与同时兴起的孟菲斯、德州电声布鲁斯一起替摇滚乐备好骨架，也在1960年代被英国乐队奉为教科书。"
+    },
+    {
+      "year": "1960s–至今",
+      "title": "越洋回响与复兴",
+      "text": "1960年代，Rolling Stones、John Mayall 的 Bluesbreakers 与 Fleetwood Mac 等英国乐队把芝加哥和三角洲唱片当教科书翻弹，1968年 Cream 的《Crossroads》又把这股电声蓝调带回大西洋彼岸，催生布鲁斯摇滚与硬摇滚的吉他语汇。同一时期，民谣复兴的年轻寻访者带着旧唱片南下，把 Skip James、Son House、Mississippi John Hurt 等消失多年的老乐手重新请回纽波特民谣节和大学礼堂，让原声布鲁斯从旧唱片变成现场。此后 Stevie Ray Vaughan 在1980年代把德州布鲁斯推进体育馆，各地乐手不断接过滑棒。从 Fat Possum 的山地乡村录音到今天的音乐节与流媒体，布鲁斯不再属于某个产地，而成了全球乐手共享的母语。"
+    }
+  ],
+  "dna": {
+    "bpm": "60–140",
+    "energy": 58,
+    "groove": 76,
+    "acoustic": 70,
+    "experiment": 55,
+    "dance": 58
+  },
+  "instruments": [
+    "原声吉他",
+    "滑棒吉他",
+    "口琴",
+    "电吉他",
+    "钢琴",
+    "搓衣板"
+  ],
+  "keywords": [
+    "蓝调音",
+    "十二小节",
+    "滑棒",
+    "呼应式演唱",
+    "即兴"
+  ],
+  "didYouKnow": "Robert Johnson 一生只留下29首录音，却几乎定义了三角洲布鲁斯和后来的吉他神话。1936至1937年，他在圣安东尼奥和达拉斯的临时录音室里对着麦克风录下这些歌，两年后便去世，年仅27岁。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "先听 Robert Johnson 的滑棒与假声，抓住十二小节循环和蓝调音的味道；再听芝加哥电声布鲁斯，听同一套语法怎样被接上电流。"
+    },
+    {
+      "title": "再听什么",
+      "text": "往深处走，去听盲柠檬·杰斐逊的独行吉他，再找1920年代的田野录音和剧院女歌手的唱片，听布鲁斯还没被电声修饰前的呼吸与底噪。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "delta-blues",
+      "name": "三角洲布鲁斯",
+      "en": "Delta Blues",
+      "branch": "根源与乡村",
+      "branchEn": "Roots & Country",
+      "era": "1920s–1940s",
+      "origin": "密西西比三角洲",
+      "bpm": "65–105",
+      "energy": 42,
+      "tagline": "一把吉他，一条滑棒，整个黑夜的孤独。",
+      "description": "二十世纪二三十年代，密西西比河三角洲的种植园里，Charley Patton 与 Son House 在舞会与街头磨出这种声音。只靠一把木吉他、滑棒与人声：低音弦敲鼓点，高音弦像人在哭，节拍随歌词伸缩。作为最接近源头的布鲁斯，它成了后来一切电声布鲁斯的取水处。",
+      "traits": [
+        "滑棒吉他",
+        "单声部叙事",
+        "自由节拍",
+        "田野呼喊"
+      ],
+      "artists": [
+        "Robert Johnson",
+        "Charley Patton",
+        "Son House"
+      ],
+      "why": "它是布鲁斯的母语：没有鼓和贝斯，仅凭一把吉他扮演低音、和声与哭泣的人声。Robert Johnson 在旅馆里录下的歌，成了后世吉他英雄叙事的起点。",
+      "track": {
+        "title": "Cross Road Blues",
+        "artist": "Robert Johnson",
+        "year": 1936,
+        "note": "听前奏里那条独行的低音线，和突然拔高的假声；滑棒在弦上拖出的颤音，像站在十字路口听见远处的车声。"
+      },
+      "also": [
+        {
+          "title": "Hell Hound on My Trail",
+          "artist": "Robert Johnson",
+          "year": 1937
+        },
+        {
+          "title": "High Water Everywhere",
+          "artist": "Charley Patton",
+          "year": 1929
+        }
+      ]
+    },
+    {
+      "id": "piedmont-blues",
+      "name": "皮德蒙特布鲁斯",
+      "en": "Piedmont Blues",
+      "branch": "根源与乡村",
+      "branchEn": "Roots & Country",
+      "era": "1920s–1940s",
+      "origin": "美国东南部皮德蒙特高原",
+      "bpm": "85–125",
+      "energy": 48,
+      "tagline": "山麓小城里，指尖弹出一支小乐队。",
+      "description": "从弗吉尼亚到佐治亚，皮德蒙特高原的布鲁斯没有三角洲那样粗粝的沙尘。这里的黑人乐手受舞会提琴、拉格泰姆与福音教堂影响，用食指交替拨弦，让一把木吉他同时承担低音、和弦与旋律，听来轻快工整又带点调皮。Blind Blake 把它带进了1920年代的唱片业。",
+      "traits": [
+        "食指交替拨弦",
+        "拉格泰姆和声",
+        "轻快律动",
+        "叙事小调"
+      ],
+      "artists": [
+        "Blind Blake",
+        "Blind Boy Fuller",
+        "Blind Willie McTell"
+      ],
+      "why": "皮德蒙特布鲁斯证明布鲁斯不必非要从泥土里长出来：它可以像拉格泰姆一样精巧，像舞会提琴曲一样适合跳舞。它把吉他变成节奏组，这种指弹思路影响了民谣与乡村。",
+      "track": {
+        "title": "Statesboro Blues",
+        "artist": "Blind Willie McTell",
+        "year": 1928,
+        "note": "听那把十二弦吉他的双音滑奏，和稳得像钟摆一样的低音；McTell 的嗓音松弛带笑，把一段失意的旅程唱得毫不沉重。"
+      },
+      "also": [
+        {
+          "title": "Diddie Wa Diddie",
+          "artist": "Blind Blake",
+          "year": 1929
+        },
+        {
+          "title": "Truckin' My Blues Away",
+          "artist": "Blind Boy Fuller",
+          "year": 1936
+        }
+      ]
+    },
+    {
+      "id": "swamp-blues",
+      "name": "沼泽布鲁斯",
+      "en": "Swamp Blues",
+      "branch": "根源与乡村",
+      "branchEn": "Roots & Country",
+      "era": "1950s–1960s",
+      "origin": "路易斯安那州巴吞鲁日",
+      "bpm": "70–115",
+      "energy": 55,
+      "tagline": "沼泽的潮气钻进磁带，一切都慢半拍。",
+      "description": "1950年代，巴吞鲁日一带的夜总会与 Excello 唱片把路易斯安那的布鲁斯录成潮湿慵懒的声音：口琴像含着糖浆，吉他裹着回声，鼓点慢得能听见蚊子飞。它没有芝加哥布鲁斯的侵略性，却把沼泽的湿气灌进了后来的沼泽摇滚与英国布鲁斯复兴，成为深夜电台里最黏人的那一种。",
+      "traits": [
+        "慵懒节拍",
+        "口琴主奏",
+        "回声混响",
+        "沼泽气声"
+      ],
+      "artists": [
+        "Slim Harpo",
+        "Lazy Lester",
+        "Lightnin' Slim"
+      ],
+      "why": "沼泽布鲁斯是布鲁斯里最会留白的：鼓和贝斯像心跳一样慢，口琴和吉他裹着回声，把两三个和弦泡出悠长的余味。它听来毫不费力，却教会英国乐队用空间制造性感。",
+      "track": {
+        "title": "Baby Scratch My Back",
+        "artist": "Slim Harpo",
+        "year": 1965,
+        "note": "听那声懒洋洋的口琴滑音和几乎不着急的鼓点，副歌里的应答和声像有人贴着耳朵打拍子；整首歌松松垮垮，却让人忍不住跟着摇。"
+      },
+      "also": [
+        {
+          "title": "Rainin' in My Heart",
+          "artist": "Slim Harpo",
+          "year": 1961
+        },
+        {
+          "title": "I'm a Lover Not a Fighter",
+          "artist": "Lazy Lester",
+          "year": 1958
+        }
+      ]
+    },
+    {
+      "id": "country-blues",
+      "name": "乡村布鲁斯",
+      "en": "Country Blues",
+      "branch": "根源与乡村",
+      "branchEn": "Roots & Country",
+      "era": "1900s–1940s",
+      "origin": "美国南方乡村",
+      "bpm": "60–110",
+      "energy": 40,
+      "tagline": "一人一琴，把田埂上的叹息弹成歌。",
+      "description": "乡村布鲁斯是唱片时代之前南方乡间布鲁斯的总称：农夫、筑路工与游唱艺人抱着木吉他，在门廊、舞会和街角自弹自唱。Blind Lemon Jefferson 的歌里，节拍跟着歌词走，滑棒、低音弦和假声全靠一个人完成，与电声化的城市布鲁斯判然两路。",
+      "traits": [
+        "单人弹唱",
+        "木吉他叙事",
+        "口语化唱腔",
+        "自由节拍"
+      ],
+      "artists": [
+        "Lead Belly",
+        "Blind Lemon Jefferson",
+        "Mississippi John Hurt"
+      ],
+      "why": "它是布鲁斯离开田野前的原貌：没有乐队也没有扩音，一个人靠一把木吉他同时撑起低音、和声与叙述。后来所有滑棒与指弹的语汇，都能在这里找到源头。",
+      "track": {
+        "title": "Match Box Blues",
+        "artist": "Blind Lemon Jefferson",
+        "year": 1927,
+        "note": "听 Jefferson 用高亢的假声把旋律抛上去，木吉他在低音弦上自己打拍子，又冷不丁补一句滑音，像在自言自语。"
+      },
+      "also": [
+        {
+          "title": "See That My Grave Is Kept Clean",
+          "artist": "Blind Lemon Jefferson",
+          "year": 1928
+        },
+        {
+          "title": "Frankie",
+          "artist": "Mississippi John Hurt",
+          "year": 1928
+        }
+      ]
+    },
+    {
+      "id": "hill-country-blues",
+      "name": "山地乡村布鲁斯",
+      "en": "Hill Country Blues",
+      "branch": "根源与乡村",
+      "branchEn": "Roots & Country",
+      "era": "1950s–1990s",
+      "origin": "密西西比北部丘陵",
+      "bpm": "75–140",
+      "energy": 62,
+      "tagline": "一两个和弦反复敲，鼓点歪着把人听醉。",
+      "description": "密西西比北部的丘陵走出了 Fred McDowell 与 Junior Kimbrough。这里的布鲁斯不按十二小节走，吉他只用一两个和弦反复切分，鼓点拖着前重后轻的部落律动，像咒语一样循环；1990年代 Fat Possum 唱片让它重获关注。",
+      "traits": [
+        "单和弦循环",
+        "部落式鼓点",
+        "重切分节奏",
+        "粗粝滑棒"
+      ],
+      "artists": [
+        "Mississippi Fred McDowell",
+        "Junior Kimbrough",
+        "R.L. Burnside"
+      ],
+      "why": "山地乡村布鲁斯把布鲁斯里的非洲律动留得最完整：它不急着讲故事，只用一两个和弦与重复鼓点让人沉进去。它提醒我们，布鲁斯除了十二小节，还有身体与时间。",
+      "track": {
+        "title": "All Night Long",
+        "artist": "Junior Kimbrough",
+        "year": 1992,
+        "note": "听那把吉他不换和弦、只换重音，鼓点像走不稳却停不下来；他低沉的嗓音像在屋里自言自语，把你按在椅子上摇一整夜。"
+      },
+      "also": [
+        {
+          "title": "Shake 'Em on Down",
+          "artist": "R.L. Burnside",
+          "year": 1994
+        },
+        {
+          "title": "You Gotta Move",
+          "artist": "Mississippi Fred McDowell",
+          "year": 1965
+        }
+      ]
+    },
+    {
+      "id": "classic-female-blues",
+      "name": "经典女声布鲁斯",
+      "en": "Classic Female Blues",
+      "branch": "根源与乡村",
+      "branchEn": "Roots & Country",
+      "era": "1920s–1930s",
+      "origin": "纽约 · 芝加哥 · 孟菲斯",
+      "bpm": "70–120",
+      "energy": 52,
+      "tagline": "剧院里一声长叹，唱片公司为她们开门。",
+      "description": "1920年 Mamie Smith 的《Crazy Blues》卖破百万，唱片业第一次看见黑人女歌手的市场。Bessie Smith 等人在杂耍剧院巡演，靠洪亮的嗓音、拉长的蓝调音和小乐队伴奏，把爱情、背叛与独立唱成全场屏息的戏。",
+      "traits": [
+        "剧院大嗓",
+        "拉长蓝调音",
+        "钢琴小乐队",
+        "戏剧化叙事"
+      ],
+      "artists": [
+        "Bessie Smith",
+        "Ma Rainey",
+        "Mamie Smith"
+      ],
+      "why": "经典女声布鲁斯把布鲁斯从街头带进剧院和唱片棚，也把黑人女性的爱与愤怒放到录音机前。它证明布鲁斯可以靠嗓音而非吉他撑起全场，是后来灵魂女歌手的原点。",
+      "track": {
+        "title": "Downhearted Blues",
+        "artist": "Bessie Smith",
+        "year": 1923,
+        "note": "听 Bessie 在第一句就把音拉长、压低再扬起，钢琴在底下稳稳接住；没有电声，热度全靠嗓音的份量。"
+      },
+      "also": [
+        {
+          "title": "Crazy Blues",
+          "artist": "Mamie Smith",
+          "year": 1920
+        },
+        {
+          "title": "Bo-Weavil Blues",
+          "artist": "Ma Rainey",
+          "year": 1923
+        }
+      ]
+    },
+    {
+      "id": "chicago-blues",
+      "name": "芝加哥布鲁斯",
+      "en": "Chicago Blues",
+      "branch": "电声与都市",
+      "branchEn": "Electric & Urban",
+      "era": "1940s–1960s",
+      "origin": "芝加哥南区",
+      "bpm": "80–130",
+      "energy": 72,
+      "tagline": "把三角洲装进放大器，让整条街都听见。",
+      "description": "1940年代起，大迁徙把密西西比来的乐手送进芝加哥南区。Muddy Waters 与 Howlin' Wolf 把三角洲滑棒插上电吉他，再配口琴、钢琴、贝斯与鼓，做出厚重滚烫、专供深夜俱乐部的电声布鲁斯。它替布鲁斯完成了电气化，也为英国摇滚备好了教科书。",
+      "traits": [
+        "电吉他滑棒",
+        "口琴咆哮",
+        "五重奏编制",
+        "夜店律动"
+      ],
+      "artists": [
+        "Muddy Waters",
+        "Howlin' Wolf",
+        "Willie Dixon"
+      ],
+      "why": "芝加哥布鲁斯把布鲁斯从独奏变成乐队语言：鼓和贝斯推着它走，电吉他第一次有足够大的音量去对抗城市噪音。没有它，就没有滚石乐队和后来摇滚乐的骨架。",
+      "track": {
+        "title": "Mannish Boy",
+        "artist": "Muddy Waters",
+        "year": 1955,
+        "note": "注意开场的假声感叹与滑棒重音，Muddy 压低嗓子一开口，乐队就用最朴素的鼓点往前推，三分钟里没有一个多余音符。"
+      },
+      "also": [
+        {
+          "title": "Hoochie Coochie Man",
+          "artist": "Muddy Waters",
+          "year": 1954
+        },
+        {
+          "title": "Smokestack Lightning",
+          "artist": "Howlin' Wolf",
+          "year": 1956
+        }
+      ]
+    },
+    {
+      "id": "texas-blues",
+      "name": "德州布鲁斯",
+      "en": "Texas Blues",
+      "branch": "电声与都市",
+      "branchEn": "Electric & Urban",
+      "era": "1920s–1980s",
+      "origin": "德克萨斯",
+      "bpm": "75–135",
+      "energy": 68,
+      "tagline": "空旷德州，一把电吉他顶一整支乐队。",
+      "description": "德州的布鲁斯从1920年代盲柠檬·杰斐逊的乡村吟唱起步，地广人稀的牧场与油田让它带着独行者的气质。二战后，电吉他逐渐成为主奏；到1980年代，Stevie Ray Vaughan 用更猛的失真与粗弦推弦把它开进体育馆，德州吉他英雄的谱系就此成形。",
+      "traits": [
+        "电吉他主奏",
+        "粗弦重推弦",
+        "独行者叙事",
+        "德州摇摆"
+      ],
+      "artists": [
+        "T-Bone Walker",
+        "Lightnin' Hopkins",
+        "Stevie Ray Vaughan"
+      ],
+      "why": "德州布鲁斯把电吉他推到舞台正中央：它教会吉他手用单音线条唱歌，保留乡村布鲁斯的散漫与机智，再把这份遗产接上现代摇滚的音量。一把琴，就够撑起一整晚。",
+      "track": {
+        "title": "Pride and Joy",
+        "artist": "Stevie Ray Vaughan",
+        "year": 1983,
+        "note": "听开头那段标志性的单音吉他 riff 如何与贝斯、鼓严丝合缝；Stevie 的嗓音松弛，每个乐句都像在笑。"
+      },
+      "also": [
+        {
+          "title": "T-Bone Shuffle",
+          "artist": "T-Bone Walker",
+          "year": 1947
+        },
+        {
+          "title": "Texas Flood",
+          "artist": "Stevie Ray Vaughan",
+          "year": 1983
+        }
+      ]
+    },
+    {
+      "id": "jump-blues",
+      "name": "跳跃布鲁斯",
+      "en": "Jump Blues",
+      "branch": "电声与都市",
+      "branchEn": "Electric & Urban",
+      "era": "1940s–1950s",
+      "origin": "美国西海岸与堪萨斯城",
+      "bpm": "130–180",
+      "energy": 86,
+      "tagline": "萨克斯一响，整个舞池的地板都在冒汗。",
+      "description": "1940年代，堪萨斯城与西海岸的乐手把摇摆大乐队缩成五六人的小组合，换上简单的十二小节布鲁斯、行走低音和嘶吼的次中音萨克斯，造出让人停不下脚的跳跃布鲁斯。Louis Jordan 把它变成热闹的派对音乐，也替初生的摇滚乐开了嗓。",
+      "traits": [
+        "萨克斯主奏",
+        "行走低音",
+        "呼喊式演唱",
+        "舞池节拍"
+      ],
+      "artists": [
+        "Louis Jordan",
+        "Big Joe Turner",
+        "T-Bone Walker"
+      ],
+      "why": "跳跃布鲁斯是摇摆乐与节奏布鲁斯的桥：它把大乐队的能量压进五六人的小乐队，让萨克斯独奏变成尖叫。它催生了摇滚乐，也让 R&B 成为全美青少年的舞池语言。",
+      "track": {
+        "title": "Caldonia",
+        "artist": "Louis Jordan",
+        "year": 1945,
+        "note": "听 Jordan 半说半唱的俏皮腔调、萨克斯与钢琴的呼应，以及整支小乐队像弹簧一样收放的节奏，每句都在催你起身跳舞。"
+      },
+      "also": [
+        {
+          "title": "Choo Choo Ch'Boogie",
+          "artist": "Louis Jordan",
+          "year": 1946
+        },
+        {
+          "title": "Shake, Rattle and Roll",
+          "artist": "Big Joe Turner",
+          "year": 1954
+        }
+      ]
+    },
+    {
+      "id": "electric-blues",
+      "name": "电声布鲁斯",
+      "en": "Electric Blues",
+      "branch": "电声与都市",
+      "branchEn": "Electric & Urban",
+      "era": "1940s–1960s",
+      "origin": "芝加哥 · 孟菲斯 · 底特律",
+      "bpm": "80–150",
+      "energy": 82,
+      "tagline": "一根电线，把田埂上的叹息放大成轰鸣。",
+      "description": "二战后，南方乐手在芝加哥等工业城市换上电吉他与扩音器，把布鲁斯做成小乐队：吉他主奏、口琴与钢琴穿插、贝斯和鼓推进。Muddy Waters、B.B. King 与 T-Bone Walker 磨出浓烈音色，让它比乡村布鲁斯更响、更硬，也成为摇滚乐的起点。",
+      "traits": [
+        "电吉他主奏",
+        "放大器失真",
+        "口琴与钢琴",
+        "强劲节奏组"
+      ],
+      "artists": [
+        "Muddy Waters",
+        "B.B. King",
+        "T-Bone Walker"
+      ],
+      "why": "电声布鲁斯是布鲁斯的第二次出生：它让吉他第一次能与城市噪音比音量，也让布鲁斯从独唱变成乐队语言。没有战后这批录音，就没有摇滚、灵魂乐与现代蓝调吉他。",
+      "track": {
+        "title": "Everyday I Have the Blues",
+        "artist": "B.B. King",
+        "year": 1955,
+        "note": "听 B.B. King 的 Lucille 每个音带颤音与弯音，像句尾叹气；鼓和贝斯压住节拍，让歌唱和吉他一句接一句。"
+      },
+      "also": [
+        {
+          "title": "Rollin' Stone",
+          "artist": "Muddy Waters",
+          "year": 1950
+        },
+        {
+          "title": "Killing Floor",
+          "artist": "Howlin' Wolf",
+          "year": 1964
+        }
+      ]
+    },
+    {
+      "id": "soul-blues",
+      "name": "灵魂布鲁斯",
+      "en": "Soul Blues",
+      "branch": "电声与都市",
+      "branchEn": "Electric & Urban",
+      "era": "1960s–1970s",
+      "origin": "孟菲斯 · 芝加哥",
+      "bpm": "70–115",
+      "energy": 60,
+      "tagline": "十二小节遇上风琴和铜管，苦变得温柔。",
+      "description": "1960年代后期，孟菲斯与芝加哥的厂牌把布鲁斯的十二小节和灵魂乐制作接在一起：铜管组、哈蒙德风琴、福音式应答，配上贴近当代情爱的歌词。Albert King 与 Bobby Bland 是开路者，1970年代 Malaco 唱片又把它做成南方电台主流。",
+      "traits": [
+        "铜管与风琴",
+        "福音和声",
+        "深情慢板",
+        "当代情词"
+      ],
+      "artists": [
+        "Bobby Bland",
+        "Albert King",
+        "Little Milton"
+      ],
+      "why": "灵魂布鲁斯是六十年代布鲁斯最成功的一次换血：它保留蓝调音和十二小节，却用灵魂乐的配器与唱腔降低了门槛。它证明布鲁斯不必只怀旧，也能贴近日常。",
+      "track": {
+        "title": "Born Under a Bad Sign",
+        "artist": "Albert King",
+        "year": 1967,
+        "note": "听鼓与贝斯先钩出那条摇摆短句，Albert King 的吉他紧跟同一句；铜管和风琴托住你，苦味里带着暖意。"
+      },
+      "also": [
+        {
+          "title": "Ain't No Love in the Heart of the City",
+          "artist": "Bobby Bland",
+          "year": 1974
+        },
+        {
+          "title": "We're Gonna Make It",
+          "artist": "Little Milton",
+          "year": 1965
+        }
+      ]
+    },
+    {
+      "id": "west-coast-blues",
+      "name": "西海岸布鲁斯",
+      "en": "West Coast Blues",
+      "branch": "电声与都市",
+      "branchEn": "Electric & Urban",
+      "era": "1940s–1960s",
+      "origin": "洛杉矶 · 奥克兰",
+      "bpm": "70–130",
+      "energy": 64,
+      "tagline": "加州阳光里，吉他和萨克斯慢悠悠地晃。",
+      "description": "二战后，洛杉矶与奥克兰的俱乐部里长出一种更松弛的都市布鲁斯。T-Bone Walker 的干净电吉他、Charles Brown 的冷调钢琴与 Percy Mayfield 的诗意歌词，让它比芝加哥布鲁斯更靠近爵士，也更早学会了留白。",
+      "traits": [
+        "干净电吉他",
+        "爵士味编排",
+        "小乐队",
+        "慵懒摇摆"
+      ],
+      "artists": [
+        "T-Bone Walker",
+        "Charles Brown",
+        "Percy Mayfield"
+      ],
+      "why": "西海岸布鲁斯把布鲁斯调成更轻、更爵士的音色，证明蓝调不一定靠粗粝才有力量。它连接跳跃布鲁斯、节奏布鲁斯与爵士，也影响了讲究音色和留白的吉他手。",
+      "track": {
+        "title": "Please Send Me Someone to Love",
+        "artist": "Percy Mayfield",
+        "year": 1950,
+        "note": "听 Mayfield 用近乎耳语的嗓音祈求，钢琴与乐句轻轻铺开；没有嘶吼，只有加州夜晚的克制，像一封没寄出的长信。"
+      },
+      "also": [
+        {
+          "title": "Black Night",
+          "artist": "Charles Brown",
+          "year": 1951
+        },
+        {
+          "title": "Texas Hop",
+          "artist": "Pee Wee Crayton",
+          "year": 1948
+        }
+      ]
+    },
+    {
+      "id": "boogie-woogie",
+      "name": "布吉伍吉",
+      "en": "Boogie-Woogie",
+      "branch": "钢琴与摇摆",
+      "branchEn": "Piano & Swing",
+      "era": "1920s–1950s",
+      "origin": "芝加哥与堪萨斯城",
+      "bpm": "110–190",
+      "energy": 82,
+      "tagline": "八只手在钢琴上奔跑，地板跟着一起跳。",
+      "description": "布吉伍吉是布鲁斯的钢琴分支：左手把十二小节拆成八次脉冲的行走低音，右手敲出蓝调音型，两个声部像火车轮子一样咬合。它闯进1920年代的唱片与卡内基音乐厅；1950年代，Ray Charles 用《Mess Around》接通 R&B，让钢琴布吉重回舞池。",
+      "traits": [
+        "行走低音",
+        "固定音型",
+        "双手对话",
+        "火车律动"
+      ],
+      "artists": [
+        "Pinetop Smith",
+        "Meade Lux Lewis",
+        "Pete Johnson"
+      ],
+      "why": "布吉伍吉让布鲁斯有了纯器乐的炫技舞台，把钢琴变成一台节奏机器。它在三十年代末掀起全美狂热，后来又被 Ray Charles 带进 R&B 与摇滚乐。",
+      "track": {
+        "title": "Mess Around",
+        "artist": "Ray Charles",
+        "year": 1953,
+        "note": "听右手把 Pinetop Smith 的固定音型弹得又懒又准，左手像永动机不停；一声喊叫，宣告布吉换上 R&B 新衣。"
+      },
+      "also": [
+        {
+          "title": "Pinetop's Boogie Woogie",
+          "artist": "Pinetop Smith",
+          "year": 1928
+        },
+        {
+          "title": "Roll 'Em Pete",
+          "artist": "Big Joe Turner",
+          "year": 1938
+        }
+      ]
+    },
+    {
+      "id": "piano-blues",
+      "name": "钢琴布鲁斯",
+      "en": "Piano Blues",
+      "branch": "钢琴与摇摆",
+      "branchEn": "Piano & Swing",
+      "era": "1920s–1950s",
+      "origin": "芝加哥 · 圣路易斯 · 孟菲斯",
+      "bpm": "70–150",
+      "energy": 58,
+      "tagline": "一台钢琴，左手当贝斯右手当主唱。",
+      "description": "钢琴跟着伐木营地、酒吧与租金派对进入布鲁斯：左手踩出低音与节奏，右手用切分和蓝调音回应歌者。Leroy Carr 的《How Long, How Long Blues》让它走红，Roosevelt Sykes 等人又把它带进芝加哥，成为布吉伍吉的母体。",
+      "traits": [
+        "左手行走低音",
+        "右手切分",
+        "酒吧钢琴",
+        "与歌者对话"
+      ],
+      "artists": [
+        "Otis Spann",
+        "Roosevelt Sykes",
+        "Memphis Slim"
+      ],
+      "why": "钢琴布鲁斯说明布鲁斯不只是吉他的事：一台琴可以同时当贝斯、鼓和主唱。它养大了布吉伍吉与芝加哥乐队的节奏组，是布鲁斯里最被低估的叙事传统。",
+      "track": {
+        "title": "The Honeydripper",
+        "artist": "Roosevelt Sykes",
+        "year": 1945,
+        "note": "听 Sykes 左手像贝斯一样一步步向前走，右手丢出俏皮的切分和弦；他边弹边笑，酒吧的嘈杂和酒气几乎能从录音里飘出来。"
+      },
+      "also": [
+        {
+          "title": "How Long, How Long Blues",
+          "artist": "Leroy Carr",
+          "year": 1928
+        },
+        {
+          "title": "Beer Drinking Woman",
+          "artist": "Memphis Slim",
+          "year": 1940
+        }
+      ]
+    },
+    {
+      "id": "new-orleans-blues",
+      "name": "新奥尔良布鲁斯",
+      "en": "New Orleans Blues",
+      "branch": "钢琴与摇摆",
+      "branchEn": "Piano & Swing",
+      "era": "1940s–1960s",
+      "origin": "新奥尔良",
+      "bpm": "80–140",
+      "energy": 70,
+      "tagline": "加勒比鼓点混着钢琴，忧伤也踩着舞步。",
+      "description": "新奥尔良的钢琴手把布鲁斯、伦巴、曼波与游行鼓点揉成一种永远像在过节的音乐。Professor Longhair 用左手弹出摇摆的三连音，被称为当地钢琴的教父；Fats Domino 把它做成畅销 R&B，Dr. John 等人则在1960年代接过衣钵。",
+      "traits": [
+        "伦巴式左手",
+        "三连音钢琴",
+        "游行鼓点",
+        "狂欢节气息"
+      ],
+      "artists": [
+        "Professor Longhair",
+        "Fats Domino",
+        "Dr. John"
+      ],
+      "why": "新奥尔良布鲁斯让蓝调记起自己本来就能跳舞：古巴节奏、游行鼓号与钢琴卷在一起，苦日子也能蹦跳着过。它喂大了1950年代的摇滚与 R&B。",
+      "track": {
+        "title": "Mardi Gras in New Orleans",
+        "artist": "Professor Longhair",
+        "year": 1949,
+        "note": "听 Longhair 左手绕出伦巴式三连音，右手在人群里穿行；他一声高喊，鼓和萨克斯跟上，像把整条街的彩车开进录音室。"
+      },
+      "also": [
+        {
+          "title": "Tipitina",
+          "artist": "Professor Longhair",
+          "year": 1953
+        },
+        {
+          "title": "The Fat Man",
+          "artist": "Fats Domino",
+          "year": 1949
+        }
+      ]
+    },
+    {
+      "id": "swing-blues",
+      "name": "摇摆布鲁斯",
+      "en": "Swing Blues",
+      "branch": "钢琴与摇摆",
+      "branchEn": "Piano & Swing",
+      "era": "1930s–1940s",
+      "origin": "堪萨斯城 · 纽约",
+      "bpm": "100–170",
+      "energy": 78,
+      "tagline": "大乐队踩着四拍，蓝调歌手在铜管里喊话。",
+      "description": "1930年代，堪萨斯城与纽约的大乐队需要既撑满舞厅、又带蓝调味的主唱：Jimmy Rushing 在 Count Basie 的节奏组前高喊，Big Joe Turner 与钢琴对飙。四拍摇摆套进十二小节，铜管用叠句回应人声，成为跳跃布鲁斯的先声。",
+      "traits": [
+        "四拍摇摆",
+        "蓝调喊唱",
+        "铜管叠句",
+        "大乐队伴奏"
+      ],
+      "artists": [
+        "Count Basie",
+        "Jimmy Rushing",
+        "Joe Williams"
+      ],
+      "why": "摇摆布鲁斯是蓝调与摇摆乐的交汇点：蓝调给出十二小节和哭腔，大乐队给它舞厅的体量与铜管冲力。它让蓝调歌手学会在乐队前领队，也铺好通往 R&B 的路。",
+      "track": {
+        "title": "Goin' to Chicago Blues",
+        "artist": "Count Basie & Jimmy Rushing",
+        "year": 1941,
+        "note": "听 Rushing 半唱半喊说要离开，Basie 的乐队不紧不慢地摆，铜管只在句尾一推；四拍弹性与蓝调沉郁各占一半。"
+      },
+      "also": [
+        {
+          "title": "Roll 'Em Pete",
+          "artist": "Big Joe Turner & Pete Johnson",
+          "year": 1938
+        },
+        {
+          "title": "Every Day I Have the Blues",
+          "artist": "Joe Williams",
+          "year": 1955
+        }
+      ]
+    },
+    {
+      "id": "jazz-blues",
+      "name": "爵士布鲁斯",
+      "en": "Jazz Blues",
+      "branch": "钢琴与摇摆",
+      "branchEn": "Piano & Swing",
+      "era": "1940s–1960s",
+      "origin": "纽约",
+      "bpm": "80–180",
+      "energy": 66,
+      "tagline": "十二小节的老骨架，换上比波普的新和声。",
+      "description": "1940年代起，爵士乐手保留十二小节循环，把三和弦换成 ii–V 进行、变化属和弦与半音经过。Charlie Parker 的《Now's the Time》与 Thelonious Monk 的《Blue Monk》是范本：蓝调骨架之上处处是比波普机锋。",
+      "traits": [
+        "十二小节曲式",
+        "爵士和声",
+        "行进低音",
+        "器乐即兴"
+      ],
+      "artists": [
+        "Charlie Parker",
+        "Thelonious Monk",
+        "Miles Davis"
+      ],
+      "why": "爵士布鲁斯证明十二小节不是笼子，而是可以不断加盖的房间。它把蓝调的呼吸带进现代爵士的和声语言，后来几乎所有即兴乐手的曲单上都少不了它。",
+      "track": {
+        "title": "Now's the Time",
+        "artist": "Charlie Parker",
+        "year": 1945,
+        "note": "先数十二小节：主题只用了几个音，Parker 的萨克斯却越吹越远，节奏组踩着蓝调拐弯；主题回来时，你已听懂即兴的地图。"
+      },
+      "also": [
+        {
+          "title": "Blue Monk",
+          "artist": "Thelonious Monk",
+          "year": 1954
+        },
+        {
+          "title": "Freddie Freeloader",
+          "artist": "Miles Davis",
+          "year": 1959
+        }
+      ]
+    },
+    {
+      "id": "gospel-blues",
+      "name": "福音布鲁斯",
+      "en": "Gospel Blues",
+      "branch": "钢琴与摇摆",
+      "branchEn": "Piano & Swing",
+      "era": "1920s–1940s",
+      "origin": "得克萨斯 · 佐治亚 · 芝加哥",
+      "bpm": "65–120",
+      "energy": 54,
+      "tagline": "把滑棒带进教堂，用蓝调音阶唱赞美诗。",
+      "description": "福音布鲁斯是布鲁斯与圣歌的私生子：Blind Willie Johnson 用滑棒和假声唱《Dark Was the Night》，Sister Rosetta Tharpe 把酒吧里学来的吉他搬进布道会。蓝调音、滑棒与呼应仍在，只是歌词换成了上帝与救赎。",
+      "traits": [
+        "滑棒赞美诗",
+        "布道式唱腔",
+        "呼应合唱",
+        "蓝调音阶"
+      ],
+      "artists": [
+        "Blind Willie Johnson",
+        "Sister Rosetta Tharpe",
+        "Rev. Gary Davis"
+      ],
+      "why": "福音布鲁斯提醒我们，布鲁斯与教堂从来不是两回事：同一批乐手、同一套音阶，一半献给上帝，一半献给世俗。它是灵魂乐与摇滚吉他的秘密源头。",
+      "track": {
+        "title": "Dark Was the Night, Cold Was the Ground",
+        "artist": "Blind Willie Johnson",
+        "year": 1927,
+        "note": "听不到歌词，只有滑棒在弦上哼出人声般的旋律，以及 Johnson 的呻吟；这份孤独被刻进旅行者号金唱片，飞向星际。"
+      },
+      "also": [
+        {
+          "title": "Strange Things Happening Every Day",
+          "artist": "Sister Rosetta Tharpe",
+          "year": 1945
+        },
+        {
+          "title": "God Moves on the Water",
+          "artist": "Blind Willie Johnson",
+          "year": 1929
+        }
+      ]
+    },
+    {
+      "id": "blues-rock",
+      "name": "布鲁斯摇滚",
+      "en": "Blues Rock",
+      "branch": "摇滚与当代",
+      "branchEn": "Rock & Modern",
+      "era": "1960s–1970s",
+      "origin": "英国与美国",
+      "bpm": "90–150",
+      "energy": 88,
+      "tagline": "当布鲁斯插上失真与音量，年轻人接管了它。",
+      "description": "1960年代，英国青年在进口的芝加哥布鲁斯唱片里找到了自己的摇滚语言：Cream 与 Fleetwood Mac 把电布鲁斯的速度和音量往上推，失真吉他第一次成为主角。大西洋彼岸，ZZ Top 把布鲁斯改写成体育馆里的轰鸣，硬摇滚与重金属的基因由此写入。",
+      "traits": [
+        "失真吉他",
+        "长段即兴",
+        "重型节奏组",
+        "高音量现场"
+      ],
+      "artists": [
+        "Cream",
+        "Led Zeppelin",
+        "ZZ Top"
+      ],
+      "why": "布鲁斯摇滚把布鲁斯带进体育馆：更长的独奏、更响的功放，以及把老 riff 改成重型摇滚的野心。它让布鲁斯免于沦为展品，给硬摇滚与金属立了模板。",
+      "track": {
+        "title": "La Grange",
+        "artist": "ZZ Top",
+        "year": 1973,
+        "note": "听那把带鼻音的粗粝吉他如何踩着布吉节奏摇摆，鼓和贝斯像老式蒸汽机一样推着走；结尾突然刹车又杀回来的编排，是现场必杀。"
+      },
+      "also": [
+        {
+          "title": "Crossroads",
+          "artist": "Cream",
+          "year": 1968
+        },
+        {
+          "title": "Whole Lotta Love",
+          "artist": "Led Zeppelin",
+          "year": 1969
+        }
+      ]
+    },
+    {
+      "id": "british-blues",
+      "name": "英国布鲁斯",
+      "en": "British Blues",
+      "branch": "摇滚与当代",
+      "branchEn": "Rock & Modern",
+      "era": "1950s–1960s",
+      "origin": "伦敦",
+      "bpm": "85–150",
+      "energy": 80,
+      "tagline": "伦敦青年隔着唱片，把蓝调弹得更响更快。",
+      "description": "1950年代末的伦敦，Alexis Korner 与 Cyril Davies 开始用电吉他弹美国布鲁斯，带出了 Rolling Stones 与 John Mayall 的 Bluesbreakers。照芝加哥和三角洲的谱子弹，却把音量与速度推到摇滚档位。",
+      "traits": [
+        "伦敦俱乐部",
+        "电吉他英雄",
+        "蓝调翻唱",
+        "音量加码"
+      ],
+      "artists": [
+        "John Mayall & the Bluesbreakers",
+        "Fleetwood Mac",
+        "The Rolling Stones"
+      ],
+      "why": "英国布鲁斯是美国人没想到的回声：大洋彼岸的青年把老唱片当教科书，结果造出更响的电吉他语言，催生了硬摇滚与重金属。没有它，布鲁斯的后半世纪会安静得多。",
+      "track": {
+        "title": "All Your Love",
+        "artist": "John Mayall & the Bluesbreakers",
+        "year": 1966,
+        "note": "听 Clapton 把 Otis Rush 的句子弹得更饱满，过载延音像在哭；口琴紧咬不放，这就是蓝调摇滚吉他的模板。"
+      },
+      "also": [
+        {
+          "title": "Little Red Rooster",
+          "artist": "The Rolling Stones",
+          "year": 1964
+        },
+        {
+          "title": "Black Magic Woman",
+          "artist": "Fleetwood Mac",
+          "year": 1968
+        }
+      ]
+    },
+    {
+      "id": "modern-electric-blues",
+      "name": "现代电声布鲁斯",
+      "en": "Modern Electric Blues",
+      "branch": "摇滚与当代",
+      "branchEn": "Rock & Modern",
+      "era": "1980s–2000s",
+      "origin": "美国 · 欧洲",
+      "bpm": "75–140",
+      "energy": 74,
+      "tagline": "新一代接过旧琴，把蓝调开进音乐节。",
+      "description": "1980年代以后，蓝调酒吧减少，音乐节与蓝调协会却把电声布鲁斯重新包装给新一代。Robert Cray 用清亮的灵魂唱腔和干净吉他做出金唱片，Keb' Mo' 与 Gary Clark Jr. 把灵魂、放克与摇滚的语汇混进十二小节。",
+      "traits": [
+        "音乐节音色",
+        "现代制作",
+        "灵魂唱腔",
+        "跨风格混血"
+      ],
+      "artists": [
+        "Robert Cray",
+        "Joe Louis Walker",
+        "Gary Clark Jr."
+      ],
+      "why": "现代电声布鲁斯证明布鲁斯不是博物馆里的标本：新一代乐手用更好的设备与更宽的胃口把它带到音乐节和流行榜前。它让蓝调在唱片业衰退后仍有活着的舞台继承者。",
+      "track": {
+        "title": "Smoking Gun",
+        "artist": "Robert Cray",
+        "year": 1986,
+        "note": "听 Cray 的吉他干净得像带刺的评论，全凭音色和分寸取胜；铜管与风琴在副歌推上来，蓝调骨架披着灵魂乐的外衣。"
+      },
+      "also": [
+        {
+          "title": "Am I Wrong",
+          "artist": "Keb' Mo'",
+          "year": 1994
+        },
+        {
+          "title": "Don't Owe You a Thang",
+          "artist": "Gary Clark Jr.",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "funk-blues",
+      "name": "放克布鲁斯",
+      "en": "Funk Blues",
+      "branch": "摇滚与当代",
+      "branchEn": "Rock & Modern",
+      "era": "1960s–1970s",
+      "origin": "孟菲斯 · 休斯敦",
+      "bpm": "85–120",
+      "energy": 84,
+      "tagline": "十二小节踩上放克的点，吉他开始切分。",
+      "description": "1960年代末，James Brown 的放克节奏传入蓝调俱乐部：吉他手把十二小节切成短促的切分，鼓手收紧底鼓军鼓，铜管只留几个短句。Freddie King 的《Going Down》与 Albert Collins 的冰锥音色，让布鲁斯有了舞池体格。",
+      "traits": [
+        "切分吉他",
+        "铜管短句",
+        "紧实鼓点",
+        "舞池律动"
+      ],
+      "artists": [
+        "Freddie King",
+        "Albert Collins",
+        "Johnny \"Guitar\" Watson"
+      ],
+      "why": "放克布鲁斯把蓝调的叹息换成一记眼神：它证明十二小节只要换一套节奏组，就能让人先点头。它连接了蓝调、灵魂乐与放克，也是后来蓝调摇滚现场最常借用的引擎。",
+      "track": {
+        "title": "Going Down",
+        "artist": "Freddie King",
+        "year": 1971,
+        "note": "听吉他与铜管砸下的短 riff，鼓手每拍都留出空隙；King 的独奏不急着跑，每个音都咬在放克缝隙里，让人忍不住点头。"
+      },
+      "also": [
+        {
+          "title": "Frosty",
+          "artist": "Albert Collins",
+          "year": 1962
+        },
+        {
+          "title": "A Real Mother for Ya",
+          "artist": "Johnny \"Guitar\" Watson",
+          "year": 1977
+        }
+      ]
+    },
+    {
+      "id": "acoustic-blues-revival",
+      "name": "原声布鲁斯复兴",
+      "en": "Acoustic Blues Revival",
+      "branch": "摇滚与当代",
+      "branchEn": "Rock & Modern",
+      "era": "1960s–1970s",
+      "origin": "纽波特 · 剑桥 · 纽约",
+      "bpm": "65–120",
+      "energy": 46,
+      "tagline": "民谣节把老乐手请回舞台，木吉他重新开口。",
+      "description": "1960年代，美国民谣复兴让年轻听众顺着唱片去南方寻找战前布鲁斯乐手：Mississippi John Hurt 与 Skip James 在消失多年后被请回纽波特民谣节。Taj Mahal 等新人把指弹与滑棒重新摆回木吉他，让原声布鲁斯从档案变成现场。",
+      "traits": [
+        "木吉他指弹",
+        "民谣节舞台",
+        "老乐手复出",
+        "传统口传"
+      ],
+      "artists": [
+        "Mississippi John Hurt",
+        "Skip James",
+        "Taj Mahal"
+      ],
+      "why": "原声布鲁斯复兴把被电声遗忘的第一代乐手重新推上舞台，也让年轻人明白布鲁斯不止是摇滚的前史。它保住一套靠耳朵与手指传承的技艺，让老唱片里的人听见掌声。",
+      "track": {
+        "title": "Death Letter",
+        "artist": "Son House",
+        "year": 1965,
+        "note": "听 Son House 只用一把木吉他，把一封死讯唱成一场审判；滑棒横冲直撞，节拍越推越紧，那份愤怒比电吉他更不留情。"
+      },
+      "also": [
+        {
+          "title": "Hard Time Killin' Floor Blues",
+          "artist": "Skip James",
+          "year": 1931
+        },
+        {
+          "title": "Louis Collins",
+          "artist": "Mississippi John Hurt",
+          "year": 1928
+        }
+      ]
+    },
+    {
+      "id": "swamp-rock",
+      "name": "沼泽摇滚",
+      "en": "Swamp Rock",
+      "branch": "摇滚与当代",
+      "branchEn": "Rock & Modern",
+      "era": "1960s–1970s",
+      "origin": "路易斯安那 · 加州",
+      "bpm": "75–130",
+      "energy": 66,
+      "tagline": "把沼泽的湿气灌进摇滚，吉他还带着泥。",
+      "description": "1960年代末，路易斯安那的沼泽布鲁斯、Cajun 舞曲与乡村放克被摇滚乐队重新发现。Tony Joe White 的《Polk Salad Annie》与 Dr. John 的巫毒节奏做出潮湿、松弛又阴森的南方摇滚：颤音吉他、行走贝斯、回声拉满的鼓。",
+      "traits": [
+        "沼泽混响",
+        "颤音吉他",
+        "南方叙事",
+        "乡村放克"
+      ],
+      "artists": [
+        "Creedence Clearwater Revival",
+        "Tony Joe White",
+        "Dr. John"
+      ],
+      "why": "沼泽摇滚把蓝调、乡村与摇滚泡在同一片湿地里，让南方摇滚不只等于响亮吉他。它的松弛与阴湿影响了后来一整代根源摇滚乐队。",
+      "track": {
+        "title": "Born on the Bayou",
+        "artist": "Creedence Clearwater Revival",
+        "year": 1969,
+        "note": "听开头吉他像踩着泥水走进来，鼓和贝斯拖着笨重的拍子；Fogerty 的嗓音带着砂纸质感，把加州乐队唱成路易斯安那传说。"
+      },
+      "also": [
+        {
+          "title": "Polk Salad Annie",
+          "artist": "Tony Joe White",
+          "year": 1969
+        },
+        {
+          "title": "Gris-Gris Gumbo Ya Ya",
+          "artist": "Dr. John",
+          "year": 1968
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "孟菲斯布鲁斯",
+      "en": "Memphis Blues",
+      "desc": "孟菲斯比尔街的蓝调：杂耍乐队、口琴与电吉他汇成城市之声，B.B. King 1951年在此录下首支冠军单曲。",
+      "track": "B.B. King — Three O'Clock Blues (1951)"
+    },
+    {
+      "name": "德州电声布鲁斯",
+      "en": "Texas Electric Blues",
+      "desc": "德州人把电吉他弹成会说话的嗓子：粗弦、长推弦、干净锋利的音色，Freddie King 的器乐曲让整条街都跳起来。",
+      "track": "Freddie King — Hide Away (1961)"
+    },
+    {
+      "name": "皮德蒙特复兴",
+      "en": "Piedmont Blues Revival",
+      "desc": "1960年代，Taj Mahal 等年轻乐手把皮德蒙特指弹重新带回舞台，让盲人歌手的轻快拨弦在民谣与摇滚时代再度流行。",
+      "track": "Taj Mahal — Statesboro Blues (1968)"
+    },
+    {
+      "name": "布鲁斯民谣",
+      "en": "Blues Ballad",
+      "desc": "布鲁斯里的叙事歌谣：一桩命案、一段悲剧或一个游荡者的故事，用简单的吉他和重复的旋律反复咀嚼，像口耳相传的旧新闻。",
+      "track": "Lead Belly — Where Did You Sleep Last Night (1944)"
+    },
+    {
+      "name": "南方摇滚",
+      "en": "Southern Rock",
+      "desc": "1970年代美国南方，乐队把布鲁斯、乡村与摇滚拧成双吉他长跑，Allman Brothers 的即兴让蓝调有了公路味。",
+      "track": "The Allman Brothers Band — Whipping Post (1969)"
+    },
+    {
+      "name": "芝加哥西区布鲁斯",
+      "en": "West Side Blues",
+      "desc": "1950年代芝加哥西区，Magic Sam 与 Otis Rush 用尖锐细长的电吉他取代三角洲滑棒，是芝加哥布鲁斯现代派。",
+      "track": "Magic Sam — All Your Love (1957)"
+    },
+    {
+      "name": "霍库姆布鲁斯",
+      "en": "Hokum Blues",
+      "desc": "1920年代的舞台布鲁斯：双关笑话、轻快小调、吉他与卡祖笛，Tampa Red 与 Georgia Tom 把蓝调演成都市杂耍。",
+      "track": "Tampa Red & Georgia Tom — It's Tight Like That (1928)"
+    },
+    {
+      "name": "沼泽流行",
+      "en": "Swamp Pop",
+      "desc": "路易斯安那南部的法裔青少年把新奥尔良 R&B、乡村与沼泽布鲁斯揉成慢摇情歌，风琴与萨克斯像湿地的暮色。",
+      "track": "Clarence \"Frogman\" Henry — Ain't Got No Home (1956)"
+    }
+  ]
+}

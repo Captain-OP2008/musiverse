@@ -1,0 +1,1156 @@
+{
+  "id": "jazz",
+  "name": "爵士",
+  "en": "JAZZ",
+  "epithet": "即兴与对话的百年实验室",
+  "tagline": "从新奥尔良的游行铜管到纽约的地下室，爵士把每一晚都当作唯一的一晚。",
+  "era": "1900s — 至今",
+  "origin": "美国新奥尔良",
+  "intro": "爵士诞生于新奥尔良的游行、葬礼、舞厅与红灯区，把非洲节奏、布鲁斯哭腔、欧洲和声与拉格泰姆钢琴烩成一门即兴艺术。它先是供人跳舞的流行乐，后来变成需要屏息倾听的前卫实验；它教会二十世纪一件大事——作品可以不写在纸上，而发生在乐手彼此倾听的那一秒。",
+  "manifesto": "乐谱只是起点，真正的歌发生在今晚。",
+  "history": [
+    {
+      "year": "1900s",
+      "title": "新奥尔良的熔炉",
+      "text": "十九世纪末到二十世纪初，新奥尔良作为港口城市，把非洲裔的鼓点与呼应、加勒比海岛的节奏、欧洲铜管与歌剧旋律，连同刚果广场留下的周日鼓声、拉格泰姆和布鲁斯一起，带进社会俱乐部的游行、教堂葬礼与 Storyville 红灯区的酒馆。葬礼去程奏哀歌、回程转成欢快的第二线，乐手在游行和舞厅里边吹边听，围着主旋律轮流接话：小号领奏、单簧管在高音区绕行、长号滑出低音、大号与鼓稳住步伐，几件乐器像在街头聊天般彼此让位。短号手 Buddy Bolden 以洪亮音色和大胆即兴被封为“王”，却没有留下任何录音，他的传说靠乐手口耳相传，把集体合奏推成早期爵士的核心。这套多声部对话后来直接长成新奥尔良爵士与迪克西兰，也留下即兴高于乐谱的基因。"
+    },
+    {
+      "year": "1917",
+      "title": "第一张爵士唱片",
+      "text": "1917年2月，由短号手 Nick LaRocca 带领的新奥尔良白人乐队 Original Dixieland Jass Band 在纽约 Victor 唱片公司录下《Livery Stable Blues》与《Dixie Jass Band One-Step》，这张78转唱片让“jass”一词风靡全国，被视为史上第一张商业爵士唱片。同年11月，市政府在海军压力下关闭 Storyville 红灯区，夜店乐手纷纷沿密西西比河北上芝加哥，也有人转往纽约和洛杉矶。在芝加哥南区，Joe “King” Oliver、Jelly Roll Morton 与年轻的路易斯·阿姆斯特朗（Louis Armstrong）在1920年代录下大量经典，把集体即兴磨成更突出独奏的迪克西兰。唱片业与人口迁移联手，把爵士的圆心从新奥尔良移到北方城市。"
+    },
+    {
+      "year": "1930s–1940s",
+      "title": "摇摆乐的黄金年代",
+      "text": "1930年代，全美电台、点唱机与舞厅把十二到十六人的大乐队送进千家万户：Benny Goodman 借全国广播节目成为“摇摆之王”，1935年在洛杉矶 Palomar 舞厅点燃摇摆狂热，1938年又率乐队登上卡内基音乐厅，让爵士第一次以音乐会形式被严肃聆听。Duke Ellington 在哈莱姆的棉花俱乐部打磨作曲，Count Basie 从堪萨斯城带来松弛的四拍节奏，Glenn Miller 与 Artie Shaw 则把摇摆变成畅销唱片；随之风靡的 Lindy Hop 让整座 Savoy 舞厅都在旋转。二战期间，乐手应征入伍、汽油配给与娱乐税压缩了巡演，1942至1944年的录音禁令又冻结了唱片发行；与此同时，年轻乐手在纽约地下俱乐部酝酿更快的比波普，大乐队的黄金年代由此落幕。"
+    },
+    {
+      "year": "1940s–1960s",
+      "title": "从比波普到自由爵士",
+      "text": "1940年代，Charlie Parker、Dizzy Gillespie 与 Thelonious Monk 在 Minton's Playhouse 与第52街俱乐部，把和弦拆开重组、把速度推到极限，让爵士从舞池走进音乐厅。战后，Miles Davis 的九重奏以克制编曲开启冷爵士，Art Blakey 与 Horace Silver 用福音和布鲁斯把比波普喂成硬波普，Blue Note、Prestige 等厂牌则把这批声音录成经典。1959年，Davis 的《Kind of Blue》与 Coltrane 把即兴从频繁换和弦转向调式，Ornette Coleman、Cecil Taylor 与 Sun Ra 则拆掉和弦与节拍，掀起自由爵士。纽波特爵士节与国务院的海外巡演把爵士推向世界，它由此成为战后美国最具野心的文化名片。"
+    },
+    {
+      "year": "1970s–至今",
+      "title": "融合、守成与再生",
+      "text": "1960年代末，Miles Davis 在《Bitches Brew》里把电钢琴、失真吉他和摇滚鼓组请进录音室；七十年代，他的旧部各自组队，Weather Report、Mahavishnu Orchestra 与 Herbie Hancock 把爵士和声、放克律动和合成器熔成融合爵士，重新赢回排行榜。1980年代后，Wynton Marsalis 等新传统主义者扶正比波普与硬波普，1987年创办的林肯中心爵士乐项目又把大乐队与教育制度化，为爵士立下正典。与此同时，伦敦的 Steam Down、Ezra Collective 与 Shabaka Hutchings 把加勒比节奏、电子与嘻哈语汇带回俱乐部，Kamasi Washington 的《The Epic》则让爵士与当代流行重新对话。融合、守成与再生彼此拉扯，让爵士在流媒体时代不断长出新枝。"
+    }
+  ],
+  "dna": {
+    "bpm": "60–220",
+    "energy": 64,
+    "groove": 72,
+    "acoustic": 62,
+    "experiment": 88,
+    "dance": 64
+  },
+  "instruments": [
+    "小号",
+    "萨克斯",
+    "钢琴",
+    "低音提琴",
+    "爵士鼓",
+    "单簧管"
+  ],
+  "keywords": [
+    "即兴",
+    "摇摆感",
+    "呼应对话",
+    "拟声吟唱",
+    "标准和弦"
+  ],
+  "didYouKnow": "1959年的《Take Five》用罕见的五拍子写成，却成了第一张销量破百万的爵士单曲。它让无数原本不听爵士的人发现：原来数着五拍子，也能在舞池里晃得津津有味。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "先听 Louis Armstrong 的小号怎样像人声一样说话，把一句旋律吹成一段独白；再找三十年代的大乐队唱片，让身体先跟上摇摆的拍子。"
+    },
+    {
+      "title": "再听什么",
+      "text": "接着钻进小编制：听钢琴、贝斯与鼓怎样互相递话，再听 John Coltrane 把一句简单旋律拆成瀑布。试着只盯着贝斯听一整曲，再回到旋律。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "new-orleans-jazz",
+      "name": "新奥尔良爵士",
+      "en": "New Orleans Jazz",
+      "branch": "传统与摇摆",
+      "branchEn": "Early Jazz & Swing",
+      "era": "1900s–1920s",
+      "origin": "新奥尔良",
+      "bpm": "80–160",
+      "energy": 70,
+      "tagline": "铜管走上街头，悲伤和狂欢用同一支队伍。",
+      "description": "1900年前后，新奥尔良的游行、葬礼、舞厅与红灯区夜店是它的摇篮。小号领奏，单簧管在高音区绕行，长号滑出低音，大号与鼓把步伐踩实，乐手围着主旋律轮流接话，形成热闹的集体即兴。Louis Armstrong 把它磨成艺术，又把它带向独奏的时代。",
+      "traits": [
+        "集体即兴",
+        "铜管合奏",
+        "两拍感",
+        "葬礼与游行"
+      ],
+      "artists": [
+        "Louis Armstrong",
+        "King Oliver",
+        "Jelly Roll Morton"
+      ],
+      "why": "新奥尔良爵士定义了乐团如何对话：小号提问，单簧管回答，长号和鼓在下面推波助澜。它把即兴从装饰变成核心，此后一百年的爵士都在这套逻辑上继续加码。",
+      "track": {
+        "title": "West End Blues",
+        "artist": "Louis Armstrong",
+        "year": 1928,
+        "note": "开头那段小号华彩像闪电劈开寂静，随后乐队稳稳落下；Armstrong 的拟声吟唱与四拍摇摆感，让爵士从此有了自己的语法。"
+      },
+      "also": [
+        {
+          "title": "Potato Head Blues",
+          "artist": "Louis Armstrong",
+          "year": 1927
+        },
+        {
+          "title": "Black Bottom Stomp",
+          "artist": "Jelly Roll Morton",
+          "year": 1926
+        }
+      ]
+    },
+    {
+      "id": "swing",
+      "name": "摇摆乐",
+      "en": "Swing",
+      "branch": "传统与摇摆",
+      "branchEn": "Early Jazz & Swing",
+      "era": "1930s–1940s",
+      "origin": "纽约与芝加哥",
+      "bpm": "110–200",
+      "energy": 88,
+      "tagline": "整座舞厅都在跟着铜管一起呼吸。",
+      "description": "1930年代，美国靠广播和舞厅找到了节拍上的解药：十二到十六人的大乐队用萨克斯连奏、铜管齐奏和四拍摇摆，把爵士变成最主流的流行舞曲。Benny Goodman 被称为‘摇摆之王’，Duke Ellington 则把它写成精密的作曲艺术，既适合跳舞也值得细听。",
+      "traits": [
+        "大乐队编制",
+        "四拍摇摆",
+        "齐奏与呼应",
+        "舞厅社交"
+      ],
+      "artists": [
+        "Duke Ellington",
+        "Count Basie",
+        "Benny Goodman"
+      ],
+      "why": "摇摆乐把爵士推上最大的舞台，也把它训练成关于时间感的艺术：同样的八分音符，怎么落得让人想起身跳舞，全靠乐手默契。它奠定了大乐队和流行编曲的节奏直觉。",
+      "track": {
+        "title": "Sing, Sing, Sing",
+        "artist": "Benny Goodman",
+        "year": 1937,
+        "note": "听 Gene Krupa 的鼓如何从铺垫一路烧到爆裂，铜管与萨克斯像接力一样反复冲刺；这支曲子把舞曲的兴奋值推到极限。"
+      },
+      "also": [
+        {
+          "title": "One O'Clock Jump",
+          "artist": "Count Basie",
+          "year": 1937
+        },
+        {
+          "title": "Take the 'A' Train",
+          "artist": "Duke Ellington",
+          "year": 1941
+        }
+      ]
+    },
+    {
+      "id": "ragtime",
+      "name": "拉格泰姆",
+      "en": "Ragtime",
+      "branch": "传统与摇摆",
+      "branchEn": "Early Jazz & Swing",
+      "era": "1890s–1910s",
+      "origin": "圣路易斯 · 塞达利亚",
+      "bpm": "70–110",
+      "energy": 56,
+      "tagline": "左手蹦跳，右手切分，钢琴开始说俏皮话。",
+      "description": "1890年代，黑人钢琴手把进行曲拆成切分旋律，左手在低音与和弦间蹦跳，右手不断把重音挪到弱拍。Scott Joplin 1899年的《Maple Leaf Rag》卖出上百万份乐谱。它严格按谱演奏、几乎不即兴，却是最早的全国性流行狂热。",
+      "traits": [
+        "切分旋律",
+        "蹦跳低音",
+        "钢琴独奏",
+        "照谱演奏"
+      ],
+      "artists": [
+        "Scott Joplin",
+        "James Scott",
+        "Joseph Lamb"
+      ],
+      "why": "拉格泰姆是爵士的直系前身：它把非洲裔的切分节奏写进欧洲钢琴曲式，让美国第一次有了风靡世界的本土流行乐。没有它，就没有跨步钢琴与爵士钢琴语言。",
+      "track": {
+        "title": "Maple Leaf Rag",
+        "artist": "Scott Joplin",
+        "year": 1899,
+        "note": "听右手把重音一次次提前，让旋律像踩到香蕉皮一样打滑，左手却稳稳地在低音与和弦间跳跃；全曲没有一秒即兴，却处处是弹性。"
+      },
+      "also": [
+        {
+          "title": "The Entertainer",
+          "artist": "Scott Joplin",
+          "year": 1902
+        },
+        {
+          "title": "Frog Legs Rag",
+          "artist": "James Scott",
+          "year": 1906
+        }
+      ]
+    },
+    {
+      "id": "dixieland",
+      "name": "迪克西兰",
+      "en": "Dixieland",
+      "branch": "传统与摇摆",
+      "branchEn": "Early Jazz & Swing",
+      "era": "1910s–1920s",
+      "origin": "新奥尔良 · 芝加哥",
+      "bpm": "100–180",
+      "energy": 82,
+      "tagline": "小号领头，全队接力，热热闹闹往前冲。",
+      "description": "1917年，新奥尔良白人乐队 Original Dixieland Jass Band 录下史上第一张爵士唱片。1920年代芝加哥的 Bix Beiderbecke 把它变成短小独奏接力，1940年代又掀起传统复兴；它比新奥尔良爵士更快、更爱炫技。",
+      "traits": [
+        "集体复调",
+        "短促独奏",
+        "两拍律动",
+        "高亢合奏"
+      ],
+      "artists": [
+        "Original Dixieland Jass Band",
+        "Bix Beiderbecke",
+        "Eddie Condon"
+      ],
+      "why": "迪克西兰把爵士送进唱片业，也定下小乐队集体即兴的玩法：每件乐器都能轮流站到聚光灯下。它后来被复兴成传统爵士的招牌，让早期爵士的声音保存至今。",
+      "track": {
+        "title": "Livery Stable Blues",
+        "artist": "Original Dixieland Jass Band",
+        "year": 1917,
+        "note": "听乐手用乐器模仿马嘶、牛叫和鸡鸣，乐队挤在一起各有各的线；录音粗糙得像从留声机传来，热闹正是爵士第一次被刻进唱片。"
+      },
+      "also": [
+        {
+          "title": "Singin' the Blues",
+          "artist": "Bix Beiderbecke & Frankie Trumbauer",
+          "year": 1927
+        },
+        {
+          "title": "At the Jazz Band Ball",
+          "artist": "Original Dixieland Jass Band",
+          "year": 1917
+        }
+      ]
+    },
+    {
+      "id": "big-band",
+      "name": "大乐队",
+      "en": "Big Band",
+      "branch": "传统与摇摆",
+      "branchEn": "Early Jazz & Swing",
+      "era": "1920s–至今",
+      "origin": "纽约 · 堪萨斯城",
+      "bpm": "90–200",
+      "energy": 84,
+      "tagline": "萨克斯、铜管、节奏组，三排人马一起呼吸。",
+      "description": "1920年代，Duke Ellington 等人把乐队分成萨克斯、铜管与节奏三组，用写好的编曲代替各吹各的。大乐队既是舞厅发动机，也是作曲实验室：从 Count Basie 的堪萨斯城节奏到现代爵士大乐团，它靠齐奏、呼应和留白造出个体做不到的厚度。",
+      "traits": [
+        "三组编制",
+        "写谱编曲",
+        "声部齐奏",
+        "独奏留白"
+      ],
+      "artists": [
+        "Duke Ellington",
+        "Count Basie",
+        "Thad Jones"
+      ],
+      "why": "大乐队是爵士的管弦乐思维：它让作曲家像调配颜料一样安排十几件乐器，也让独奏者在整齐的墙面前格外锋利。它养大了流行编曲、电影配乐与后来的大乐团传统。",
+      "track": {
+        "title": "Moten Swing",
+        "artist": "Bennie Moten's Kansas City Orchestra",
+        "year": 1932,
+        "note": "先听钢琴与鼓把轻松的两拍摇摆铺开，萨克斯和铜管一组组叠上来；没有炫技独奏，乐队的呼吸就是主角，堪萨斯城的声音从此定型。"
+      },
+      "also": [
+        {
+          "title": "In the Mood",
+          "artist": "Glenn Miller",
+          "year": 1939
+        },
+        {
+          "title": "Four Brothers",
+          "artist": "Woody Herman & His Orchestra",
+          "year": 1947
+        }
+      ]
+    },
+    {
+      "id": "gypsy-jazz",
+      "name": "吉普赛爵士",
+      "en": "Gypsy Jazz",
+      "branch": "传统与摇摆",
+      "branchEn": "Early Jazz & Swing",
+      "era": "1930s–1950s",
+      "origin": "巴黎",
+      "bpm": "120–220",
+      "energy": 84,
+      "tagline": "两把吉他一把小提琴，在巴黎咖啡馆点火。",
+      "description": "1930年代，巴黎的吉普赛吉他手 Django Reinhardt 与小提琴家 Stéphane Grappelli 组成五重奏，把美国摇摆乐改写成全原声的室内摇摆：一把吉他像鼓点般上下扫弦，另一把弹快速单音，小提琴领舞，不用鼓。",
+      "traits": [
+        "原声吉他",
+        "快速拨弦",
+        "小提琴主奏",
+        "无鼓摇摆"
+      ],
+      "artists": [
+        "Django Reinhardt",
+        "Stéphane Grappelli",
+        "The Rosenberg Trio"
+      ],
+      "why": "摇摆不必靠大乐队：几把原声吉他和一把小提琴，就能把巴黎的咖啡馆变成舞池。Django 用两根手指重造吉他，这种风格成了全球吉他手最热衷的摇摆语言。",
+      "track": {
+        "title": "Minor Swing",
+        "artist": "Django Reinhardt & Stéphane Grappelli",
+        "year": 1937,
+        "note": "听 Django 用两根手指甩出飞速乐句，Grappelli 在屋顶追着跑；切分的副歌节奏，是吉普赛爵士的暗号。"
+      },
+      "also": [
+        {
+          "title": "Nuages",
+          "artist": "Django Reinhardt",
+          "year": 1940
+        },
+        {
+          "title": "Limehouse Blues",
+          "artist": "Django Reinhardt & Stéphane Grappelli",
+          "year": 1936
+        }
+      ]
+    },
+    {
+      "id": "bebop",
+      "name": "比波普",
+      "en": "Bebop",
+      "branch": "比波普与现代",
+      "branchEn": "Bebop & Modern",
+      "era": "1940s",
+      "origin": "纽约哈莱姆与第52街",
+      "bpm": "160–320",
+      "energy": 92,
+      "tagline": "速度即自由：把舞池让给耳朵。",
+      "description": "1940年代初，Charlie Parker 与 Dizzy Gillespie 在哈莱姆和 52 街的俱乐部里把和弦拆开重组，用更快的速度、更复杂的和声与不规则鼓点即兴。乐队缩成五重奏编制，主题只是即兴的暗号，观众不再跳舞，而是凑近舞台，听乐手们灵光四溅。",
+      "traits": [
+        "高速即兴",
+        "复杂和声",
+        "重音错位",
+        "小编制"
+      ],
+      "artists": [
+        "Charlie Parker",
+        "Dizzy Gillespie",
+        "Thelonious Monk"
+      ],
+      "why": "比波普是爵士的现代主义宣言：它把爵士从娱乐业里拉出来，变成专注聆听的艺术。乐手第一次主导创作与版权，后来的冷爵士、硬波普与自由爵士，都视它为必修课。",
+      "track": {
+        "title": "Ko-Ko",
+        "artist": "Charlie Parker",
+        "year": 1945,
+        "note": "听 Parker 如何把和弦拆得七零八落又严丝合缝，鼓手的碎拍在底下不停点火；主题只是暗号，真正的好戏全在即兴里。"
+      },
+      "also": [
+        {
+          "title": "Salt Peanuts",
+          "artist": "Dizzy Gillespie",
+          "year": 1945
+        },
+        {
+          "title": "'Round Midnight",
+          "artist": "Thelonious Monk",
+          "year": 1947
+        }
+      ]
+    },
+    {
+      "id": "cool-jazz",
+      "name": "冷爵士",
+      "en": "Cool Jazz",
+      "branch": "比波普与现代",
+      "branchEn": "Bebop & Modern",
+      "era": "1950s",
+      "origin": "美国西海岸",
+      "bpm": "80–160",
+      "energy": 45,
+      "tagline": "把火调小：克制是另一种高级。",
+      "description": "1950年代，Chet Baker 与 Dave Brubeck 在西海岸把爵士发展成一种轻盈、冷静、带室内乐色彩的音乐。音量更小，编曲也更讲究，乐手不再急着证明手速，而是用留白、长音和松弛的对话让和声发光，因此人们也把它称作西海岸爵士。",
+      "traits": [
+        "克制音色",
+        "室内乐编曲",
+        "留白对话",
+        "西海岸气质"
+      ],
+      "artists": [
+        "Miles Davis",
+        "Chet Baker",
+        "Dave Brubeck"
+      ],
+      "why": "冷爵士给爵士装上了轻柔档位：不用靠音量和速度也能制造张力，编曲、音色与留白可以成为主角。它影响电影配乐、波萨诺瓦与氛围音乐，也让安静成为爵士的态度。",
+      "track": {
+        "title": "Take Five",
+        "artist": "The Dave Brubeck Quartet",
+        "year": 1959,
+        "note": "先跟着数那五拍子的钢琴与鼓：萨克斯像在光滑冰面上散步，鼓点在底下悄悄换挡；听似轻松随意，其实每一步都踩得精准。"
+      },
+      "also": [
+        {
+          "title": "My Funny Valentine",
+          "artist": "Chet Baker",
+          "year": 1954
+        },
+        {
+          "title": "Line for Lyons",
+          "artist": "Gerry Mulligan Quartet",
+          "year": 1952
+        }
+      ]
+    },
+    {
+      "id": "hard-bop",
+      "name": "硬波普",
+      "en": "Hard Bop",
+      "branch": "比波普与现代",
+      "branchEn": "Bebop & Modern",
+      "era": "1950s–1960s",
+      "origin": "纽约",
+      "bpm": "100–200",
+      "energy": 84,
+      "tagline": "把福音、布鲁斯和汗水重新灌回比波普。",
+      "description": "五十年代中期，比波普变得过于精巧冷淡，鼓手 Art Blakey 与钢琴家 Horace Silver 把福音的五声音阶、布鲁斯的泥土味和放克鼓点重新灌回爵士，做出硬朗滚烫、教人忍不住点头的音乐。它有街头的汗味，也不丢复杂的和声骨架。",
+      "traits": [
+        "福音布鲁斯",
+        "放克鼓点",
+        "炽热独奏",
+        "五重奏"
+      ],
+      "artists": [
+        "Art Blakey",
+        "Horace Silver",
+        "Clifford Brown"
+      ],
+      "why": "硬波普是爵士结实的肌肉：它把比波普的复杂和声与福音、布鲁斯的情感拧在一起，不故弄玄虚，也不讨好舞池。它催生了被采样的经典，证明深度和好听并不矛盾。",
+      "track": {
+        "title": "Moanin'",
+        "artist": "Art Blakey & The Jazz Messengers",
+        "year": 1958,
+        "note": "听那几句简单的福音式呼应主题如何一把抓住你，小号与萨克斯随后轮番独奏，鼓手的滚奏始终像在布道，把整间录音室烧得滚烫。"
+      },
+      "also": [
+        {
+          "title": "Song for My Father",
+          "artist": "Horace Silver",
+          "year": 1964
+        },
+        {
+          "title": "The Sidewinder",
+          "artist": "Lee Morgan",
+          "year": 1964
+        }
+      ]
+    },
+    {
+      "id": "modal-jazz",
+      "name": "调式爵士",
+      "en": "Modal Jazz",
+      "branch": "比波普与现代",
+      "branchEn": "Bebop & Modern",
+      "era": "1950s–1960s",
+      "origin": "纽约",
+      "bpm": "70–150",
+      "energy": 56,
+      "tagline": "少换几个和弦，多给旋律一片旷野。",
+      "description": "五十年代末，Miles Davis 尝试一种更慢的写法：整段只停在一两个调式上，乐手不再每两小节追着和弦跑。1959年的《So What》与 John Coltrane 的作品把它推向成熟：即兴从拆和弦变成在音阶上搭建筑，留白、长音与重复动机成了新的力量。",
+      "traits": [
+        "调式即兴",
+        "缓慢和声",
+        "长音留白",
+        "重复动机"
+      ],
+      "artists": [
+        "Miles Davis",
+        "John Coltrane",
+        "McCoy Tyner"
+      ],
+      "why": "调式爵士给即兴换了操作系统：和弦不再频繁变换，乐手要靠旋律、音色、节奏和结构造出张力。它让爵士慢下来却辽阔，铺好了极简主义、氛围音乐与现场即兴的路。",
+      "track": {
+        "title": "So What",
+        "artist": "Miles Davis",
+        "year": 1959,
+        "note": "贝斯与鼓、钢琴的开场像一次深呼吸，Miles 用极简的音符吹出主题；即兴里乐句都在多利亚音阶上雕刻，冷静却步步紧逼。"
+      },
+      "also": [
+        {
+          "title": "My Favorite Things",
+          "artist": "John Coltrane",
+          "year": 1961
+        },
+        {
+          "title": "Maiden Voyage",
+          "artist": "Herbie Hancock",
+          "year": 1965
+        }
+      ]
+    },
+    {
+      "id": "post-bop",
+      "name": "后波普",
+      "en": "Post-Bop",
+      "branch": "比波普与现代",
+      "branchEn": "Bebop & Modern",
+      "era": "1960s–1970s",
+      "origin": "纽约",
+      "bpm": "90–200",
+      "energy": 74,
+      "tagline": "把比波普、调式与自由揉在一起，不再站队。",
+      "description": "1960年代，一批听遍比波普与自由爵士的年轻乐手不再归属单一流派：Wayne Shorter 的和声更隐晦，Herbie Hancock 把放克节奏带进即兴，McCoy Tyner 用四度和弦堆出厚重音响。这种开放而精密的音乐由此得名后波普。",
+      "traits": [
+        "开放曲式",
+        "半音和声",
+        "弹性节奏组",
+        "自由与调式"
+      ],
+      "artists": [
+        "Wayne Shorter",
+        "Herbie Hancock",
+        "McCoy Tyner"
+      ],
+      "why": "后波普是六十年代爵士的成人礼：它把前十年的流派成果全收进来，却不为任何一派守门。它既保持比波普的锋刃，又容许自由与放克进入，是理解当代即兴的钥匙。",
+      "track": {
+        "title": "Cantaloupe Island",
+        "artist": "Herbie Hancock",
+        "year": 1964,
+        "note": "听那八个音的主题像魔咒一样反复，钢琴底下只有鼓和贝斯在推；空间又空又紧，蓝调、调式与放克的交界，被这首曲子画出了地图。"
+      },
+      "also": [
+        {
+          "title": "Speak No Evil",
+          "artist": "Wayne Shorter",
+          "year": 1966
+        },
+        {
+          "title": "Passion Dance",
+          "artist": "McCoy Tyner",
+          "year": 1967
+        }
+      ]
+    },
+    {
+      "id": "soul-jazz",
+      "name": "灵魂爵士",
+      "en": "Soul Jazz",
+      "branch": "比波普与现代",
+      "branchEn": "Bebop & Modern",
+      "era": "1950s–1970s",
+      "origin": "纽约 · 孟菲斯",
+      "bpm": "80–130",
+      "energy": 76,
+      "tagline": "风琴拉满，节拍放慢，爵士开始跟着点头。",
+      "description": "1950年代中期，灵魂爵士从硬波普旁边长出来：福音式呼应、稳健鼓点、短小好记的 riff，配上能同时弹贝斯与和弦的哈蒙德风琴。Jimmy Smith 与 Cannonball Adderley 把它送进流行榜，既适合凝神，也适合在深夜酒吧点头。",
+      "traits": [
+        "哈蒙德风琴",
+        "放克鼓点",
+        "riff主题",
+        "福音和声"
+      ],
+      "artists": [
+        "Jimmy Smith",
+        "Cannonball Adderley",
+        "Booker T. & the M.G.'s"
+      ],
+      "why": "灵魂爵士把爵士从需要凝神的音乐拉回可以摇摆的音乐：风琴和鼓一起点头，旋律简单到能跟着哼。它让爵士在六十年代重回 R&B 与舞池，也成为今日采样的宝库。",
+      "track": {
+        "title": "Green Onions",
+        "artist": "Booker T. & the M.G.'s",
+        "year": 1962,
+        "note": "听风琴先抛出四小节循环，吉他补上锋利的单音线；鼓和贝斯几乎不动，只把每个重音踩实。整首歌两分多钟，没人舍得按下暂停。"
+      },
+      "also": [
+        {
+          "title": "Mercy, Mercy, Mercy",
+          "artist": "Cannonball Adderley",
+          "year": 1966
+        },
+        {
+          "title": "Cold Duck Time",
+          "artist": "Eddie Harris & Les McCann",
+          "year": 1969
+        }
+      ]
+    },
+    {
+      "id": "free-jazz",
+      "name": "自由爵士",
+      "en": "Free Jazz",
+      "branch": "自由与前卫",
+      "branchEn": "Avant-Garde & Free",
+      "era": "1960s",
+      "origin": "纽约与欧洲",
+      "bpm": "50–240",
+      "energy": 78,
+      "tagline": "拆掉和弦、节拍与规则，只剩下当下。",
+      "description": "1950年代末，Ornette Coleman 带着塑料萨克斯在洛杉矶否定固定和弦与节拍；随后 Sun Ra 在纽约把它推向更狂野的疆域。乐手不再按和弦表即兴，而是凭音色、力度与直觉集体对话，一张唱片可以是一整段不间断的集体独奏，欧洲乐手也接过了火把。",
+      "traits": [
+        "无固定和弦",
+        "自由节拍",
+        "集体即兴",
+        "音色实验"
+      ],
+      "artists": [
+        "Ornette Coleman",
+        "Cecil Taylor",
+        "Albert Ayler"
+      ],
+      "why": "自由爵士把自由兑现得最彻底：它取消了和弦表与节拍器的保护，把即兴变成冒险。它未必悦耳，却改变了人们对音乐结构的想象，并启发噪音、实验摇滚与前卫即兴。",
+      "track": {
+        "title": "Free Jazz (Part 1)",
+        "artist": "Ornette Coleman",
+        "year": 1961,
+        "note": "调大音量，听左右声道的双四重奏说话：两支小号、两把萨克斯与两套鼓时而撕咬、时而拥抱，没有和弦表可抓，默契在每次呼吸里。"
+      },
+      "also": [
+        {
+          "title": "Lonely Woman",
+          "artist": "Ornette Coleman",
+          "year": 1959
+        },
+        {
+          "title": "Ghosts: First Variation",
+          "artist": "Albert Ayler",
+          "year": 1964
+        }
+      ]
+    },
+    {
+      "id": "avant-garde-jazz",
+      "name": "先锋爵士",
+      "en": "Avant-Garde Jazz",
+      "branch": "自由与前卫",
+      "branchEn": "Avant-Garde & Free",
+      "era": "1950s–1970s",
+      "origin": "芝加哥 · 纽约",
+      "bpm": "50–220",
+      "energy": 72,
+      "tagline": "规则被重新发明，乐器发出从未有过的声音。",
+      "description": "先锋爵士比自由即兴更宽：它不只拆掉和弦与节拍，还重新发明演奏本身。芝加哥 AACM 的 Art Ensemble of Chicago 用玩具乐器、小号与打击乐做戏剧化演出；Anthony Braxton 用图形写谱，Sun Ra 把宇宙哲学搬进大乐队。",
+      "traits": [
+        "扩展技法",
+        "图形记谱",
+        "非常规编制",
+        "概念先导"
+      ],
+      "artists": [
+        "Art Ensemble of Chicago",
+        "Anthony Braxton",
+        "Sun Ra"
+      ],
+      "why": "先锋爵士把爵士从一种风格变成一种态度：任何声音、编制与乐谱都可以拿来即兴。它启发了实验摇滚、噪音与先锋古典，也保证了爵士永远有拒绝定型的权利。",
+      "track": {
+        "title": "A Jackson in Your House",
+        "artist": "Art Ensemble of Chicago",
+        "year": 1969,
+        "note": "开头是几声怪叫与零碎口哨，随后小号、萨克斯与贝斯各走各的线；没有和弦也没有主歌，像排练过的恶作剧，却让人记住主题。"
+      },
+      "also": [
+        {
+          "title": "Hat and Beard",
+          "artist": "Eric Dolphy",
+          "year": 1964
+        },
+        {
+          "title": "Space Is the Place",
+          "artist": "Sun Ra",
+          "year": 1973
+        }
+      ]
+    },
+    {
+      "id": "spiritual-jazz",
+      "name": "精神爵士",
+      "en": "Spiritual Jazz",
+      "branch": "自由与前卫",
+      "branchEn": "Avant-Garde & Free",
+      "era": "1960s–1970s",
+      "origin": "纽约 · 洛杉矶",
+      "bpm": "60–140",
+      "energy": 60,
+      "tagline": "把萨克斯当祈祷，一首曲子弹成一场仪式。",
+      "description": "1965年，John Coltrane 的《A Love Supreme》把萨克斯变成祷词；Pharoah Sanders 与 Alice Coltrane 接着用长音、竖琴、诵经和非洲打击乐把冥想推得更远。它停在两三个调式上，用铃铛与长音堆出仪式感。",
+      "traits": [
+        "调式长音",
+        "诵经吟唱",
+        "竖琴与铃",
+        "仪式感铺陈"
+      ],
+      "artists": [
+        "John Coltrane",
+        "Pharoah Sanders",
+        "Alice Coltrane"
+      ],
+      "why": "精神爵士把爵士的野心从技巧转向灵魂：它想在一场演出里造出集体冥想与狂喜。它既是六十年代黑人自由运动的声响，也成了今天新爵士最常回望的源头。",
+      "track": {
+        "title": "The Creator Has a Master Plan",
+        "artist": "Pharoah Sanders",
+        "year": 1969,
+        "note": "别急着等高潮：开头只有铃声、贝斯和重复短句转着，Sanders 的萨克斯像在念经，直到人声唱出主题，空气才突然被点燃。"
+      },
+      "also": [
+        {
+          "title": "A Love Supreme, Pt. 1: Acknowledgement",
+          "artist": "John Coltrane",
+          "year": 1965
+        },
+        {
+          "title": "Journey in Satchidananda",
+          "artist": "Alice Coltrane",
+          "year": 1971
+        }
+      ]
+    },
+    {
+      "id": "european-free-improvisation",
+      "name": "欧洲自由即兴",
+      "en": "European Free Improvisation",
+      "branch": "自由与前卫",
+      "branchEn": "Avant-Garde & Free",
+      "era": "1960s–至今",
+      "origin": "伦敦 · 柏林 · 阿姆斯特丹",
+      "bpm": "50–200",
+      "energy": 66,
+      "tagline": "没有主题也没有和弦，声音自己长成结构。",
+      "description": "1960年代中期，Derek Bailey、Evan Parker 与 Peter Brötzmann 等欧洲乐手不再模仿美国爵士，把即兴从爵士句法与和弦里解放出来：不设主题与节拍，只凭听与回应。这种实践随后传遍欧洲音乐节，形成独立的即兴传统。",
+      "traits": [
+        "纯即兴",
+        "非惯用语汇",
+        "扩展音色",
+        "小厂牌网络"
+      ],
+      "artists": [
+        "Peter Brötzmann",
+        "Derek Bailey",
+        "Evan Parker"
+      ],
+      "why": "欧洲自由即兴把即兴变成独立的艺术，而不是爵士的分支：没有曲式可依，只有当下的听觉与胆量。它影响了实验摇滚与当代古典，证明欧洲也能是前卫的产地。",
+      "track": {
+        "title": "Toward the Margins",
+        "artist": "Evan Parker Electro-Acoustic Ensemble",
+        "year": 1997,
+        "note": "听萨克斯的吐音被电子处理成回声与碎片，鼓、贝斯和采样在四周缓慢移动；没有主题也没有独奏顺序，声音像雾一样聚拢又散开。"
+      },
+      "also": [
+        {
+          "title": "Ode, Pt. I",
+          "artist": "Barry Guy & London Jazz Composers Orchestra",
+          "year": 1972
+        },
+        {
+          "title": "Sparrow Nights",
+          "artist": "Peter Brötzmann & Heather Leigh",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "chamber-jazz",
+      "name": "室内爵士",
+      "en": "Chamber Jazz",
+      "branch": "自由与前卫",
+      "branchEn": "Avant-Garde & Free",
+      "era": "1950s–至今",
+      "origin": "美国 · 欧洲",
+      "bpm": "60–130",
+      "energy": 42,
+      "tagline": "弦乐与萨克斯围坐一圈，把爵士调成室内乐。",
+      "description": "1950年代提出的『第三潮流』让爵士即兴与古典室内乐的编制和曲式握手，Modern Jazz Quartet 与 Jimmy Giuffre 三重奏率先示范。1970年代 ECM 唱片又把它推向更安静透明的方向，弦乐与木管都成了色彩。",
+      "traits": [
+        "弦乐编制",
+        "室内乐动态",
+        "写谱与即兴",
+        "透明音色"
+      ],
+      "artists": [
+        "Modern Jazz Quartet",
+        "Keith Jarrett",
+        "Jimmy Giuffre"
+      ],
+      "why": "室内爵士把爵士从俱乐部的喧闹里抽出来，让音色、编排与沉默成为主角。它没有放弃即兴，反而让即兴在有限编制里更精确，也影响了电影配乐与氛围音乐。",
+      "track": {
+        "title": "The Train and the River",
+        "artist": "The Jimmy Giuffre 3",
+        "year": 1957,
+        "note": "听单簧管、吉他与贝斯怎样互相让路：没有鼓，节奏靠三者间的空隙撑起来，旋律像一条缓缓拐弯的乡间小河，安静却始终向前。"
+      },
+      "also": [
+        {
+          "title": "My Man's Gone Now",
+          "artist": "Bill Evans & Jim Hall",
+          "year": 1962
+        },
+        {
+          "title": "Crystal Silence",
+          "artist": "Chick Corea",
+          "year": 1972
+        }
+      ]
+    },
+    {
+      "id": "free-funk",
+      "name": "自由放克",
+      "en": "Free Funk",
+      "branch": "自由与前卫",
+      "branchEn": "Avant-Garde & Free",
+      "era": "1970s–1980s",
+      "origin": "纽约",
+      "bpm": "90–160",
+      "energy": 80,
+      "tagline": "放克的鼓撞上自由爵士，谁也别想站稳。",
+      "description": "1970年代后期，Ornette Coleman 成立 Prime Time，用两把电吉他、电贝斯与鼓组演奏他称为 harmolodics 的自由放克；1977年的《Dancing in Your Head》把放克节奏和集体即兴焊在一起。",
+      "traits": [
+        "放克贝斯",
+        "双电吉他",
+        "自由集体即兴",
+        "下城能量"
+      ],
+      "artists": [
+        "Ornette Coleman",
+        "Ronald Shannon Jackson",
+        "James \"Blood\" Ulmer"
+      ],
+      "why": "自由放克把自由爵士从抽象高处拽回舞池边缘：保留放克的低音与鼓，却拆掉可预测的段子。它让下城实验音乐有了能摇摆的身体，也为后世说唱采样开了门。",
+      "track": {
+        "title": "Theme from a Symphony (Variation One)",
+        "artist": "Ornette Coleman & Prime Time",
+        "year": 1977,
+        "note": "两把电吉他一左一右拆台，贝斯与鼓死守放克步子；Coleman 的萨克斯在上方翻滚，你很难数拍，身体却能找到晃动的重心。"
+      },
+      "also": [
+        {
+          "title": "Are You Glad to Be in America?",
+          "artist": "James \"Blood\" Ulmer",
+          "year": 1980
+        },
+        {
+          "title": "Defunkt",
+          "artist": "Defunkt",
+          "year": 1980
+        }
+      ]
+    },
+    {
+      "id": "jazz-fusion",
+      "name": "融合爵士",
+      "en": "Jazz Fusion",
+      "branch": "融合与全球",
+      "branchEn": "Fusion & Global",
+      "era": "1970s",
+      "origin": "美国",
+      "bpm": "80–160",
+      "energy": 86,
+      "tagline": "当爵士插上电，放克与摇滚一起冲进来。",
+      "description": "六十年代末，摇滚和放克抢走年轻听众，Miles Davis 把电钢琴、失真吉他与摇滚鼓组塞进爵士；七十年代，前乐手们各自组队，把爵士和声、放克贝斯、摇滚吉他与合成器熔在一起。Weather Report 等乐队让融合爵士既能跳舞又能炫技。",
+      "traits": [
+        "电声编制",
+        "放克律动",
+        "复合节拍",
+        "爵士和声"
+      ],
+      "artists": [
+        "Weather Report",
+        "Herbie Hancock",
+        "Mahavishnu Orchestra"
+      ],
+      "why": "融合爵士是爵士乐成功借血：它从摇滚和放克里拿回律动和年轻听众，却没丢掉爵士的和声与即兴。它喂大了八十年代平滑爵士、酸爵士和今天的器乐放克与数学摇滚。",
+      "track": {
+        "title": "Birdland",
+        "artist": "Weather Report",
+        "year": 1977,
+        "note": "听开头那段合成器奏出的号角式主题如何与贝斯同步冲刺，鼓手把节奏切成一浪一浪；整首歌像一架低空掠过的飞船，精确又兴奋。"
+      },
+      "also": [
+        {
+          "title": "Chameleon",
+          "artist": "Herbie Hancock",
+          "year": 1973
+        },
+        {
+          "title": "Meeting of the Spirits",
+          "artist": "Mahavishnu Orchestra",
+          "year": 1971
+        }
+      ]
+    },
+    {
+      "id": "acid-jazz",
+      "name": "酸爵士",
+      "en": "Acid Jazz",
+      "branch": "融合与全球",
+      "branchEn": "Fusion & Global",
+      "era": "1980s–1990s",
+      "origin": "伦敦",
+      "bpm": "90–125",
+      "energy": 74,
+      "tagline": "老放克唱片叠上嘻哈节拍，舞池复活了爵士。",
+      "description": "1980年代末的伦敦，DJ Gilles Peterson 与 Chris Bangs 把1970年代的放克爵士和嘻哈节拍混着放，『acid jazz』原本半是玩笑，后来成了运动的名字。The Brand New Heavies 等乐队把它带进主流。",
+      "traits": [
+        "放克贝斯线",
+        "嘻哈节拍",
+        "铜管采样",
+        "复古律动"
+      ],
+      "artists": [
+        "The Brand New Heavies",
+        "Incognito",
+        "Jamiroquai"
+      ],
+      "why": "酸爵士把爵士从正典拉回舞池：它让七十年代的放克唱片在采样与俱乐部文化里重新流通，证明爵士和声与即兴能长在流行歌的骨架上，是九十年代都市音乐的黏合剂。",
+      "track": {
+        "title": "Never Stop",
+        "artist": "The Brand New Heavies",
+        "year": 1991,
+        "note": "听切分的放克吉他先开路，鼓机和打击乐随后推上来，铜管只甩几句短句；女声和说唱换手，像深夜伦敦俱乐部里的一场接力。"
+      },
+      "also": [
+        {
+          "title": "Always There",
+          "artist": "Incognito",
+          "year": 1991
+        },
+        {
+          "title": "Cantaloop (Flip Fantasia)",
+          "artist": "Us3",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "jazz-funk",
+      "name": "放克爵士",
+      "en": "Jazz Funk",
+      "branch": "融合与全球",
+      "branchEn": "Fusion & Global",
+      "era": "1970s",
+      "origin": "纽约 · 洛杉矶",
+      "bpm": "95–125",
+      "energy": 82,
+      "tagline": "哇音吉他叠上合成器，爵士一头扎进舞池。",
+      "description": "1970年代初，Herbie Hancock 抛下原声钢琴，用 Head Hunters 的合成器、击弦电琴与哇音吉他做出《Chameleon》；The Crusaders、Roy Ayers 等人也把爵士和声压进深长的放克律动。",
+      "traits": [
+        "哇音吉他",
+        "合成器贝斯",
+        "击弦电琴",
+        "舞池律动"
+      ],
+      "artists": [
+        "Herbie Hancock",
+        "The Crusaders",
+        "Roy Ayers"
+      ],
+      "why": "放克爵士是爵士与黑人流行乐的一次彻底合流：它不炫技，只把和声藏进让人摆动身体的节奏里。它喂大八十年代的酸爵士、嘻哈采样与今天的 Nu Jazz。",
+      "track": {
+        "title": "Everybody Loves the Sunshine",
+        "artist": "Roy Ayers Ubiquity",
+        "year": 1976,
+        "note": "听合成器像太阳升起，鼓和贝斯不肯加速；Roy Ayers 的哼唱与电钢琴把爵士和声包在夏日热气里，简单得让人记一整天。"
+      },
+      "also": [
+        {
+          "title": "Put It Where You Want It",
+          "artist": "The Crusaders",
+          "year": 1972
+        },
+        {
+          "title": "Expansions",
+          "artist": "Lonnie Liston Smith",
+          "year": 1974
+        }
+      ]
+    },
+    {
+      "id": "latin-jazz",
+      "name": "拉丁爵士",
+      "en": "Latin Jazz",
+      "branch": "融合与全球",
+      "branchEn": "Fusion & Global",
+      "era": "1940s–1960s",
+      "origin": "纽约 · 哈瓦那 · 里约",
+      "bpm": "100–180",
+      "energy": 78,
+      "tagline": "爵士的和声遇上拉丁的鼓，舞步停不下来。",
+      "description": "拉丁爵士有两路血脉：1940年代纽约古巴移民带来的节奏，以及1960年代初的巴西波萨诺瓦。Stan Getz 与吉他手 Charlie Byrd 的《Jazz Samba》让巴西节奏风靡美国，Tito Puente 则把古巴鼓点装进爵士小乐队。",
+      "traits": [
+        "克拉维节奏",
+        "康加与天巴鼓",
+        "波萨诺瓦",
+        "铜管合奏"
+      ],
+      "artists": [
+        "Tito Puente",
+        "Cal Tjader",
+        "Stan Getz"
+      ],
+      "why": "拉丁爵士让爵士的和声走出美国，把古巴与巴西的节奏变成即兴的新地基。它证明爵士从一开始就是美洲的音乐，也养大了波萨诺瓦、萨尔萨与整个拉丁流行乐。",
+      "track": {
+        "title": "Desafinado",
+        "artist": "Stan Getz & Charlie Byrd",
+        "year": 1962,
+        "note": "听 Byrd 的尼龙弦吉他铺出波萨诺瓦节拍，Getz 的萨克斯懒懒飘上去；没有鼓，只有沙锤轻晃，像里约海滩的下午。"
+      },
+      "also": [
+        {
+          "title": "Oye Como Va",
+          "artist": "Tito Puente",
+          "year": 1962
+        },
+        {
+          "title": "Soul Sauce",
+          "artist": "Cal Tjader",
+          "year": 1965
+        }
+      ]
+    },
+    {
+      "id": "afro-cuban-jazz",
+      "name": "非洲古巴爵士",
+      "en": "Afro-Cuban Jazz",
+      "branch": "融合与全球",
+      "branchEn": "Fusion & Global",
+      "era": "1940s–1970s",
+      "origin": "哈瓦那 · 纽约",
+      "bpm": "110–200",
+      "energy": 84,
+      "tagline": "非洲的鼓经哈瓦那，在纽约吹进铜管里。",
+      "description": "1940年代，古巴移民把 son 与 mambo 的鼓组带进纽约大乐队，Machito 与编曲家 Mario Bauzá 是开路者；Dizzy Gillespie 1947年与鼓手 Chano Pozo 录下《Manteca》，让铜管学会克拉维。",
+      "traits": [
+        "克拉维节奏",
+        "康加与巴塔",
+        "铜管即兴",
+        "呼应式结构"
+      ],
+      "artists": [
+        "Machito",
+        "Chano Pozo",
+        "Chucho Valdés"
+      ],
+      "why": "非洲古巴爵士是美洲音乐最丰盛的一锅：非洲的鼓、西班牙的旋律、古巴的克拉维与美国爵士和声全在里面。它让乐手把节奏交给身体，成为萨尔萨与拉丁爵士的祖父。",
+      "track": {
+        "title": "Manteca",
+        "artist": "Dizzy Gillespie & His Orchestra",
+        "year": 1947,
+        "note": "听 Chano Pozo 的康加鼓从铜管里钻出来，把乐队往拉丁拍子上拖；小号吹着比波普句子，底下是片哈瓦那街头的鼓声。"
+      },
+      "also": [
+        {
+          "title": "Tanga",
+          "artist": "Machito & His Afro-Cuban Orchestra",
+          "year": 1949
+        },
+        {
+          "title": "Bacalao con Pan",
+          "artist": "Irakere",
+          "year": 1974
+        }
+      ]
+    },
+    {
+      "id": "smooth-jazz",
+      "name": "平滑爵士",
+      "en": "Smooth Jazz",
+      "branch": "融合与全球",
+      "branchEn": "Fusion & Global",
+      "era": "1980s–1990s",
+      "origin": "洛杉矶 · 纽约",
+      "bpm": "70–110",
+      "energy": 48,
+      "tagline": "萨克斯涂上柔光，爵士在电台里变成背景。",
+      "description": "1980年代，美国电台把融合爵士里最柔和的一支单列成格式：1987年洛杉矶电台 KTWV『The Wave』开播，『平滑爵士』从此既是曲风也是节目表。Kenny G 的高音萨克斯、电钢琴与 R&B 鼓机，把爵士和声包进顺耳的流行旋律。",
+      "traits": [
+        "高音萨克斯",
+        "R&B 鼓机",
+        "电钢琴铺底",
+        "电台旋律"
+      ],
+      "artists": [
+        "Grover Washington Jr.",
+        "Kenny G",
+        "George Benson"
+      ],
+      "why": "平滑爵士是爵士史上最畅销也最受争议的一支：即兴被缩到最少，音色与旋律磨到最顺，却让爵士和声在九十年代的电台与商场里继续存在。",
+      "track": {
+        "title": "Just the Two of Us",
+        "artist": "Grover Washington Jr.",
+        "year": 1980,
+        "note": "听高音萨克斯只在句尾轻轻绕一圈，绝不抢人声；电钢琴与鼓机把节奏放得很轻，整首歌舒服得像周末下午，处处是爵士的延续音。"
+      },
+      "also": [
+        {
+          "title": "Songbird",
+          "artist": "Kenny G",
+          "year": 1986
+        },
+        {
+          "title": "Breezin'",
+          "artist": "George Benson",
+          "year": 1976
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "西海岸爵士",
+      "en": "West Coast Jazz",
+      "desc": "1950年代洛杉矶录音室的冷调爵士：编曲精巧、音色干净，Art Pepper 等乐手把加州的松弛感录进一张张经典专辑。",
+      "track": "Art Pepper — You'd Be So Nice to Come Home To (1957)"
+    },
+    {
+      "name": "北欧爵士",
+      "en": "Nordic Jazz",
+      "desc": "1950年代以后，瑞典与挪威乐手把民谣旋律和冰凉的室内音色带进爵士，ECM 唱片让这种安静而辽阔的北方声音传遍世界。",
+      "track": "Jan Johansson — Visa från Utanmyra (1964)"
+    },
+    {
+      "name": "人声爵士",
+      "en": "Vocal Jazz",
+      "desc": "从 Louis Armstrong 的拟声吟唱到 Ella Fitzgerald 的现场即兴，人声始终是爵士最直接的乐器。",
+      "track": "Ella Fitzgerald — Mack the Knife (1960)"
+    },
+    {
+      "name": "新爵士",
+      "en": "Nu Jazz",
+      "desc": "1990年代末兴起，把爵士乐句、灵魂与电子节拍放进同一张唱片，St Germain 与 Jazzanova 是代表。",
+      "track": "St Germain — Rose Rouge (2000)"
+    },
+    {
+      "name": "摇摆复兴",
+      "en": "Swing Revival",
+      "desc": "1990年代末，一群穿复古西装的乐队把跳跃布鲁斯、大乐队和朋克能量混在一起，让摇摆舞重新挤满美国舞池。",
+      "track": "The Brian Setzer Orchestra — Jump, Jive an' Wail (1998)"
+    },
+    {
+      "name": "第三潮流",
+      "en": "Third Stream",
+      "desc": "1950年代 Gunther Schuller 提出第三潮流：让爵士即兴与古典室内乐平起平坐，Modern Jazz Quartet 是代表。",
+      "track": "The Modern Jazz Quartet — Django (1955)"
+    },
+    {
+      "name": "新传统主义",
+      "en": "Neo-Bop",
+      "desc": "1980年代，Wynton Marsalis 等乐手重新扶正比波普与硬波普，反对融合爵士的电子化，掀起新传统主义浪潮。",
+      "track": "Wynton Marsalis — Black Codes (1985)"
+    },
+    {
+      "name": "埃塞俄比亚爵士",
+      "en": "Ethio-Jazz",
+      "desc": "1960年代，Mulatu Astatke 把埃塞俄比亚五声音阶与爵士、拉丁律动混在一起，铜管与颤音琴由此自成一派。",
+      "track": "Mulatu Astatke — Yègellé Tezeta (1969)"
+    }
+  ]
+}

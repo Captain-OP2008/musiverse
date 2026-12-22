@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07080c">
+  <title>MUSIVERSE 声域 · 可聆听的音乐风格星图</title>
+  <meta name="description" content="MUSIVERSE 声域：20 个音乐世界、92 条分支、584 种曲风、164 条延伸支流、584 首真实 30 秒试听。从布鲁斯到 City Pop，从雷鬼到实验声音艺术，一张可以聆听的音乐风格星图。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2307080c'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23d8ff3f' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='12' fill='none' stroke='%23d8ff3f' stroke-width='1.5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23d8ff3f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Bungee&family=UnifrakturCook:wght@700&family=Shrikhand&family=Syne:wght@600;700;800&family=Abril+Fatface&family=Poiret+One&family=Alfa+Slab+One&family=Special+Elite&family=Righteous&family=VT323&family=Titan+One&family=Noto+Serif+SC:wght@400;600;900&family=Noto+Sans+SC:wght@400;500;700;900&family=ZCOOL+XiaoWei&family=ZCOOL+QingKe+HuangYou&family=ZCOOL+KuaiLe&family=Ma+Shan+Zheng&family=Liu+Jian+Mao+Cao&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/home.css">
+  <link rel="stylesheet" href="styles/worlds.css">
+  <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body data-world="">
+  <a class="skip-link" href="#view">跳到主要内容</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div id="world-wipe" class="world-wipe" aria-hidden="true">
+    <div class="wipe-inner">
+      <span class="wipe-index">01</span>
+      <span class="wipe-name">布鲁斯</span>
+      <span class="wipe-en">BLUES</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#/" aria-label="MUSIVERSE 声域 · 返回星图">
+      <span class="brand-disc" aria-hidden="true"><i></i></span>
+      <span class="brand-text"><strong>MUSIVERSE</strong><em>声域</em></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <a href="#/" data-nav="home">星图</a>
+      <a href="#/atlas" data-nav="atlas">曲风罗盘</a>
+      <a href="#/timeline" data-nav="timeline">历史时间线</a>
+      <a href="#/quiz" data-nav="quiz">听歌识曲</a>
+      <a href="#/about" data-nav="about">关于 &amp; 词典</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-btn search-trigger" id="search-trigger" type="button" aria-label="搜索曲风、艺人、曲目">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <span class="header-btn-label">搜索</span>
+        <kbd>⌘K</kbd>
+      </button>
+      <button class="header-btn random-trigger" id="random-trigger" type="button" aria-label="随机降落一个声域" title="随机降落一个声域">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l10 10h3M17 7h3v3M4 17h3l2.5-2.5M14.5 9.5L17 7"/></svg>
+        <span class="header-btn-label">随机降落</span>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <!-- Persistent audio dock -->
+  <aside id="player-dock" class="player-dock" aria-label="正在播放" aria-hidden="true">
+    <div class="dock-progress-mobile"><i id="dock-progress-mobile"></i></div>
+    <button class="dock-cover" id="dock-cover-btn" type="button" aria-label="查看当前曲目详情">
+      <img id="dock-cover" src="" alt="" width="56" height="56">
+    </button>
+    <div class="dock-meta">
+      <span class="dock-family" id="dock-family">BLUES · 三角洲布鲁斯</span>
+      <strong class="dock-title" id="dock-title">—</strong>
+      <span class="dock-artist" id="dock-artist">—</span>
+    </div>
+    <div class="dock-controls">
+      <button class="dock-btn" id="dock-prev" type="button" aria-label="上一首">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 5L8 12l11 7V5z"/></svg>
+      </button>
+      <button class="dock-btn dock-play" id="dock-play" type="button" aria-label="播放">
+        <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7V5z"/></svg>
+        <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+      </button>
+      <button class="dock-btn" id="dock-next" type="button" aria-label="下一首">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 5l11 7L5 19V5z"/></svg>
+      </button>
+    </div>
+    <div class="dock-timeline">
+      <span id="dock-cur">0:00</span>
+      <div class="dock-bar" id="dock-bar" role="slider" aria-label="播放进度" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0" tabindex="0"><i id="dock-progress"></i></div>
+      <span id="dock-dur">0:30</span>
+    </div>
+    <div class="dock-extras">
+      <div class="dock-eq" id="dock-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <button class="dock-icon" id="dock-volume-btn" type="button" aria-label="静音 / 取消静音">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="vol-wave" d="M16 8.5c1.5 1.8 1.5 5.2 0 7M18.5 6c2.8 3.2 2.8 8.8 0 12"/></svg>
+      </button>
+      <input class="dock-volume" id="dock-volume" type="range" min="0" max="1" step="0.01" value="0.85" aria-label="音量">
+      <a class="dock-icon dock-apple" id="dock-apple" href="#" target="_blank" rel="noopener" aria-label="在 Apple Music 查看" title="在 Apple Music 查看">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
+      </a>
+      <button class="dock-icon dock-close" id="dock-close" type="button" aria-label="关闭播放器" title="关闭播放器">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Search command palette -->
+  <div id="search-overlay" class="search-overlay" hidden>
+    <div class="search-backdrop" data-action="close-search"></div>
+    <section class="search-panel" role="dialog" aria-modal="true" aria-label="全站搜索">
+      <div class="search-head">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input id="search-input" type="search" placeholder="搜索曲风、艺人、曲目、词典……" autocomplete="off" spellcheck="false" aria-label="搜索关键词">
+        <button class="search-esc" type="button" data-action="close-search">ESC</button>
+      </div>
+      <div class="search-suggest" id="search-suggest">
+        <span>试试：</span>
+        <button type="button" data-search-fill="City Pop">City Pop</button>
+        <button type="button" data-search-fill="Trap">Trap</button>
+        <button type="button" data-search-fill="失真">失真</button>
+        <button type="button" data-search-fill="Nujabes">Nujabes</button>
+        <button type="button" data-search-fill="蓝调音">蓝调音</button>
+      </div>
+      <div class="search-results" id="search-results" role="listbox"></div>
+      <footer class="search-foot">
+        <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+        <span><kbd>Enter</kbd> 打开</span>
+        <span><kbd>Esc</kbd> 关闭</span>
+        <span class="search-count" id="search-count"></span>
+      </footer>
+    </section>
+  </div>
+
+  <!-- Subgenre detail modal -->
+  <div id="modal-root" class="modal-root" hidden></div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">MUSIVERSE 声域需要启用 JavaScript 才能播放试听与探索曲风星图。</div>
+  </noscript>
+
+  <audio id="global-audio" preload="none"></audio>
+
+  <script src="data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

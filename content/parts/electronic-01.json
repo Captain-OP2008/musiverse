@@ -1,0 +1,1301 @@
+{
+  "family": "electronic",
+  "branches": [
+    {
+      "name": "浩室",
+      "en": "House"
+    },
+    {
+      "name": "科技舞曲",
+      "en": "Techno"
+    },
+    {
+      "name": "迷幻舞曲",
+      "en": "Trance"
+    },
+    {
+      "name": "鼓打贝斯与丛林",
+      "en": "Drum & Bass / Jungle"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "chicago-house",
+      "name": "芝加哥浩室",
+      "en": "Chicago House",
+      "branch": "浩室",
+      "branchEn": "House",
+      "era": "1980s",
+      "origin": "芝加哥",
+      "bpm": "118–128",
+      "energy": 78,
+      "tagline": "仓库、鼓机与灵魂乐采样，浩室从这里出发。",
+      "description": "1980 年代初，芝加哥俱乐部的驻场 DJ 把迪斯科与灵魂乐剪接重排，本地制作人再叠上鼓机与合成器，做出完全服务舞池的声音。1986 年前后，本地厂牌把它压成十二英寸黑胶，Chicago house 由此得名并走向世界。",
+      "traits": [
+        "四四拍鼓机",
+        "灵魂乐采样",
+        "十二英寸混音",
+        "仓库派对"
+      ],
+      "artists": [
+        "Frankie Knuckles",
+        "Marshall Jefferson",
+        "Jamie Principle"
+      ],
+      "why": "芝加哥浩室把舞曲的中心从乐队移到 DJ 与鼓机，确立了十二英寸混音与制作人即作者的语法；没有它，就没有后来的浩室、科技舞曲与电子舞曲工业。",
+      "track": {
+        "title": "Move Your Body",
+        "artist": "Marshall Jefferson",
+        "year": 1986,
+        "note": "福音钢琴与铜管和弦在四四拍上翻滚，人声反复喊着“Move Your Body”；仓库里的狂欢从此有了教堂般的圣歌。"
+      },
+      "also": [
+        {
+          "title": "Your Love",
+          "artist": "Jamie Principle",
+          "year": 1986
+        },
+        {
+          "title": "Jack Your Body",
+          "artist": "Steve \"Silk\" Hurley",
+          "year": 1986
+        }
+      ]
+    },
+    {
+      "id": "deep-house",
+      "name": "深邃浩室",
+      "en": "Deep House",
+      "branch": "浩室",
+      "branchEn": "House",
+      "era": "1980s–1990s",
+      "origin": "芝加哥 · 纽约 · 新泽西",
+      "bpm": "110–124",
+      "energy": 58,
+      "tagline": "把灯调暗，让和弦与低音在夜色里慢慢说话。",
+      "description": "1980 年代中后期，芝加哥的 Larry Heard 用爵士和弦、柔和鼓机与低回贝斯把浩室从仓库拉回卧室；新泽西的 Kerri Chandler 与芝加哥的 Ron Trent 把它磨得更温润，形成深邃浩室的谱系。",
+      "traits": [
+        "爵士和弦",
+        "柔和鼓点",
+        "低回贝斯",
+        "深夜氛围"
+      ],
+      "artists": [
+        "Larry Heard",
+        "Kerri Chandler",
+        "Ron Trent"
+      ],
+      "why": "深邃浩室证明舞曲不必靠巨响取胜：它把爵士和声与灵魂乐的湿度带进机器节拍，让浩室在舞池之外也能成为深夜独处的声音，也启发了 lo-fi house。",
+      "track": {
+        "title": "Can You Feel It",
+        "artist": "Mr. Fingers",
+        "year": 1986,
+        "note": "天真温暖的合成器琶音、低语般的和声与松软鼓点，底下是一条冰凉又柔和的贝斯；它像浩室的第一首摇篮曲，安静却让整代人起舞。"
+      },
+      "also": [
+        {
+          "title": "The Whistle Song",
+          "artist": "Frankie Knuckles",
+          "year": 1991
+        },
+        {
+          "title": "Morning Factory",
+          "artist": "Ron Trent & Chez Damier",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "acid-house",
+      "name": "酸性浩室",
+      "en": "Acid House",
+      "branch": "浩室",
+      "branchEn": "House",
+      "era": "1987–1990s",
+      "origin": "芝加哥",
+      "bpm": "120–130",
+      "energy": 84,
+      "tagline": "TB-303 的酸味尖叫，点燃英国仓库。",
+      "description": "1987 年，芝加哥的 Phuture 用一台二手 Roland TB-303 做出《Acid Tracks》：旋钮拧动时的滑音与尖叫，让浩室第一次带上锋利而迷幻的酸味。1988 年它传到英国，引爆第二次“爱之夏”与仓库锐舞。",
+      "traits": [
+        "TB-303",
+        "滑音共振",
+        "迷幻尖叫",
+        "仓库锐舞"
+      ],
+      "artists": [
+        "Phuture",
+        "DJ Pierre",
+        "Hardfloor"
+      ],
+      "why": "酸性浩室让一台卖不出去的贝斯合成器变成舞曲史上最锋利的声音，也把 1988 年的英国变成通宵仓库狂欢的现场；此后 acid 成了电子乐的迷幻暗号。",
+      "track": {
+        "title": "Acid Tracks",
+        "artist": "Phuture",
+        "year": 1987,
+        "note": "几乎只有鼓机与 TB-303：旋钮慢慢拧开，滑音像电流爬过皮肤，没有旋律却让人头皮发麻，这就是 acid 的原点。"
+      },
+      "also": [
+        {
+          "title": "Your Only Friend",
+          "artist": "Phuture",
+          "year": 1987
+        },
+        {
+          "title": "This Is Acid",
+          "artist": "Maurice",
+          "year": 1988
+        }
+      ]
+    },
+    {
+      "id": "tech-house",
+      "name": "科技浩室",
+      "en": "Tech House",
+      "branch": "浩室",
+      "branchEn": "House",
+      "era": "1990s–2000s",
+      "origin": "伦敦 · 伊维萨",
+      "bpm": "122–128",
+      "energy": 76,
+      "tagline": "浩室的摇摆骨架，装上科技舞曲的冷冽肌肉。",
+      "description": "1990 年代中期，英国制作人把芝加哥浩室的弹跳低音与底特律科技舞曲的冷峻打击乐拼在一起，Terry Francis 等人在伦敦俱乐部里把它磨成两者之间的律动，2000 年代又随极简风潮成为全球俱乐部最耐跳的中间地带。",
+      "traits": [
+        "弹跳低音",
+        "金属打击乐",
+        "循环切片",
+        "极简推进"
+      ],
+      "artists": [
+        "Eddie Amador",
+        "Terry Francis",
+        "Green Velvet"
+      ],
+      "why": "科技浩室把浩室的性感与科技舞曲的纪律调到同一档：它不追求颂歌式的大高潮，却用一条不断滚动的贝斯线撑起整晚舞池，是 DJ 工具箱里最可靠的黏合剂。",
+      "track": {
+        "title": "House Music",
+        "artist": "Eddie Amador",
+        "year": 1997,
+        "note": "深沉贝斯推着冷峻鼓机，男女声交替念出那句“不是每个人都懂浩室”；它把浩室的宣言装进科技舞曲骨架，是科技浩室的国歌。"
+      },
+      "also": [
+        {
+          "title": "The Whistler",
+          "artist": "Claude VonStroke",
+          "year": 2006
+        },
+        {
+          "title": "Flash",
+          "artist": "Green Velvet",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "progressive-house",
+      "name": "前卫浩室",
+      "en": "Progressive House",
+      "branch": "浩室",
+      "branchEn": "House",
+      "era": "1990s",
+      "origin": "英国",
+      "bpm": "124–132",
+      "energy": 74,
+      "tagline": "层层叠加、慢慢蓄力，只为漫长而盛大的释放。",
+      "description": "1990 年代初，英国 DJ 与制作人把浩室、意大利钢琴浩室与德国出神的推进感揉在一起：Sasha 与 John Digweed 用十分钟以上的长曲和双 CD 混音让“渐进”成为美学——贝斯、琶音与和声层层叠加，在俱乐部里缓慢蓄力，再于精确的时刻释放。",
+      "traits": [
+        "长曲结构",
+        "层层叠加",
+        "滚动贝斯",
+        "史诗感"
+      ],
+      "artists": [
+        "Sasha",
+        "John Digweed",
+        "Hernán Cattáneo"
+      ],
+      "why": "前卫浩室把 DJ 从放歌的人变成叙事的作者：它用耐心代替即时高潮，教会一代俱乐部文化如何在一整夜里经营情绪起伏，也直接催生了旋律浩室与前卫出神。",
+      "track": {
+        "title": "Xpander",
+        "artist": "Sasha",
+        "year": 1999,
+        "note": "十一分钟器乐史诗，没有人声：出神式琶音、滚动低音与缓慢抬升的合成器铜管把“渐进”写到极致，是 DJ 的镇店之宝。"
+      },
+      "also": [
+        {
+          "title": "Heaven Scent",
+          "artist": "Bedrock",
+          "year": 1999
+        },
+        {
+          "title": "Strobe",
+          "artist": "deadmau5",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "electro-house",
+      "name": "电音浩室",
+      "en": "Electro House",
+      "branch": "浩室",
+      "branchEn": "House",
+      "era": "2000s",
+      "origin": "法国 · 美国 · 欧洲",
+      "bpm": "126–132",
+      "energy": 90,
+      "tagline": "失真贝斯与巨型合成器，把浩室推上体育场。",
+      "description": "2000 年代初，法国制作人 Benny Benassi 用《Satisfaction》的失真贝斯与机械人声打开新路；随后 Justice、Deadmau5 把粗粝的锯齿波领奏、极限压缩的鼓点与巨大 drop 推向音乐节，成为 EDM 爆发前最直接的燃料。",
+      "traits": [
+        "失真贝斯",
+        "锯齿波领奏",
+        "压缩鼓点",
+        "体育场高潮"
+      ],
+      "artists": [
+        "Benny Benassi",
+        "Justice",
+        "Deadmau5"
+      ],
+      "why": "电音浩室把摇滚式的失真与能量塞进四四拍，制造出 2000 年代末最响亮的体育场时刻；它让电子舞曲从地下俱乐部走进万人场馆，也为 EDM 时代铺路。",
+      "track": {
+        "title": "Satisfaction",
+        "artist": "Benny Benassi",
+        "year": 2002,
+        "note": "粗糙的失真贝斯像电锯般来回拉扯，配上毫无表情的机械女声；简单、粗鲁、重复，却定义了整个 2000 年代的电音浩室。"
+      },
+      "also": [
+        {
+          "title": "Ghosts 'n' Stuff",
+          "artist": "deadmau5 feat. Rob Swire",
+          "year": 2009
+        },
+        {
+          "title": "D.A.N.C.E.",
+          "artist": "Justice",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "french-house",
+      "name": "法式浩室",
+      "en": "French House",
+      "branch": "浩室",
+      "branchEn": "House",
+      "era": "1990s–2000s",
+      "origin": "法国",
+      "bpm": "118–126",
+      "energy": 82,
+      "tagline": "滤波器一开一合，迪斯科在巴黎的霓虹里复活。",
+      "description": "1990 年代中期，巴黎的 Daft Punk、Cassius 与 Stardust 从芝加哥浩室与七十年代迪斯科取材，用采样器切碎老唱片，再让滤波器不断开合，制造呼吸般的起伏，让法式浩室成为千禧年最时髦的舞曲出口。",
+      "traits": [
+        "滤波扫频",
+        "迪斯科采样",
+        "压缩鼓机",
+        "法式浪漫"
+      ],
+      "artists": [
+        "Daft Punk",
+        "Cassius",
+        "Stardust"
+      ],
+      "why": "法式浩室把采样与滤波器变成一种浪漫的乐器：它让七十年代迪斯科在九十年代的巴黎重新发光，也证明舞曲可以既复古又极具未来感，是千禧年电子流行的重要推手。",
+      "track": {
+        "title": "Music Sounds Better with You",
+        "artist": "Stardust",
+        "year": 1998,
+        "note": "一段迪斯科吉他采样、一条不断开合的滤波合成器和一句反复吟唱的标题，三个法国人拼出史上最耐听的浩室流行曲。"
+      },
+      "also": [
+        {
+          "title": "Around the World",
+          "artist": "Daft Punk",
+          "year": 1997
+        },
+        {
+          "title": "Cassius 1999",
+          "artist": "Cassius",
+          "year": 1999
+        }
+      ]
+    },
+    {
+      "id": "detroit-techno",
+      "name": "底特律科技舞曲",
+      "en": "Detroit Techno",
+      "branch": "科技舞曲",
+      "branchEn": "Techno",
+      "era": "1980s–1990s",
+      "origin": "底特律",
+      "bpm": "120–135",
+      "energy": 80,
+      "tagline": "汽车城的废墟上，黑人青年用合成器想象未来。",
+      "description": "1980 年代中期，底特律的 Juan Atkins、Derrick May 与 Kevin Saunderson 把欧洲电子、放克与日本科技产品拼在一起，在卧室里做出科技舞曲，用衰败城市的骄傲与科幻想象，写下区别于芝加哥狂欢的未来之声。",
+      "traits": [
+        "放克贝斯",
+        "科幻想象",
+        "弦乐合成器",
+        "汽车城骄傲"
+      ],
+      "artists": [
+        "Juan Atkins",
+        "Derrick May",
+        "Underground Resistance"
+      ],
+      "why": "底特律科技舞曲不只是舞曲流派，更是一份关于未来的黑人宣言：在被遗忘的工业城市里，少年们用机器写出了希望与逃离，它的冷峻与尊严至今仍是科技舞曲的底色。",
+      "track": {
+        "title": "Knights of the Jaguar",
+        "artist": "DJ Rolando",
+        "year": 1999,
+        "note": "底特律与拉丁节奏的奇妙联姻：吉他般的合成器旋律在深沉鼓点与温暖贝斯上盘旋，没有歌词，却像一幅未来城市夜景。"
+      },
+      "also": [
+        {
+          "title": "Clear",
+          "artist": "Cybotron",
+          "year": 1983
+        },
+        {
+          "title": "Big Fun",
+          "artist": "Inner City",
+          "year": 1988
+        }
+      ]
+    },
+    {
+      "id": "acid-techno",
+      "name": "酸性科技舞曲",
+      "en": "Acid Techno",
+      "branch": "科技舞曲",
+      "branchEn": "Techno",
+      "era": "1990s",
+      "origin": "伦敦 · 柏林",
+      "bpm": "135–150",
+      "energy": 90,
+      "tagline": "303 拧到失真，仓库里只剩尖叫与鼓点。",
+      "description": "1980 年代末，芝加哥的 acid 之声传到欧洲，Liberator DJ 与 Hardfloor 把 TB-303 的共振推到失真，速度提到 140 BPM 以上，配上坚硬鼓机。它比酸性浩室更快、更黑，是伦敦免费派对与柏林仓库里最执拗的机器咆哮。",
+      "traits": [
+        "失真 303",
+        "高速鼓机",
+        "迷幻推进",
+        "仓库硬核"
+      ],
+      "artists": [
+        "Hardfloor",
+        "D.A.V.E. the Drummer",
+        "Emmanuel Top"
+      ],
+      "why": "酸性科技舞曲把酸性浩室的迷幻感炼成更纯粹、更凶猛的机器能量：它没有流行野心，却在过去三十年里持续为地下俱乐部提供最原始、最不讲理的推背感。",
+      "track": {
+        "title": "Acperience 1",
+        "artist": "Hardfloor",
+        "year": 1992,
+        "note": "鼓机像心跳般开场，TB-303 慢慢拧开，共振爬升到近乎失控；它把 acid 从芝加哥带到柏林，是酸性科技舞曲的教科书。"
+      },
+      "also": [
+        {
+          "title": "Higher State of Consciousness",
+          "artist": "Josh Wink",
+          "year": 1995
+        },
+        {
+          "title": "Acid Phase",
+          "artist": "Emmanuel Top",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "minimal-techno",
+      "name": "极简科技舞曲",
+      "en": "Minimal Techno",
+      "branch": "科技舞曲",
+      "branchEn": "Techno",
+      "era": "1990s–2000s",
+      "origin": "底特律 · 柏林",
+      "bpm": "120–130",
+      "energy": 64,
+      "tagline": "把声音削到只剩骨头，剩下的全是律动。",
+      "description": "1990 年代初，Robert Hood 在《Minimal Nation》里把科技舞曲削到只剩鼓、贝斯与几粒合成器点击；柏林与底特律的同侪随后把它变成 2000 年代最时髦的俱乐部语言。少即是多：每个声响都在精确位置，用留白推动身体。",
+      "traits": [
+        "极简编排",
+        "微小音色",
+        "空格留白",
+        "循环推进"
+      ],
+      "artists": [
+        "Robert Hood",
+        "Richie Hawtin",
+        "Basic Channel"
+      ],
+      "why": "极简科技舞曲证明最少的元素可以制造最大的催眠：它把注意力从旋律引向声音的质地与空间的呼吸，深刻影响了 2000 年代欧洲的俱乐部审美与制作观念。",
+      "track": {
+        "title": "Unix",
+        "artist": "Robert Hood",
+        "year": 1994,
+        "note": "鼓机敲击与零星合成器点击像钟表般咬合推进；选自专辑《Minimal Nation》，它用最少的零件证明律动无需装饰。"
+      },
+      "also": [
+        {
+          "title": "Spastik",
+          "artist": "Plastikman",
+          "year": 1993
+        },
+        {
+          "title": "Losing Control",
+          "artist": "DBX",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "dub-techno",
+      "name": "回响科技舞曲",
+      "en": "Dub Techno",
+      "branch": "科技舞曲",
+      "branchEn": "Techno",
+      "era": "1990s",
+      "origin": "柏林 · 底特律",
+      "bpm": "115–130",
+      "energy": 48,
+      "tagline": "和弦沉进回声里，鼓点像雨滴落在空旷厂房。",
+      "description": "1990 年代初，柏林的 Basic Channel 把底特律科技舞曲与牙买加 dub 的混响美学合在一起：和弦被切成短促的切音，沉进无尽延迟与回声，鼓点退到远处。后来底特律的 DeepChord 把它延续成一种潮湿、寒冷而深邃的声音。",
+      "traits": [
+        "回声延迟",
+        "和弦切音",
+        "深沉低频",
+        "潮湿空间"
+      ],
+      "artists": [
+        "Basic Channel",
+        "DeepChord",
+        "Echospace"
+      ],
+      "why": "回响科技舞曲把 dub 的空间感变成主角：它让俱乐部里的声音不再只是向前冲，而是向四周扩散、下沉、回旋，为科技舞曲打开了一条通往氛围与内心的暗道。",
+      "track": {
+        "title": "Phylyps Trak",
+        "artist": "Basic Channel",
+        "year": 1993,
+        "note": "和弦刚出现就被延迟拖进深处，只剩低频在厂房里滚动；它定义了回响科技舞曲的语法——在这里，回声就是旋律。"
+      },
+      "also": [
+        {
+          "title": "Mango Drive",
+          "artist": "Rhythm & Sound",
+          "year": 1996
+        },
+        {
+          "title": "Vantage Isle",
+          "artist": "DeepChord",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "hard-techno",
+      "name": "硬核科技舞曲",
+      "en": "Hard Techno",
+      "branch": "科技舞曲",
+      "branchEn": "Techno",
+      "era": "2000s–2020s",
+      "origin": "欧洲 · 柏林 · 荷兰",
+      "bpm": "150–180",
+      "energy": 95,
+      "tagline": "速度拉满、鼓皮打穿，只为把舞池掀翻。",
+      "description": "2000 年代，德国与荷兰的制作人把科技舞曲的鼓点推到 150 BPM 以上，加入失真底鼓、工业噪音与出神式旋律片段，形成硬派分支。2020 年代，柏林与欧洲的新生代 DJ 又让它以更快、更凶的姿态回潮，成为年轻人宣泄精力的新朋克。",
+      "traits": [
+        "超速底鼓",
+        "失真重拍",
+        "硬派能量",
+        "新派回潮"
+      ],
+      "artists": [
+        "Amelie Lens",
+        "I Hate Models",
+        "Charlotte de Witte"
+      ],
+      "why": "硬核科技舞曲是科技舞曲最不妥协的一面：它用极端速度与失真把身体推向极限，也在 2020 年代吸引新一代锐舞青年，让地下俱乐部重新变得危险而兴奋。",
+      "track": {
+        "title": "Higher",
+        "artist": "Amelie Lens",
+        "year": 2020,
+        "note": "干净底鼓一路重击，暗色合成器与若隐若现的人声盘旋其上，随后全部让位给巨大低频；它浓缩了硬核科技舞曲的暴烈。"
+      },
+      "also": [
+        {
+          "title": "Daydream",
+          "artist": "I Hate Models",
+          "year": 2016
+        },
+        {
+          "title": "Sgadi Li Mi",
+          "artist": "Charlotte de Witte",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "id": "melodic-techno",
+      "name": "旋律科技舞曲",
+      "en": "Melodic Techno",
+      "branch": "科技舞曲",
+      "branchEn": "Techno",
+      "era": "2010s",
+      "origin": "柏林 · 阿姆斯特丹",
+      "bpm": "118–126",
+      "energy": 76,
+      "tagline": "在机器的冷节拍上，铺一条通向星空的长旋律。",
+      "description": "2010 年代初，柏林的 Tale of Us 与 Stephan Bodzin 把科技舞曲的骨架放慢，注入电影配乐般的弦乐、缓慢升腾的合成器与忧郁和声，在伊维萨与阿姆斯特丹的仓库里制造出近乎宗教性的集体情绪，成为俱乐部里最深情的科技舞曲。",
+      "traits": [
+        "电影感和弦",
+        "悠长合成器",
+        "忧郁旋律",
+        "仓库催眠"
+      ],
+      "artists": [
+        "Tale of Us",
+        "Stephan Bodzin",
+        "Maceo Plex"
+      ],
+      "why": "旋律科技舞曲让科技舞曲重新学会流泪：它证明冷峻的机器节拍与人类情感并不矛盾，也让一大批原本只听出神与 EDM 的年轻人重新走进地下俱乐部。",
+      "track": {
+        "title": "Powers of Ten",
+        "artist": "Stephan Bodzin",
+        "year": 2015,
+        "note": "缓慢推开的合成器琶音与厚重贝斯，像宇宙飞船引擎逐级点火；它没有出神的直白爆发，却用电影般的铺陈把舞池带向情绪失重。"
+      },
+      "also": [
+        {
+          "title": "Sky and Sand",
+          "artist": "Paul Kalkbrenner",
+          "year": 2009
+        },
+        {
+          "title": "Conjure Dreams",
+          "artist": "Maceo Plex",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "id": "industrial-techno",
+      "name": "工业科技舞曲",
+      "en": "Industrial Techno",
+      "branch": "科技舞曲",
+      "branchEn": "Techno",
+      "era": "1990s–2010s",
+      "origin": "柏林 · 英国",
+      "bpm": "130–150",
+      "energy": 92,
+      "tagline": "铁锈、噪音与铁锤鼓点，机器在这里露出獠牙。",
+      "description": "1980 年代，Front 242 等乐队已把工业噪音带进舞池；1990 年代，Downwards 厂牌的 Surgeon 与 Regis 把科技舞曲磨成铁锈色的金属撞击。2010 年代，柏林制作人用失真鼓机与幽闭低频让它复兴，成为地下俱乐部最黑暗的一支。",
+      "traits": [
+        "金属撞击",
+        "失真噪音",
+        "幽闭低频",
+        "暗黑氛围"
+      ],
+      "artists": [
+        "Surgeon",
+        "Perc",
+        "Ancient Methods"
+      ],
+      "why": "工业科技舞曲把科技舞曲的机械性推向黑暗的极致：它继承了工业音乐的对抗姿态，又保留了舞池的驱动力，为厌倦甜美 EDM 的一代人提供最冷硬也最痛快的出口。",
+      "track": {
+        "title": "Look What Your Love Has Done to Me",
+        "artist": "Perc feat. Gazelle Twin",
+        "year": 2017,
+        "note": "幽灵般的人声采样漂浮在失真鼓机与金属噪音上；Perc 把工业的压迫感倒进舞池，成为工业科技舞曲复兴的标志。"
+      },
+      "also": [
+        {
+          "title": "Magneze",
+          "artist": "Surgeon",
+          "year": 1994
+        },
+        {
+          "title": "Speak to Me",
+          "artist": "Regis",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "uplifting-trance",
+      "name": "振奋出神",
+      "en": "Uplifting Trance",
+      "branch": "迷幻舞曲",
+      "branchEn": "Trance",
+      "era": "1990s–2000s",
+      "origin": "德国 · 荷兰 · 英国",
+      "bpm": "136–142",
+      "energy": 93,
+      "tagline": "一个 break 之后，整片天空同时亮起。",
+      "description": "1990 年代后期，Paul van Dyk 与 Tiësto、Armin van Buuren 把出神推得更快更亮：高速四四拍之上，是层层叠叠的超级锯齿波主旋律、钢琴间奏与漫长的 break，随后鼓点与贝斯回归，制造全场举手的狂喜。",
+      "traits": [
+        "超级锯齿波",
+        "钢琴间奏",
+        "漫长蓄力",
+        "日出爆发"
+      ],
+      "artists": [
+        "Paul van Dyk",
+        "Armin van Buuren",
+        "Above & Beyond"
+      ],
+      "why": "振奋出神是出神最典型也最动人的形态：它把结构写成一场仪式——铺垫、抽空、再爆发，让成千上万陌生人在同一秒流泪举手，是电子舞曲最接近集体宗教体验的时刻。",
+      "track": {
+        "title": "Airwave",
+        "artist": "Rank 1",
+        "year": 1999,
+        "note": "几乎飞起来的主旋律之后，break 抽走鼓与贝斯，只剩合成器盘旋，再被四四拍推回高潮——振奋出神的公式尽在于此。"
+      },
+      "also": [
+        {
+          "title": "Out of the Blue",
+          "artist": "System F",
+          "year": 1998
+        },
+        {
+          "title": "Adagio for Strings",
+          "artist": "Tiësto",
+          "year": 2005
+        }
+      ]
+    },
+    {
+      "id": "progressive-trance",
+      "name": "前卫出神",
+      "en": "Progressive Trance",
+      "branch": "迷幻舞曲",
+      "branchEn": "Trance",
+      "era": "1990s–2000s",
+      "origin": "英国 · 德国 · 荷兰",
+      "bpm": "128–136",
+      "energy": 76,
+      "tagline": "不急着爆发，让低音与琶音把你慢慢卷进去。",
+      "description": "1990 年代中期，英国的 Sasha 与德国的 Oliver Lieb、Humate 把出神的速度降下来，强调缓慢演变的长曲结构、滚动贝斯与层层叠加的合成器织体，而非直白的旋律爆发。它介于前卫浩室与振奋出神之间，是深夜里更耐听的那种出神。",
+      "traits": [
+        "缓慢演变",
+        "滚动贝斯",
+        "层叠琶音",
+        "长曲结构"
+      ],
+      "artists": [
+        "Oliver Lieb",
+        "Sasha",
+        "Hernán Cattáneo"
+      ],
+      "why": "前卫出神把戏剧性藏在耐心的铺垫里：它不靠主旋律取胜，而是用低音与琶音的细微变化把人慢慢卷入，是深夜舞池里最耐听的催眠剂，也是两种前卫风格间的桥。",
+      "track": {
+        "title": "Netherworld",
+        "artist": "L.S.G.",
+        "year": 1994,
+        "note": "没有抓耳的主旋律，只有滚动推进的贝斯与逐渐浮现的合成器音色；八分钟里它缓慢拧紧发条，是九十年代前卫出神的范本。"
+      },
+      "also": [
+        {
+          "title": "Love Stimulation",
+          "artist": "Humate",
+          "year": 1993
+        },
+        {
+          "title": "Greece 2000",
+          "artist": "Three Drives",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "tech-trance",
+      "name": "科技出神",
+      "en": "Tech Trance",
+      "branch": "迷幻舞曲",
+      "branchEn": "Trance",
+      "era": "1990s–2000s",
+      "origin": "德国 · 英国 · 荷兰",
+      "bpm": "136–142",
+      "energy": 87,
+      "tagline": "硬朗鼓点撞上出神的上升旋律。",
+      "description": "1990 年代末，德国的 Marco V 与荷兰的 Svenson & Gielen 把科技舞曲的硬朗鼓机、酸性贝斯与出神的上升旋律结合。2000 年代，科技出神成为大型出神音乐节最有冲击力的开场武器，比振奋出神更冷、更强调机械感。",
+      "traits": [
+        "硬朗鼓机",
+        "酸性贝斯",
+        "上升旋律",
+        "高能推进"
+      ],
+      "artists": [
+        "Marco V",
+        "Svenson & Gielen",
+        "Simon Patterson"
+      ],
+      "why": "科技出神把出神从甜美的日出拉回工业感的俱乐部：它用科技舞曲的肌肉换掉一部分糖分，让旋律带着攻击性向前冲，成为硬派现场的中坚力量。",
+      "track": {
+        "title": "Godd",
+        "artist": "Marco V",
+        "year": 2002,
+        "note": "粗粝噪音与硬鼓推进，中间突然抽空，再甩出扭曲的合成器 riff；Marco V 把科技出神的“科技感”钉在了舞池里。"
+      },
+      "also": [
+        {
+          "title": "The Beauty of Silence",
+          "artist": "Svenson & Gielen",
+          "year": 2000
+        },
+        {
+          "title": "F16",
+          "artist": "Simon Patterson",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "hard-trance",
+      "name": "硬派出神",
+      "en": "Hard Trance",
+      "branch": "迷幻舞曲",
+      "branchEn": "Trance",
+      "era": "1990s–2000s",
+      "origin": "德国 · 比利时 · 荷兰",
+      "bpm": "140–150",
+      "energy": 94,
+      "tagline": "更快、更硬、更黑，出神在失真鼓点里失控。",
+      "description": "1990 年代初，法兰克福与比利时、荷兰的制作人把出神加速到 140–150 BPM，加入失真底鼓、酸性贝斯与硬朗的合成器，形成硬派出神。Bonzai 等厂牌把它推向欧洲锐舞巅峰，2000 年代它又演化出更旋律化的形态。",
+      "traits": [
+        "高速底鼓",
+        "失真贝斯",
+        "酸性合成器",
+        "锐舞能量"
+      ],
+      "artists": [
+        "Jones & Stephenson",
+        "Talla 2XLC",
+        "Kai Tracid"
+      ],
+      "why": "硬派出神是出神与硬核之间最被低估的桥梁：它保留了旋律的狂喜，却用失真和速度把身体推向极限，九十年代欧洲仓库锐舞里那股不要命的快乐，全靠这种声音点燃。",
+      "track": {
+        "title": "The First Rebirth",
+        "artist": "Jones & Stephenson",
+        "year": 1993,
+        "note": "庄严的合成器旋律在硬鼓上不断攀升，数分钟的抽空与回归像过山车俯冲；它是比利时硬派出神的圣歌，也是欧洲锐舞现场的引爆点。"
+      },
+      "also": [
+        {
+          "title": "Find Me (Odyssey to Anyoona)",
+          "artist": "Jam & Spoon",
+          "year": 1994
+        },
+        {
+          "title": "Too Many Times",
+          "artist": "Kai Tracid",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "vocal-trance",
+      "name": "人声出神",
+      "en": "Vocal Trance",
+      "branch": "迷幻舞曲",
+      "branchEn": "Trance",
+      "era": "1990s–2000s",
+      "origin": "荷兰 · 英国 · 德国",
+      "bpm": "132–140",
+      "energy": 85,
+      "tagline": "女声升起的那一刻，整个仓库都在合唱。",
+      "description": "1990 年代后期，荷兰与英国的制作人发现，一段清澈女声置于漫长 break 之上，再接入爆发的合成器旋律，能让万人场馆瞬间安静又瞬间沸腾。Tiësto、BT 与 Above & Beyond 把它推向主流，人声出神成了出神最商业也最动人的分支。",
+      "traits": [
+        "空灵女声",
+        "歌词叙事",
+        "情绪间奏",
+        "全场合唱"
+      ],
+      "artists": [
+        "Above & Beyond",
+        "Tiësto",
+        "BT"
+      ],
+      "why": "人声出神让出神从纯器乐的催眠变成可以跟唱的情感出口：一段女声与上升旋律，足以让上万人在同一刻想起某个人，把宏大结构变成流行歌曲的载体。",
+      "track": {
+        "title": "Silence (Tiësto's In Search of Sunrise Remix)",
+        "artist": "Delerium feat. Sarah McLachlan",
+        "year": 2000,
+        "note": "女声像从远处传来，Tiësto 把原曲换成缓慢升起的出神鼓点；break 结束时合成器涌上来，全场只剩鸡皮疙瘩。"
+      },
+      "also": [
+        {
+          "title": "As the Rush Comes",
+          "artist": "Motorcycle",
+          "year": 2003
+        },
+        {
+          "title": "Satellite",
+          "artist": "OceanLab",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "balearic-trance",
+      "name": "巴利阿里出神",
+      "en": "Balearic Trance",
+      "branch": "迷幻舞曲",
+      "branchEn": "Trance",
+      "era": "1990s",
+      "origin": "伊维萨 · 德国",
+      "bpm": "120–135",
+      "energy": 64,
+      "tagline": "伊维萨的日落、海风与缓慢升起的合成器。",
+      "description": "1990 年代初，伊维萨的 DJ 把出神、氛围、dub 与地中海式慵懒混在一起：节奏不快，情绪却辽阔，像日落时的海面。德国的 Eye Q 厂牌与 Sven Väth 让这种“巴利阿里式出神”成为早期出神最梦幻的源头。",
+      "traits": [
+        "日落氛围",
+        "缓慢律动",
+        "部落鼓点",
+        "迷幻合成器"
+      ],
+      "artists": [
+        "Dance 2 Trance",
+        "Sven Väth",
+        "Jam & Spoon"
+      ],
+      "why": "巴利阿里出神记录了出神还没被高潮公式定型的模样：它更慢、更松弛、更接近日落与海风，提醒我们这种音乐最初来自伊维萨岛上混合迷幻与慵懒的享乐主义。",
+      "track": {
+        "title": "Power of American Natives",
+        "artist": "Dance 2 Trance",
+        "year": 1992,
+        "note": "原始部落感的合成器旋律在松软鼓点上缓缓升起，不疾不徐却让人越陷越深；它是出神尚未定名时的蓝图，也是伊维萨日落的背景音。"
+      },
+      "also": [
+        {
+          "title": "Stella",
+          "artist": "Jam & Spoon",
+          "year": 1992
+        },
+        {
+          "title": "L'Esperanza",
+          "artist": "Sven Väth",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "euro-trance",
+      "name": "欧陆出神",
+      "en": "Euro-trance",
+      "branch": "迷幻舞曲",
+      "branchEn": "Trance",
+      "era": "1990s–2000s",
+      "origin": "德国 · 荷兰 · 欧洲",
+      "bpm": "130–140",
+      "energy": 89,
+      "tagline": "电台与合辑里的出神，属于全欧洲的青春。",
+      "description": "1990 年代中后期，德国的 ATB、Scooter 与荷兰的 Alice Deejay 把出神的旋律浓缩成三分钟电台单曲：钢琴主奏、女声副歌与毫不掩饰的流行结构，配上音乐电视与合辑的推波助澜，让出神成为全欧洲青少年的共同记忆。",
+      "traits": [
+        "电台单曲",
+        "钢琴主奏",
+        "流行结构",
+        "青春记忆"
+      ],
+      "artists": [
+        "ATB",
+        "Scooter",
+        "Alice Deejay"
+      ],
+      "why": "欧陆出神是出神走进主流的那一步：它把复杂的推进压缩成三分钟的记忆点，虽被老乐迷嫌太流行，却让一代欧洲人在电台与电视里第一次听见电子音乐，并走进舞池。",
+      "track": {
+        "title": "9 PM (Till I Come)",
+        "artist": "ATB",
+        "year": 1998,
+        "note": "清亮的吉他与拨弦在鼓点上反复回环，简单上口；它让 1998 年的欧洲电台被纯器乐出神旋律占领，也定义了欧陆出神的模样。"
+      },
+      "also": [
+        {
+          "title": "Better Off Alone",
+          "artist": "Alice Deejay",
+          "year": 1999
+        },
+        {
+          "title": "How Much Is the Fish?",
+          "artist": "Scooter",
+          "year": 1998
+        }
+      ]
+    },
+    {
+      "id": "jungle",
+      "name": "丛林",
+      "en": "Jungle",
+      "branch": "鼓打贝斯与丛林",
+      "branchEn": "Drum & Bass / Jungle",
+      "era": "1990s",
+      "origin": "伦敦",
+      "bpm": "155–170",
+      "energy": 90,
+      "tagline": "雷鬼低音、嘻哈碎拍与加速的牙买加灵魂。",
+      "description": "1990 年代初，伦敦的加勒比裔青年把牙买加低音、ragga 采样、嘻哈碎拍与硬核的加速节奏拼在一起：Amen break 被切成细碎火花的鼓点，配上深沉摇摆的低音线。1994 年前后，丛林成为英国黑人青年自己的舞曲语言，也孕育了鼓打贝斯。",
+      "traits": [
+        "雷鬼低音",
+        "超快碎拍",
+        "加速人声",
+        "加勒比根源"
+      ],
+      "artists": [
+        "Shy FX",
+        "Congo Natty",
+        "M-Beat"
+      ],
+      "why": "丛林是英国地下音乐最狂野的一次爆发：它把加勒比移民后代的身份焦虑与骄傲编进碎拍，既能在仓库掀翻人群，也能在卧室被反复研究，是鼓打贝斯真正的根。",
+      "track": {
+        "title": "Original Nuttah",
+        "artist": "Shy FX & UK Apachi",
+        "year": 1994,
+        "note": "人声在超快碎拍上连珠炮滚出，低音像移动的墙；它是 1994 年丛林最嚣张的国歌，也是加勒比声音系统闯进英国锐舞的宣言。"
+      },
+      "also": [
+        {
+          "title": "Junglist",
+          "artist": "Congo Natty",
+          "year": 1995
+        },
+        {
+          "title": "Dred Bass",
+          "artist": "Dead Dred",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "liquid-funk",
+      "name": "液态放克",
+      "en": "Liquid Funk",
+      "branch": "鼓打贝斯与丛林",
+      "branchEn": "Drum & Bass / Jungle",
+      "era": "2000s",
+      "origin": "伦敦 · 布里斯托尔",
+      "bpm": "172–178",
+      "energy": 74,
+      "tagline": "丝滑和弦与灵魂女声，让鼓打贝斯流动起来。",
+      "description": "2000 年代初，Fabio 用“liquid funk”命名这种更柔和的方向：它保留鼓打贝斯的 174 BPM 碎拍，却用温暖和弦、灵魂女声与流动贝斯线取代丛林的凶悍，High Contrast 与 Calibre 让它成为舞池里最抒情的一支。",
+      "traits": [
+        "丝滑贝斯",
+        "灵魂女声",
+        "温暖和弦",
+        "流畅碎拍"
+      ],
+      "artists": [
+        "High Contrast",
+        "Calibre",
+        "London Elektricity"
+      ],
+      "why": "液态放克证明鼓打贝斯不只能冲锋：它把灵魂乐的温度重新带回 174 BPM 的碎拍里，让这种音乐在清晨耳机与日落舞池里同样动人，也扩大了听众版图。",
+      "track": {
+        "title": "If We Ever",
+        "artist": "High Contrast",
+        "year": 2007,
+        "note": "温暖的钢琴与弦乐之上，略带沙哑的男声唱出遗憾，碎拍始终轻盈向前；它融化了鼓打贝斯的冷硬外壳，露出柔软的灵魂乐内核。"
+      },
+      "also": [
+        {
+          "title": "Mr. Majestic",
+          "artist": "Calibre & High Contrast",
+          "year": 2004
+        },
+        {
+          "title": "Billion Dollar Gravy",
+          "artist": "London Elektricity",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "id": "neurofunk",
+      "name": "神经放克",
+      "en": "Neurofunk",
+      "branch": "鼓打贝斯与丛林",
+      "branchEn": "Drum & Bass / Jungle",
+      "era": "1990s–2000s",
+      "origin": "伦敦 · 布里斯托尔",
+      "bpm": "172–178",
+      "energy": 95,
+      "tagline": "像神经电流一样扭曲的贝斯，精密得令人窒息。",
+      "description": "1997 年，Ed Rush 与 Optical 把科技步的黑暗再推一步：贝斯变成不断调制、扭曲的“神经”声波，鼓点精确如手术刀。2000 年代，Noisia 与 Mefjus 用极致的音色设计与制作技术把它推向巅峰，成为鼓打贝斯里最技术流的分支。",
+      "traits": [
+        "扭曲调制贝斯",
+        "手术刀鼓点",
+        "科幻暗黑",
+        "技术流制作"
+      ],
+      "artists": [
+        "Ed Rush & Optical",
+        "Noisia",
+        "Mefjus"
+      ],
+      "why": "神经放克是鼓打贝斯的技术极限运动：它把贝斯变成会变形的声音雕塑，把鼓点切成纳米级碎片，让听众被低频推着走，也持续吸引着全世界最痴迷音色设计的制作人。",
+      "track": {
+        "title": "Watermelon",
+        "artist": "Ed Rush & Optical",
+        "year": 1999,
+        "note": "扭曲的贝斯在鼓点间来回弹射，像有生命的电缆在黑暗中蠕动；既有科技步的冷，又多了近乎滑稽的弹性，是神经放克成型期的名作。"
+      },
+      "also": [
+        {
+          "title": "Dead Limit",
+          "artist": "Noisia & The Upbeats",
+          "year": 2015
+        },
+        {
+          "title": "Blitz",
+          "artist": "Mefjus",
+          "year": 2015
+        }
+      ]
+    },
+    {
+      "id": "techstep",
+      "name": "科技步",
+      "en": "Techstep",
+      "branch": "鼓打贝斯与丛林",
+      "branchEn": "Drum & Bass / Jungle",
+      "era": "1996–2000s",
+      "origin": "伦敦 · 布里斯托尔",
+      "bpm": "170–176",
+      "energy": 92,
+      "tagline": "关掉所有灯，只留下冰冷的鼓点与低音。",
+      "description": "1996 年前后，Ed Rush、Optical 与 DJ Trace 把丛林的雷鬼温度抽走，用工业感鼓机、失真低音、科幻电影采样与半速感重拍造出科技步。它让鼓打贝斯在九十年代末变得阴冷、偏执、充满末日感，是神经放克的直接前身。",
+      "traits": [
+        "暗黑音色",
+        "失真低音",
+        "工业鼓机",
+        "科幻采样"
+      ],
+      "artists": [
+        "Bad Company UK",
+        "Ed Rush & Optical",
+        "DJ Trace"
+      ],
+      "why": "科技步是丛林狂欢之后的一次冷峻转身：它把鼓打贝斯从 ragga 人声与灵魂采样里剥离出来，推向纯粹的声场与压迫感，也铺好了神经放克的技术之路。",
+      "track": {
+        "title": "The Nine",
+        "artist": "Bad Company UK",
+        "year": 1998,
+        "note": "沉重如捶胸口的底鼓，配上冰冷扭曲的贝斯与极简鼓点，没有一句废话；它既是科技步的巅峰，也是鼓打贝斯最著名的黑暗国歌。"
+      },
+      "also": [
+        {
+          "title": "Shadow Boxing",
+          "artist": "Nasty Habits",
+          "year": 1996
+        },
+        {
+          "title": "Thunder",
+          "artist": "Dom & Roland",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "jump-up",
+      "name": "跳跃鼓打贝斯",
+      "en": "Jump Up",
+      "branch": "鼓打贝斯与丛林",
+      "branchEn": "Drum & Bass / Jungle",
+      "era": "1990s–2000s",
+      "origin": "伦敦 · 布里斯托尔",
+      "bpm": "172–178",
+      "energy": 96,
+      "tagline": "弹簧一样的贝斯、滑稽音效，只为让舞池跳起来。",
+      "description": "1990 年代中期，DJ Hype、Dillinja 与 Zinc 把鼓打贝斯最直白好跳的一面放大：简单上口的贝斯、像弹簧与激光枪的卡通音效、密集鼓点与重拍。它曾被严肃乐迷轻视，却在 2000 年代后期随 Hazard 等人复兴，成为音乐节最炸场的形态。",
+      "traits": [
+        "弹簧贝斯",
+        "卡通风音效",
+        "简单上口",
+        "舞池炸场"
+      ],
+      "artists": [
+        "DJ Hype",
+        "Dillinja",
+        "DJ Hazard"
+      ],
+      "why": "跳跃鼓打贝斯不装深沉，它唯一的任务就是让舞池失控：极简的贝斯钩子与夸张音效降低了跳舞的门槛，也让它成为每代鼓打贝斯现场里最能瞬间点燃人群的快乐武器。",
+      "track": {
+        "title": "Super Sharp Shooter",
+        "artist": "The Ganja Kru",
+        "year": 1995,
+        "note": "一句经典说唱采样被反复切片，配上一记简单粗暴的弹簧贝斯与利落碎拍；它在 1995 年就定义了什么叫“一听就想跳”。"
+      },
+      "also": [
+        {
+          "title": "Body Rock",
+          "artist": "Andy C & Shimon",
+          "year": 2001
+        },
+        {
+          "title": "Twist 'Em Out",
+          "artist": "Dillinja",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "id": "ragga-jungle",
+      "name": "雷鬼丛林",
+      "en": "Ragga Jungle",
+      "branch": "鼓打贝斯与丛林",
+      "branchEn": "Drum & Bass / Jungle",
+      "era": "1990s",
+      "origin": "伦敦",
+      "bpm": "160–175",
+      "energy": 91,
+      "tagline": "牙买加舞厅的喊麦，踩上伦敦最快的碎拍。",
+      "description": "1990 年代初，伦敦的丛林场景里，一批 DJ 与 MC 把牙买加舞厅的喊麦、雷鬼旋律与 ragga 采样叠在加速碎拍上。General Levy 与 Rebel MC 让这种声音在 1994 年前后冲上英国流行榜，也让丛林与加勒比移民社群的联系更加鲜明。",
+      "traits": [
+        "舞厅喊麦",
+        "雷鬼采样",
+        "超快碎拍",
+        "加勒比口音"
+      ],
+      "artists": [
+        "General Levy",
+        "Top Cat",
+        "Rebel MC"
+      ],
+      "why": "雷鬼丛林是丛林最外向、最富攻击性的面孔：它把牙买加舞厅的即兴喊麦带进英国碎拍，让移民后代的口音与节奏感第一次如此响亮地占据主流，写下丛林黄金年代。",
+      "track": {
+        "title": "Incredible",
+        "artist": "M-Beat feat. General Levy",
+        "year": 1994,
+        "note": "“Incredible”被喊成舞厅号角，夸张旋律配轻快碎拍；它在 1994 年冲进英国榜前十，把雷鬼丛林带到主流视野。"
+      },
+      "also": [
+        {
+          "title": "Code Red",
+          "artist": "Conquering Lion",
+          "year": 1994
+        },
+        {
+          "title": "Tribal Base",
+          "artist": "Rebel MC",
+          "year": 1991
+        }
+      ]
+    },
+    {
+      "id": "atmospheric-dnb",
+      "name": "氛围鼓打贝斯",
+      "en": "Atmospheric Drum & Bass",
+      "branch": "鼓打贝斯与丛林",
+      "branchEn": "Drum & Bass / Jungle",
+      "era": "1990s",
+      "origin": "伦敦",
+      "bpm": "160–170",
+      "energy": 68,
+      "tagline": "碎拍像雨，合成器像雾，低音沉进远方。",
+      "description": "1990 年代初，LTJ Bukem 与 Fabio 在伦敦的派对上把丛林的碎拍放慢、抽薄，铺上大片弦乐、爵士和弦与氛围合成器。1996 年，Bukem 的 Good Looking 厂牌发行合辑，把这种轻盈而深邃的声音推向世界。",
+      "traits": [
+        "氛围铺底",
+        "轻盈碎拍",
+        "爵士和弦",
+        "太空感"
+      ],
+      "artists": [
+        "LTJ Bukem",
+        "Omni Trio",
+        "PFM"
+      ],
+      "why": "氛围鼓打贝斯拓展了鼓打贝斯的情绪光谱：它证明 170 BPM 的碎拍不必总是凶狠，也可以像一场温柔的雨，为后来的液态放克与无数卧室乐手打开了新的空间。",
+      "track": {
+        "title": "Atlantis (I Need You)",
+        "artist": "LTJ Bukem",
+        "year": 1993,
+        "note": "鼓点像雨滴落在海面，弦乐与合成器和弦缓缓展开，女声采样若隐若现；它像海底寄出的明信片，是氛围鼓打贝斯最著名的一首。"
+      },
+      "also": [
+        {
+          "title": "Renegade Snares",
+          "artist": "Omni Trio",
+          "year": 1993
+        },
+        {
+          "title": "Circles",
+          "artist": "Adam F",
+          "year": 1997
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "硬派贝斯",
+      "en": "Hardbass",
+      "desc": "2000 年代从俄罗斯与东欧长出的高速硬派舞曲：失真贝斯、喊麦采样与网络迷因，带着伏特加味的狂欢气质。",
+      "track": "Hard Bass School — Narkoman (2011)"
+    },
+    {
+      "name": "玩具城科技舞曲",
+      "en": "Toytown Techno",
+      "desc": "1992 年前后英国的猎奇潮流：把儿童电视主题曲改成高速锐舞版，单曲冲上流行榜，是锐舞闯入主流的滑稽注脚。",
+      "track": "Urban Hype — A Trip to Trumpton (1992)"
+    },
+    {
+      "name": "歪斜节拍",
+      "en": "Wonky",
+      "desc": "2000 年代末从洛杉矶与格拉斯哥长出的器乐电子：和弦故意走音、节拍歪斜，把嘻哈的松弛与俱乐部眩晕搅在一起。",
+      "track": "Flying Lotus — Parisian Goldfish (2008)"
+    },
+    {
+      "name": "病态氛围",
+      "en": "Illbient",
+      "desc": "1990 年代中期布鲁克林：DJ Spooky 等人把嘻哈碎拍、dub 回声与暗黑氛围拼成夜色。",
+      "track": "DJ Spooky — Galactic Funk (1996)"
+    },
+    {
+      "name": "点击与切割",
+      "en": "Clicks & Cuts",
+      "desc": "微观电子：Mille Plateaux 厂牌把咔哒声、噪点与极小采样切成节拍，让故障艺术也可以跳舞。",
+      "track": "Akufen — Deck the House (2002)"
+    },
+    {
+      "name": "低限声响",
+      "en": "Lowercase",
+      "desc": "由 Steve Roden 命名的极小声响美学：放大纸张摩擦与呼吸，把音量压到临界点，逼你贴近音箱去听。",
+      "track": "Steve Roden — Forms of Paper (2001)"
+    },
+    {
+      "name": "梦境朋克",
+      "en": "Dreampunk",
+      "desc": "2010 年代中期在 Dream Catalogue 周围成形的都市梦境：氛围、慢拍与工业噪音铺成霓虹雨夜。",
+      "track": "2814 — 新しい日の誕生 (2015)"
+    },
+    {
+      "name": "催眠流行",
+      "en": "Hypnagogic Pop",
+      "desc": "2009 年 David Keenan 命名的怀旧流派：把八十年代流行金曲放慢做旧，像半梦半醒间的童年录像。",
+      "track": "Ariel Pink's Haunted Graffiti — Round and Round (2010)"
+    },
+    {
+      "name": "硬蒸汽波",
+      "en": "Hardvapour",
+      "desc": "从 Dream Catalogue 长出的反蒸汽波：用高速科技舞曲、工业噪音与末世狂欢取代蒸气怀旧。",
+      "track": "wosX — KOKAINE (2015)"
+    },
+    {
+      "name": "意式浩室",
+      "en": "Italo House",
+      "desc": "1980 年代末意大利的浩室热：钢琴 riff、女声与欢快四四拍冲上全欧榜单，是欧陆舞曲的甜蜜前奏。",
+      "track": "Black Box — Ride on Time (1989)"
+    },
+    {
+      "name": "梦幻出神",
+      "en": "Dream Trance",
+      "desc": "1990 年代中期的旋律出神：钢琴与钟琴般的旋律取代酸性尖叫，在全欧电台循环，像一场明亮而忧伤的梦。",
+      "track": "Robert Miles — Fable (1996)"
+    },
+    {
+      "name": "碎拍硬核",
+      "en": "Breakbeat Hardcore",
+      "desc": "1990 年代初英国锐舞的狂喜核心：高速碎拍、钢琴和弦、胡佛合成器与卡通采样，是丛林与鼓打贝斯共同的幼儿园。",
+      "track": "The Prodigy — Charly (1991)"
+    }
+  ]
+}

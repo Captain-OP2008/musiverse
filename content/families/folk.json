@@ -1,0 +1,1156 @@
+{
+  "id": "folk",
+  "name": "民谣与乡村",
+  "en": "FOLK & COUNTRY",
+  "epithet": "用木吉他写下的英美平民史诗",
+  "tagline": "从阿巴拉契亚的矿工营地到纳什维尔的录音室，几根弦替普通人记住了他们的名字。",
+  "era": "19世纪 — 至今",
+  "origin": "英美乡村与阿巴拉契亚",
+  "intro": "从不列颠群岛的叙事歌谣到阿巴拉契亚山区的提琴曲，从德州舞厅到纽约格林威治村的咖啡馆，民谣与乡村始终是普通人记录自己生活的声音。它没有炫技的门槛，却养活了最会讲故事的一批创作者，也持续为流行音乐输送旋律、良知与根。",
+  "manifesto": "三和弦足够，只要歌里的故事是真的。",
+  "history": [
+    {
+      "year": "17世纪–19世纪",
+      "title": "跨海而来的歌谣",
+      "text": "十七至十九世纪，来自苏格兰、英格兰与爱尔兰的移民——尤其是十八世纪大批迁入阿巴拉契亚北部的阿尔斯特苏格兰人——把叙事歌谣、提琴曲与舞曲带进山谷；与非洲裔的班卓琴、五声音阶和劳动歌相遇后，曲调在口耳相传中不断变形、添上新的地名与结局。像《Barbara Allen》这样的老歌在没有印刷乐谱的情况下传唱数代，直到二十世纪初 Cecil Sharp 等人进山采集才被记谱，并整理成《English Folk Songs from the Southern Appalachians》出版。这套在封闭山谷里保存下来的曲库，后来成为蓝草、乡村与民谣复兴共同取用的母语。"
+    },
+    {
+      "year": "1927",
+      "title": "布里斯托尔的录音",
+      "text": "1927 年 7 月底至 8 月初，Victor 唱片公司的制作人 Ralph Peer 在田纳西与弗吉尼亚交界的布里斯托尔租下厂房录音，Carter Family 与“唱歌的刹车手”Jimmie Rodgers 都在此留下首批录音。Carter Family 以 A.P.、Sara 与 Maybelle 的家庭和声和 Maybelle 的拇指扫弦吉他，确立了乡村歌曲的伴奏范式；Rodgers 则把约德尔、布鲁斯与铁路工人的漂泊唱进《Blue Yodel No. 1》。这场后来被称为“乡村音乐大爆炸”的录音，让唱片公司看到南方白人乡村市场的潜力，也直接塑造了蓝草、乡村与美式根源的走向。"
+    },
+    {
+      "year": "1940s–1960s",
+      "title": "民谣复兴与抗议",
+      "text": "1940 年代，Woody Guthrie 带着一把木吉他和口琴，为流民与工会写下直白的叙事歌，并与 Pete Seeger 等人组成 Almanac Singers；五十年代，The Weavers 先以《Goodnight Irene》登上榜首，The Kingston Trio 又在 1958 年用《Tom Dooley》把老民歌带进流行榜。1960 年代初，Bob Dylan 来到纽约格林威治村的咖啡馆，用《Blowin' in the Wind》把民谣变成民权与反战集会的合唱；1965 年他在新港民谣节插上电吉他，同年 The Byrds 用电声演绎《Mr. Tambourine Man》，民谣摇滚由此诞生，抗议歌曲的公共性也就此注入摇滚与创作歌手的个人叙事。"
+    },
+    {
+      "year": "1950s–1970s",
+      "title": "纳什维尔与亡命之徒",
+      "text": "1950 年代末，面对摇滚乐的冲击，Chet Atkins 与 Owen Bradley 在纳什维尔的录音室里用钢琴、弦乐与合唱团替换钢棒吉他和提琴，打造圆润柔和的“纳什维尔之声”，Patsy Cline 演唱的《Crazy》——由 Willie Nelson 创作——在 1961 年红遍全国。到了七十年代，Willie Nelson 与 Waylon Jennings 厌倦了 Music Row 的流水线制作，自己选歌、自己监制，保留粗粝的酒吧乐队声响；1976 年的合辑《Wanted! The Outlaws》让亡命乡村成为卖座招牌，也为后来的新传统乡村与另类乡村打开空间。"
+    },
+    {
+      "year": "1990s–至今",
+      "title": "根源正名与卧室民谣",
+      "text": "直到 1990 年代，“Americana”才被美国唱片业与电台正式采纳为分类，用来安放那些植根乡村、民谣与布鲁斯却无法被商业榜单收编的声音；1995 年创刊的《No Depression》杂志与 Uncle Tupelo、Lucinda Williams 等音乐人共同把这个词坐实。进入二十一世纪，Bon Iver 在威斯康星雪林小屋独自录制的《For Emma, Forever Ago》借网络口碑传开，Fleet Foxes 与 Iron & Wine 把班卓、曼陀林和多轨和声带进独立音乐，而 2000 年《O Brother, Where Art Thou?》原声带又让老调子重回大众视野。"
+    }
+  ],
+  "dna": {
+    "bpm": "60–150",
+    "energy": 45,
+    "groove": 52,
+    "acoustic": 88,
+    "experiment": 42,
+    "dance": 48
+  },
+  "instruments": [
+    "原声吉他",
+    "班卓琴",
+    "小提琴",
+    "口琴",
+    "低音提琴",
+    "踏板钢棒吉他"
+  ],
+  "keywords": [
+    "叙事歌谣",
+    "多声部和声",
+    "三和弦",
+    "草根叙事",
+    "根源复兴"
+  ],
+  "didYouKnow": "一九四〇年，Woody Guthrie 写下《这片土地是你的土地》，四年后才留下录音，一九五一年才正式出版发行；当年最流行的版本删去了他批评私有财产与救济站的段落，完整手稿很多年后才重见天日。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "先听《这片土地是你的土地》与《Crazy》：一首是民谣的公共心声，一首是乡村的私人叹息，都靠朴素叙事与记得住的旋律取胜。"
+    },
+    {
+      "title": "再听什么",
+      "text": "再听 Bon Iver：卧室里的木吉他与叠录假声，证明民谣的根脉能长进独立音乐；再回头听 The Band 的作品，会明白这条线早已埋好。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "traditional-folk",
+      "name": "传统民谣",
+      "en": "Traditional Folk",
+      "branch": "根源与山地",
+      "branchEn": "Roots & Mountains",
+      "era": "19世纪–1940s",
+      "origin": "英美",
+      "bpm": "60–120",
+      "energy": 35,
+      "tagline": "没有作者的名字，却唱了几个世纪。",
+      "description": "它的根在不列颠群岛的叙事歌谣，也扎在阿巴拉契亚与南方黑人的工作歌、灵歌里。许多歌没有确定作者，靠口耳相传在家庭与矿工营地被一遍遍改写。二十世纪二三十年代，Lomax 父子带着录音机走遍南方，第一次把它固定下来；Woody Guthrie 则让它进入唱片时代。",
+      "traits": [
+        "口耳相传",
+        "叙事长歌",
+        "无伴奏合唱",
+        "田野录音"
+      ],
+      "artists": [
+        "Woody Guthrie",
+        "Lead Belly",
+        "The Carter Family"
+      ],
+      "why": "传统民谣是英美流行音乐的集体记忆：它保存了被正史忽略的农民、矿工与流亡者的声音，也为几乎所有流行风格提供了旋律与叙事语法。老歌被无数人改写，始终不死。",
+      "track": {
+        "title": "This Land Is Your Land",
+        "artist": "Woody Guthrie",
+        "year": 1944,
+        "note": "写于一九四〇年，一九四四年首次录音，一九五一年才正式发行；一把木吉他、一支口琴，他把赞歌唱得像散步，副歌人人都能接上。"
+      },
+      "also": [
+        {
+          "title": "Wildwood Flower",
+          "artist": "The Carter Family",
+          "year": 1928
+        },
+        {
+          "title": "Goodnight Irene",
+          "artist": "Lead Belly",
+          "year": 1933
+        }
+      ]
+    },
+    {
+      "id": "bluegrass",
+      "name": "蓝草音乐",
+      "en": "Bluegrass",
+      "branch": "根源与山地",
+      "branchEn": "Roots & Mountains",
+      "era": "1940s",
+      "origin": "美国阿巴拉契亚",
+      "bpm": "100–160",
+      "energy": 72,
+      "tagline": "四件弦乐器在高速上贴地飞行。",
+      "description": "二十世纪四十年代中期，肯塔基人 Bill Monroe 把阿巴拉契亚的提琴曲、班卓琴与布鲁斯揉成全新的高速合奏：吉他、曼陀林、班卓、提琴与立式贝斯各司其职，三声部和声像山间回声。一九四五年，Earl Scruggs 带着三指滚奏加入，蓝草的声音从此定型。",
+      "traits": [
+        "三指班卓",
+        "高亢和声",
+        "高速即兴",
+        "全原声编制"
+      ],
+      "artists": [
+        "Bill Monroe",
+        "Flatt & Scruggs",
+        "The Stanley Brothers"
+      ],
+      "why": "蓝草把山区的老调子变成竞技性的器乐艺术：乐手轮流即兴，必须严丝合缝地托住和声与节拍。它保住了阿巴拉契亚纯粹的原声编制，也借电影原声带重返大众视野。",
+      "track": {
+        "title": "Foggy Mountain Breakdown",
+        "artist": "Flatt & Scruggs",
+        "year": 1949,
+        "note": "Earl Scruggs 的班卓像雨点般滚动，吉他在低音弦上切出干脆节奏；全曲没有一句歌词，却比大多数歌更让人坐不住。"
+      },
+      "also": [
+        {
+          "title": "Blue Moon of Kentucky",
+          "artist": "Bill Monroe",
+          "year": 1947
+        },
+        {
+          "title": "Man of Constant Sorrow",
+          "artist": "The Stanley Brothers",
+          "year": 1951
+        }
+      ]
+    },
+    {
+      "id": "appalachian-folk",
+      "name": "阿巴拉契亚民谣",
+      "en": "Appalachian Folk",
+      "branch": "根源与山地",
+      "branchEn": "Roots & Mountains",
+      "era": "18世纪–1930s",
+      "origin": "美国阿巴拉契亚山区",
+      "bpm": "70–140",
+      "energy": 46,
+      "tagline": "山谷里的提琴与班卓，唱了十代人。",
+      "description": "苏格兰、英格兰与爱尔兰移民把叙事歌谣带进阿巴拉契亚山谷，与班卓琴、提琴和五声音阶融合，形成家庭聚会里传唱的“古老调子”。二十世纪二三十年代，唱片公司与田野录音者把它固定下来，成为蓝草、乡村与民谣复兴共同的源头。",
+      "traits": [
+        "古老调子",
+        "提琴与班卓",
+        "口传叙事",
+        "五声音阶"
+      ],
+      "artists": [
+        "Doc Watson",
+        "Roscoe Holcomb",
+        "Clarence Ashley"
+      ],
+      "why": "阿巴拉契亚民谣保存了移民在山谷里口耳相传的旧世界记忆，也把班卓与提琴的对话留给后世；蓝草、乡村与民谣复兴都从这里取火，老调子至今仍被重新编配。",
+      "track": {
+        "title": "Shady Grove",
+        "artist": "Doc Watson",
+        "year": 1964,
+        "note": "Doc Watson 只用一把木吉他，把这首老调子弹得利落；注意他右手在低音弦上的稳定推进，以及副歌里毫不修饰的乡音。"
+      },
+      "also": [
+        {
+          "title": "The Coo Coo Bird",
+          "artist": "Clarence Ashley",
+          "year": 1929
+        },
+        {
+          "title": "Sugar Baby",
+          "artist": "Dock Boggs",
+          "year": 1927
+        }
+      ]
+    },
+    {
+      "id": "celtic-folk",
+      "name": "凯尔特民谣",
+      "en": "Celtic Folk",
+      "branch": "根源与山地",
+      "branchEn": "Roots & Mountains",
+      "era": "18世纪–1970s",
+      "origin": "爱尔兰 · 苏格兰 · 布列塔尼",
+      "bpm": "70–150",
+      "energy": 56,
+      "tagline": "锡口笛与提琴，把大西洋两岸的乡愁吹在一起。",
+      "description": "爱尔兰、苏格兰与布列塔尼的凯尔特语地区，用提琴、锡口笛与竖琴保存着舞曲和叙事歌。五十年代起，The Chieftains 把古老曲调搬进音乐厅；七十年代，Planxty 与 Clannad 让它们与现代编曲相遇，凯尔特民谣由此成为世界音乐的重要一支。",
+      "traits": [
+        "锡口笛",
+        "凯尔特提琴",
+        "竖琴",
+        "舞曲组曲"
+      ],
+      "artists": [
+        "The Chieftains",
+        "Planxty",
+        "Clannad"
+      ],
+      "why": "凯尔特民谣让被英语与现代流行压到边缘的岛屿传统重新有了歌声；它把古老舞曲变成可聆听、可巡演的世界音乐，也启发了无数民谣与摇滚乐手重访岛民的曲库。",
+      "track": {
+        "title": "The Foggy Dew",
+        "artist": "The Chieftains & Sinéad O'Connor",
+        "year": 1995,
+        "note": "Sinéad O'Connor 在低音区压住悲愤，笛与鼓从背后推来；铜管与合唱把这首反叛叙事歌推成挽歌。"
+      },
+      "also": [
+        {
+          "title": "Seven Drunken Nights",
+          "artist": "The Dubliners",
+          "year": 1967
+        },
+        {
+          "title": "Theme from Harry's Game",
+          "artist": "Clannad",
+          "year": 1982
+        }
+      ]
+    },
+    {
+      "id": "gospel-spirituals",
+      "name": "福音与灵歌",
+      "en": "Gospel & Spirituals",
+      "branch": "根源与山地",
+      "branchEn": "Roots & Mountains",
+      "era": "19世纪–1950s",
+      "origin": "美国南方黑人教堂",
+      "bpm": "60–130",
+      "energy": 72,
+      "tagline": "把苦难唱成和声，把明天交给呼喊。",
+      "description": "十九世纪，南方黑人在种植园与教堂里把非洲呼应唱法编进赞美诗，用灵歌寄托逃离与盼望。二十世纪，Thomas A. Dorsey 把布鲁斯带进教堂，Mahalia Jackson 又把它唱向世界，直接哺育了灵魂乐与摇滚。",
+      "traits": [
+        "呼应领唱",
+        "四重唱和声",
+        "教堂风琴",
+        "布鲁斯音阶"
+      ],
+      "artists": [
+        "Mahalia Jackson",
+        "Thomas A. Dorsey",
+        "Sister Rosetta Tharpe"
+      ],
+      "why": "福音与灵歌是美国黑人把苦难、信仰与尊严编成的公共和声：它安慰了被奴役者，也在声带、节奏与即兴上为布鲁斯、灵魂乐和摇滚提供了最直接的母语。",
+      "track": {
+        "title": "Move On Up a Little Higher",
+        "artist": "Mahalia Jackson",
+        "year": 1947,
+        "note": "Mahalia Jackson 从低沉中音推到高亢呼喊，钢琴与合唱像教堂托举；句尾即兴花腔，是福音核心的倾诉语法。"
+      },
+      "also": [
+        {
+          "title": "Up Above My Head",
+          "artist": "Sister Rosetta Tharpe",
+          "year": 1947
+        },
+        {
+          "title": "Take My Hand, Precious Lord",
+          "artist": "Mahalia Jackson",
+          "year": 1956
+        }
+      ]
+    },
+    {
+      "id": "english-folk",
+      "name": "英格兰民谣",
+      "en": "English Folk",
+      "branch": "根源与山地",
+      "branchEn": "Roots & Mountains",
+      "era": "18世纪–1960s",
+      "origin": "英格兰",
+      "bpm": "70–150",
+      "energy": 44,
+      "tagline": "海岛的老叙事调，被二十世纪重新发掘。",
+      "description": "英格兰乡村保存了大量叙事歌、舞曲与节庆歌，工业革命后又添上矿工与收割歌。十九世纪末 Cecil Sharp 开始系统采集，五十年代 Ewan MacColl 发起民谣复兴；六十年代 Fairport Convention 把老调子接上电吉他，催生英国民谣摇滚。",
+      "traits": [
+        "叙事歌谣",
+        "莫里斯舞曲",
+        "无伴奏唱",
+        "田野采集"
+      ],
+      "artists": [
+        "Ewan MacColl",
+        "Fairport Convention",
+        "The Watersons"
+      ],
+      "why": "英格兰民谣让工业时代前的口头记忆免于消失，也为六十年代英国民谣摇滚提供了曲库；它证明古老调子经现代编曲重述，依然能回应当下人的乡愁与政治。",
+      "track": {
+        "title": "Scarborough Fair",
+        "artist": "Martin Carthy",
+        "year": 1965,
+        "note": "Martin Carthy 只用一把木吉他，把这首求爱歌唱得克制锋锐；每段旋律的细微变奏，都让同一句歌词换了脸色。"
+      },
+      "also": [
+        {
+          "title": "Matty Groves",
+          "artist": "Fairport Convention",
+          "year": 1969
+        },
+        {
+          "title": "John Barleycorn",
+          "artist": "Traffic",
+          "year": 1970
+        }
+      ]
+    },
+    {
+      "id": "country",
+      "name": "乡村音乐",
+      "en": "Country",
+      "branch": "乡村与纳什维尔",
+      "branchEn": "Country & Nashville",
+      "era": "1920s–1960s",
+      "origin": "纳什维尔",
+      "bpm": "70–140",
+      "energy": 50,
+      "tagline": "从谷仓舞会到纳什维尔之声。",
+      "description": "二十世纪二十年代，唱片公司把南方的提琴曲与叙事歌谣录成“乡巴佬音乐”；1925 年 Grand Ole Opry 开播，纳什维尔成为产业中心。二战后，Hank Williams 的朴素哀愁风靡全美；五十年代末，弦乐与合唱团包装的纳什维尔之声让乡村走进千家万户。",
+      "traits": [
+        "叙事歌词",
+        "钢棒吉他",
+        "纳什维尔之声",
+        "酒吧舞厅"
+      ],
+      "artists": [
+        "Hank Williams",
+        "Patsy Cline",
+        "Johnny Cash"
+      ],
+      "why": "乡村音乐是美国人自己的城乡编年史：它把失恋、酗酒、信仰、贫困与家庭唱得直白不加修饰，也发展出职业化的写歌、录音与电台工业，几乎所有流行乐都从中借过班。",
+      "track": {
+        "title": "Crazy",
+        "artist": "Patsy Cline",
+        "year": 1961,
+        "note": "这首原本缓慢的西部摇摆小调，被 Patsy Cline 用略带哽咽的中音唱成经典；注意钢琴与和声如何托住她每一次换气。"
+      },
+      "also": [
+        {
+          "title": "I'm So Lonesome I Could Cry",
+          "artist": "Hank Williams",
+          "year": 1949
+        },
+        {
+          "title": "Ring of Fire",
+          "artist": "Johnny Cash",
+          "year": 1963
+        }
+      ]
+    },
+    {
+      "id": "outlaw-country",
+      "name": "亡命乡村",
+      "en": "Outlaw Country",
+      "branch": "乡村与纳什维尔",
+      "branchEn": "Country & Nashville",
+      "era": "1970s",
+      "origin": "德州奥斯汀与纳什维尔",
+      "bpm": "80–140",
+      "energy": 58,
+      "tagline": "不刮胡子、不听话，把乡村交还给公路。",
+      "description": "七十年代，纳什维尔录音室把乡村歌手管得服服帖帖，Waylon Jennings 与 Willie Nelson 偏要反着来：自己选歌、自己制作，保留粗粝的现场乐队与德州酒吧气质。用一九七六年的合辑把“亡命之徒”变成卖爆的招牌，一九七八年的合唱拿下乡村榜冠军。",
+      "traits": [
+        "粗粝音色",
+        "自主制作",
+        "德州酒吧",
+        "反体制姿态"
+      ],
+      "artists": [
+        "Waylon Jennings",
+        "Willie Nelson",
+        "Kris Kristofferson"
+      ],
+      "why": "亡命乡村是乡村音乐里的独立宣言：它把制作权从纳什维尔流水线夺回音乐人手里，让乡村重新带上公路、啤酒与不合时宜的诚实，为美式根源与独立乡村铺平了道路。",
+      "track": {
+        "title": "Mammas Don't Let Your Babies Grow Up to Be Cowboys",
+        "artist": "Waylon Jennings & Willie Nelson",
+        "year": 1978,
+        "note": "两个同样沙哑的嗓子轮流领唱，吉他和钢棒吉他像在篝火边懒懒地应和；和声不算精致，却有一种老友碰杯的默契。"
+      },
+      "also": [
+        {
+          "title": "Luckenbach, Texas (Back to the Basics of Love)",
+          "artist": "Waylon Jennings",
+          "year": 1977
+        },
+        {
+          "title": "Blue Eyes Crying in the Rain",
+          "artist": "Willie Nelson",
+          "year": 1975
+        }
+      ]
+    },
+    {
+      "id": "bakersfield-sound",
+      "name": "贝克斯菲尔德之声",
+      "en": "Bakersfield Sound",
+      "branch": "乡村与纳什维尔",
+      "branchEn": "Country & Nashville",
+      "era": "1950s–1960s",
+      "origin": "加州贝克斯菲尔德",
+      "bpm": "100–150",
+      "energy": 70,
+      "tagline": "尘土、啤酒与电吉他，对纳什维尔说不。",
+      "description": "二三十年代，德州与俄克拉何马佃农迁到加州圣华金谷，把酒吧乡村带进贝克斯菲尔德。五十年代，Buck Owens 用 Telecaster 电吉他与响亮鼓点对抗纳什维尔的弦乐墙；六十年代 Merle Haggard 又把这种硬朗声响变成工人阶级的乡村新标准。",
+      "traits": [
+        "电吉他主奏",
+        "无弦乐编制",
+        "酒吧舞厅",
+        "硬朗节拍"
+      ],
+      "artists": [
+        "Buck Owens",
+        "Merle Haggard",
+        "Wynn Stewart"
+      ],
+      "why": "贝克斯菲尔德之声是西海岸对纳什维尔流水线的反击：它把乡村从弦乐与合唱团手里夺回，交还给小舞厅里的电吉他与硬鼓点，也直接影响了乡村摇滚与新传统乡村。",
+      "track": {
+        "title": "Act Naturally",
+        "artist": "Buck Owens",
+        "year": 1963,
+        "note": "Buck Owens 的电吉他利落切进前奏，鼓点像在木地板上踏步；他笑着唱自己天生是被抛弃的料，苦涩全被节拍藏了起来。"
+      },
+      "also": [
+        {
+          "title": "Together Again",
+          "artist": "Buck Owens",
+          "year": 1964
+        },
+        {
+          "title": "Mama Tried",
+          "artist": "Merle Haggard",
+          "year": 1968
+        }
+      ]
+    },
+    {
+      "id": "nashville-sound",
+      "name": "纳什维尔之声",
+      "en": "Nashville Sound",
+      "branch": "乡村与纳什维尔",
+      "branchEn": "Country & Nashville",
+      "era": "1950s–1960s",
+      "origin": "田纳西纳什维尔",
+      "bpm": "60–120",
+      "energy": 36,
+      "tagline": "弦乐、合唱团与丝绒嗓音，把乡村唱给全美国。",
+      "description": "五十年代中期，Chet Atkins 与 Owen Bradley 面对摇滚乐冲击，给乡村换上钢琴、弦乐与合唱团，压掉钢棒吉他与提琴，做出圆润柔和的“纳什维尔之声”。Patsy Cline 的《Crazy》与 Jim Reeves 的低音情歌借此打进流行榜。",
+      "traits": [
+        "弦乐铺底",
+        "合唱团和声",
+        "圆润人声",
+        "钢琴主奏"
+      ],
+      "artists": [
+        "Patsy Cline",
+        "Jim Reeves",
+        "Chet Atkins"
+      ],
+      "why": "纳什维尔之声让乡村从地域性音乐变成全美流行工业的一环，也确立了制作人主导的“纳什维尔公式”；它虽被后来的亡命乡村视为保守象征，却扩大了乡村的听众版图。",
+      "track": {
+        "title": "He'll Have to Go",
+        "artist": "Jim Reeves",
+        "year": 1959,
+        "note": "Jim Reeves 用贴耳的低音唱出挽留，合唱团与弦乐在身后垫起；那句反复的“他得走”，温柔里带着不容商量的占有欲。"
+      },
+      "also": [
+        {
+          "title": "I Fall to Pieces",
+          "artist": "Patsy Cline",
+          "year": 1961
+        },
+        {
+          "title": "Make the World Go Away",
+          "artist": "Eddy Arnold",
+          "year": 1965
+        }
+      ]
+    },
+    {
+      "id": "country-rock",
+      "name": "乡村摇滚",
+      "en": "Country Rock",
+      "branch": "乡村与纳什维尔",
+      "branchEn": "Country & Nashville",
+      "era": "1960s–1970s",
+      "origin": "洛杉矶 · 纳什维尔",
+      "bpm": "80–140",
+      "energy": 62,
+      "tagline": "把钢棒吉他塞进摇滚乐队，长发出走公路。",
+      "description": "六十年代末，The Byrds 在 Gram Parsons 推动下录出《Sweetheart of the Rodeo》，把钢棒吉他、提琴与乡村和声带进摇滚。七十年代，Eagles 把它做成畅销电台声音；它既让乡村听众接受长发乐手，也为另类乡村埋下了种子。",
+      "traits": [
+        "钢棒吉他",
+        "摇滚鼓组",
+        "乡村和声",
+        "公路叙事"
+      ],
+      "artists": [
+        "The Byrds",
+        "Gram Parsons",
+        "Eagles"
+      ],
+      "why": "乡村摇滚拆掉了乡村与摇滚之间的围墙：它让摇滚乐手重新尊重乡间曲调，也让乡村听到年轻一代的吉他音色，是后来 Americana 与另类乡村的直系前身。",
+      "track": {
+        "title": "Hickory Wind",
+        "artist": "The Byrds",
+        "year": 1968,
+        "note": "Gram Parsons 带着南方鼻音唱故乡，钢棒吉他像风一样从鼓组后滑过；摇滚乐队的专辑里，乡村乡愁被放到正中央。"
+      },
+      "also": [
+        {
+          "title": "Sin City",
+          "artist": "The Flying Burrito Brothers",
+          "year": 1969
+        },
+        {
+          "title": "Take It Easy",
+          "artist": "Eagles",
+          "year": 1972
+        }
+      ]
+    },
+    {
+      "id": "neotraditional-country",
+      "name": "新传统乡村",
+      "en": "Neotraditional Country",
+      "branch": "乡村与纳什维尔",
+      "branchEn": "Country & Nashville",
+      "era": "1980s–1990s",
+      "origin": "纳什维尔",
+      "bpm": "80–140",
+      "energy": 54,
+      "tagline": "回到钢棒吉他与小提琴，把乡村拉回酒吧。",
+      "description": "八十年代，流行化的城市牛仔让老派听众不满，Randy Travis 在 1986 年以深沉嗓音和近乎原声的编制掀起回归潮。George Strait 接续传统，把西部摇摆、酒吧舞曲与钢棒吉他放回乡村电台，逼着九十年代乡村在传统与跨界间找平衡。",
+      "traits": [
+        "钢棒吉他",
+        "小提琴",
+        "传统唱腔",
+        "酒吧舞曲"
+      ],
+      "artists": [
+        "George Strait",
+        "Randy Travis",
+        "Reba McEntire"
+      ],
+      "why": "新传统乡村在八十年代把被流行制作稀释的乡村重新锚回根源：它证明钢棒吉他、提琴与朴素叙事仍能卖出百万，也为九十年代乡村大跨界的底气留住了本色。",
+      "track": {
+        "title": "Forever and Ever, Amen",
+        "artist": "Randy Travis",
+        "year": 1987,
+        "note": "钢琴与钢棒吉他铺出暖色，Randy Travis 用低沉男中音把承诺唱成誓言；合唱一加入，传统乡村的笃定立刻回来了。"
+      },
+      "also": [
+        {
+          "title": "Amarillo by Morning",
+          "artist": "George Strait",
+          "year": 1983
+        },
+        {
+          "title": "Fancy",
+          "artist": "Reba McEntire",
+          "year": 1990
+        }
+      ]
+    },
+    {
+      "id": "folk-rock",
+      "name": "民谣摇滚",
+      "en": "Folk Rock",
+      "branch": "唱作与民谣摇滚",
+      "branchEn": "Singer-Songwriter & Folk Rock",
+      "era": "1960s",
+      "origin": "美国",
+      "bpm": "90–140",
+      "energy": 62,
+      "tagline": "给抗议的歌谣插上电，音量立刻翻倍。",
+      "description": "1965 年，洛杉矶的 The Byrds 把 Bob Dylan 的《铃鼓先生》用十二弦电吉他和密集和声唱成冠军单曲，民谣的歌词与摇滚的编制从此合流。同年 Dylan 在新港民谣节插电引发嘘声，却打开了另一扇门，乡村、迷幻与英式民谣摇滚的分支由此长成。",
+      "traits": [
+        "十二弦吉他",
+        "多声部和声",
+        "诗意歌词",
+        "电声编制"
+      ],
+      "artists": [
+        "The Byrds",
+        "Bob Dylan",
+        "Crosby, Stills, Nash & Young"
+      ],
+      "why": "民谣摇滚让“有话说”的歌进入摇滚电台的黄金时段：它证明电吉他与多声部和声可以承载诗歌和社会评论，也直接塑造了六十年代反文化运动的背景音乐。",
+      "track": {
+        "title": "Mr. Tambourine Man",
+        "artist": "The Byrds",
+        "year": 1965,
+        "note": "十二弦电吉他的前奏像一道金光劈开民谣的木质底色，四个人的合唱把原本散漫的歌词收束成明亮的流行结构。"
+      },
+      "also": [
+        {
+          "title": "Turn! Turn! Turn! (To Everything There Is a Season)",
+          "artist": "The Byrds",
+          "year": 1965
+        },
+        {
+          "title": "Like a Rolling Stone",
+          "artist": "Bob Dylan",
+          "year": 1965
+        }
+      ]
+    },
+    {
+      "id": "singer-songwriter",
+      "name": "创作歌手",
+      "en": "Singer-Songwriter",
+      "branch": "唱作与民谣摇滚",
+      "branchEn": "Singer-Songwriter & Folk Rock",
+      "era": "1960s–1970s",
+      "origin": "美国",
+      "bpm": "60–120",
+      "energy": 38,
+      "tagline": "一个人、一把琴，把私事写成时代。",
+      "description": "六十年代末，一批把吉他、钢琴与日记式歌词握在自己手里的创作者走上前台：Joni Mitchell 与 Carole King 让“作者即演唱者”成为独立的艺术身份。她们不靠舞池，而靠卧室与唱机旁的安静聆听传播；《Tapestry》把这种亲密感变成了销量奇迹。",
+      "traits": [
+        "日记式歌词",
+        "自弹自唱",
+        "钢琴或木吉他",
+        "私密叙事"
+      ],
+      "artists": [
+        "Joni Mitchell",
+        "Carole King",
+        "James Taylor"
+      ],
+      "why": "创作歌手把“作者性”从幕后推到台前：写歌的人可以唱自己的故事，不必再借别人的嗓子。它奠定了现代流行与独立音乐中核心的作者观——真诚、私密、可被追问。",
+      "track": {
+        "title": "Both Sides, Now",
+        "artist": "Joni Mitchell",
+        "year": 1969,
+        "note": "Joni 在《Clouds》里只用开放调弦吉他与清亮嗓音，把云与爱唱成少女的困惑；副歌每重复一次，就多一层阴影。"
+      },
+      "also": [
+        {
+          "title": "A Case of You",
+          "artist": "Joni Mitchell",
+          "year": 1971
+        },
+        {
+          "title": "You've Got a Friend",
+          "artist": "Carole King",
+          "year": 1971
+        }
+      ]
+    },
+    {
+      "id": "indie-folk",
+      "name": "独立民谣",
+      "en": "Indie Folk",
+      "branch": "唱作与民谣摇滚",
+      "branchEn": "Singer-Songwriter & Folk Rock",
+      "era": "2000s",
+      "origin": "美国",
+      "bpm": "70–130",
+      "energy": 40,
+      "tagline": "卧室里的班卓琴，把民谣唱给耳机听。",
+      "description": "二〇〇年代中期，一批受民谣与乡村影响、用独立摇滚方式录制的音乐人冒了出来，把班卓、曼陀林、和声与录音机的嘶声混在一起。二〇〇七年，Bon Iver 在威斯康星雪林小屋独自录成的《For Emma, Forever Ago》通过网络口碑传开，成为这场浪潮的图腾。",
+      "traits": [
+        "卧室录音",
+        "多轨和声",
+        "班卓与曼陀林",
+        "低保真质感"
+      ],
+      "artists": [
+        "Bon Iver",
+        "Fleet Foxes",
+        "Iron & Wine"
+      ],
+      "why": "独立民谣把民谣从传统变成个人语言：它不追求田野录音的纯粹，而把老乐器、雪地木屋和笔记本里的私事混进独立摇滚的审美，让年轻一代重新拿起木吉他。",
+      "track": {
+        "title": "Skinny Love",
+        "artist": "Bon Iver",
+        "year": 2007,
+        "note": "Justin Vernon 的多层叠录假声与急促扫弦的木吉他，把心碎唱得像独自在空无一人的木屋里对着墙壁说话。"
+      },
+      "also": [
+        {
+          "title": "White Winter Hymnal",
+          "artist": "Fleet Foxes",
+          "year": 2008
+        },
+        {
+          "title": "Naked as We Came",
+          "artist": "Iron & Wine",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "psychedelic-folk",
+      "name": "迷幻民谣",
+      "en": "Psychedelic Folk",
+      "branch": "唱作与民谣摇滚",
+      "branchEn": "Singer-Songwriter & Folk Rock",
+      "era": "1960s–1970s",
+      "origin": "旧金山 · 伦敦",
+      "bpm": "60–130",
+      "energy": 48,
+      "tagline": "木吉他也能看见幻觉的彩虹。",
+      "description": "六十年代中后期，旧金山与伦敦的民谣乐手用开放调弦、东方乐器与录音室叠录制造迷幻体验。The Incredible String Band 把西塔琴混进苏格兰民谣；Donovan 用嗡鸣与神话意象把木吉他推进迷幻，为后来的怪诞民谣铺路。",
+      "traits": [
+        "开放调弦",
+        "东方乐器",
+        "神话意象",
+        "实验叠录"
+      ],
+      "artists": [
+        "The Incredible String Band",
+        "Donovan",
+        "Pentangle"
+      ],
+      "why": "迷幻民谣把民谣的叙事骨架交给录音室与东方音阶去溶解，证明木吉他也能制造空间的眩晕；它替后来的怪诞民谣与实验民谣打开了一条回到古老的迷幻通道。",
+      "track": {
+        "title": "Hurdy Gurdy Man",
+        "artist": "Donovan",
+        "year": 1968,
+        "note": "Donovan 的吉他带着印度式嗡鸣，鼓点沉如心跳，人声在混响里忽远忽近；中段电吉他与西塔琴般的音色把民谣推进迷幻漩涡。"
+      },
+      "also": [
+        {
+          "title": "The Hedgehog's Song",
+          "artist": "The Incredible String Band",
+          "year": 1968
+        },
+        {
+          "title": "Light Flight",
+          "artist": "Pentangle",
+          "year": 1969
+        }
+      ]
+    },
+    {
+      "id": "freak-folk",
+      "name": "怪诞民谣",
+      "en": "Freak Folk",
+      "branch": "唱作与民谣摇滚",
+      "branchEn": "Singer-Songwriter & Folk Rock",
+      "era": "2000s",
+      "origin": "美国",
+      "bpm": "60–130",
+      "energy": 40,
+      "tagline": "长发、竖琴与走调的口哨，民谣的流浪马戏团。",
+      "description": "二〇〇〇年代初，纽约与旧金山的音乐人重新翻出六十年代迷幻民谣，用竖琴、班卓、手鼓和刻意粗糙的录音做出流浪剧团式的演出。Joanna Newsom 与 Devendra Banhart 把童谣、中世纪调式与即兴噪音混在一起，在独立厂牌的客厅巡演里长大。",
+      "traits": [
+        "竖琴与班卓",
+        "童谣腔",
+        "即兴噪音",
+        "流浪剧场"
+      ],
+      "artists": [
+        "Devendra Banhart",
+        "Joanna Newsom",
+        "Animal Collective"
+      ],
+      "why": "怪诞民谣把“民谣”从写实叙事拉回童话与癫狂，用不规整的嗓音和古怪配器证明传统乐器仍有未被开垦的声响；它也让 2000 年代独立音乐保有手作与冒险气息。",
+      "track": {
+        "title": "Sprout and the Bean",
+        "artist": "Joanna Newsom",
+        "year": 2004,
+        "note": "Joanna Newsom 的竖琴像溪水拨动，尖细古老的嗓音像在念一首中世纪童谣；整首歌没有流行乐骨架，却抓住你耳朵。"
+      },
+      "also": [
+        {
+          "title": "At the Hop",
+          "artist": "Devendra Banhart",
+          "year": 2004
+        },
+        {
+          "title": "Leaf House",
+          "artist": "Animal Collective",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "anti-folk",
+      "name": "反民谣",
+      "en": "Anti-Folk",
+      "branch": "唱作与民谣摇滚",
+      "branchEn": "Singer-Songwriter & Folk Rock",
+      "era": "1980s–2000s",
+      "origin": "纽约东村",
+      "bpm": "70–140",
+      "energy": 50,
+      "tagline": "跑调的嗓子、刻薄的笑话，把民谣复兴拆掉重装。",
+      "description": "八十年代，纽约东村咖啡馆一带聚集起一批拒绝民谣复兴“纯洁腔调”的创作者，用跑调的嗓音、朋克式的粗野与自嘲歌词唱城市里的窘迫。Regina Spektor、Kimya Dawson 与 Jeffrey Lewis 在 2000 年代把它带进独立场景。",
+      "traits": [
+        "跑调唱腔",
+        "自嘲歌词",
+        "东村咖啡馆",
+        "朋克姿态"
+      ],
+      "artists": [
+        "Regina Spektor",
+        "Kimya Dawson",
+        "Jeffrey Lewis"
+      ],
+      "why": "反民谣用自嘲和噪音拆掉民谣的真诚滤镜，让城市青年的尴尬、失败与玩笑也能成为歌；它替 2000 年代独立民谣清出场，证明民谣不必总是庄重。",
+      "track": {
+        "title": "Us",
+        "artist": "Regina Spektor",
+        "year": 2004,
+        "note": "Regina Spektor 用钢琴、拍手与古怪嗓音把旧日恋情唱成东欧童话；突然加快的绕口令，是反民谣对“优美”的冒犯。"
+      },
+      "also": [
+        {
+          "title": "Loose Lips",
+          "artist": "Kimya Dawson",
+          "year": 2006
+        },
+        {
+          "title": "Time Machine",
+          "artist": "Jeffrey Lewis",
+          "year": 2005
+        }
+      ]
+    },
+    {
+      "id": "americana",
+      "name": "美式根源",
+      "en": "Americana",
+      "branch": "美式根源与当代",
+      "branchEn": "Americana & Modern",
+      "era": "1990s–2000s",
+      "origin": "美国",
+      "bpm": "65–140",
+      "energy": 48,
+      "tagline": "所有不肯被归类的声音，在这里落脚。",
+      "description": "“Americana”是九十年代才被美国唱片业启用的分类，用来安放那些扎根乡村、民谣与布鲁斯、却不肯被榜单收编的音乐。九十年代后期，这个标签逐渐固定下来；而 The Band 一九六八年的《The Weight》被追认为精神源头——那时这个词还不存在。",
+      "traits": [
+        "根源混血",
+        "唱作传统",
+        "乐队编制",
+        "独立精神"
+      ],
+      "artists": [
+        "The Band",
+        "Lucinda Williams",
+        "Jason Isbell"
+      ],
+      "why": "Americana 为无法归类的根源音乐正名：它让既不够乡村也不够摇滚的老派声音有了电台与听众，证明根源音乐不是博物馆，而是仍在生长的混血传统。",
+      "track": {
+        "title": "The Weight",
+        "artist": "The Band",
+        "year": 1968,
+        "note": "沙哑的鼓与嗓音、教堂般的管风琴和三个人的轮唱，把一首关于负担与告别的歌谣唱成了后来 Americana 的通行证。"
+      },
+      "also": [
+        {
+          "title": "Car Wheels on a Gravel Road",
+          "artist": "Lucinda Williams",
+          "year": 1998
+        },
+        {
+          "title": "Cover Me Up",
+          "artist": "Jason Isbell",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "alternative-country",
+      "name": "另类乡村",
+      "en": "Alternative Country",
+      "branch": "美式根源与当代",
+      "branchEn": "Americana & Modern",
+      "era": "1980s–1990s",
+      "origin": "美国",
+      "bpm": "75–140",
+      "energy": 56,
+      "tagline": "在乡村与朋克的夹缝里，重新发明酒吧歌。",
+      "description": "八十年代后期，一批厌倦纳什维尔工业与摇滚套路的乐手转向三四十年代的旧唱片。Uncle Tupelo 在 1990 年用粗粝吉他、班卓与乡村哀愁录出《No Depression》；随后 Wilco 把它扩展成横跨独立摇滚与根源音乐的另类乡村运动。",
+      "traits": [
+        "粗粝录音",
+        "乡村乐器",
+        "独立摇滚",
+        "地下巡演"
+      ],
+      "artists": [
+        "Uncle Tupelo",
+        "Wilco",
+        "Drive-By Truckers"
+      ],
+      "why": "另类乡村让被大厂牌排除的粗粝声音重获合法性：它把朋克态度带进乡村，把老唱片的哀愁交还给独立摇滚听众，促成 Americana 成为独立门类。",
+      "track": {
+        "title": "Whiskey Bottle",
+        "artist": "Uncle Tupelo",
+        "year": 1990,
+        "note": "失真吉他、拖沓鼓点与 Jeff Tweedy 疲惫嗓音，把酒馆自白唱得既像乡村又像朋克；副歌收紧，像醉汉听见自己名字。"
+      },
+      "also": [
+        {
+          "title": "Casino Queen",
+          "artist": "Wilco",
+          "year": 1995
+        },
+        {
+          "title": "Zip City",
+          "artist": "Drive-By Truckers",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "red-dirt",
+      "name": "红土音乐",
+      "en": "Red Dirt",
+      "branch": "美式根源与当代",
+      "branchEn": "Americana & Modern",
+      "era": "1990s–2000s",
+      "origin": "俄克拉何马",
+      "bpm": "80–140",
+      "energy": 58,
+      "tagline": "俄克拉何马的红土地，长出无标签的酒吧摇滚。",
+      "description": "红土音乐得名于俄克拉何马州的红壤，九十年代在斯蒂尔沃特与诺曼的酒吧里成形。它不收编于纳什维尔，也不同于德州亡命乡村，而是把乡村创作、南方摇滚、蓝调与民谣揉成自由的现场乐队声音，靠大学城巡演与口碑传遍西南。",
+      "traits": [
+        "南方摇滚",
+        "酒吧现场",
+        "乡村创作",
+        "长即兴"
+      ],
+      "artists": [
+        "Cross Canadian Ragweed",
+        "Turnpike Troubadours",
+        "Jason Boland & The Stragglers"
+      ],
+      "why": "红土音乐证明在纳什维尔与德州之外，美国内陆也能自养一套现场音乐生态；它靠大学城电台与酒吧巡演，把乡村、摇滚与蓝调的混合体变成一代中西部青年的共同口音。",
+      "track": {
+        "title": "17",
+        "artist": "Cross Canadian Ragweed",
+        "year": 2002,
+        "note": "Cody Canada 用粗粝嗓音唱十七岁想逃出小镇的躁动，失真吉他顶着旋律冲；副歌像整间酒吧举起酒瓶，乡愁被唱成摇滚。"
+      },
+      "also": [
+        {
+          "title": "Somewhere Down in Texas",
+          "artist": "Jason Boland & The Stragglers",
+          "year": 1999
+        },
+        {
+          "title": "Long Hot Summer Day",
+          "artist": "Turnpike Troubadours",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "newgrass",
+      "name": "新草音乐",
+      "en": "Newgrass",
+      "branch": "美式根源与当代",
+      "branchEn": "Americana & Modern",
+      "era": "1970s",
+      "origin": "肯塔基 · 旧金山",
+      "bpm": "90–150",
+      "energy": 68,
+      "tagline": "蓝草的速度不变，地图却开向爵士与摇滚。",
+      "description": "六十年代末，New Grass Revival 在肯塔基成立，把班卓、曼陀林与提琴用于摇滚、放克与长篇即兴，“新草”由此得名。七十年代，Sam Bush 与 Béla Fleck 把爵士和声、电贝斯与跨界曲目带进原声编制，发展出“原声爵士”与前卫蓝草。",
+      "traits": [
+        "长篇即兴",
+        "放克节奏",
+        "爵士和声",
+        "电声融入"
+      ],
+      "artists": [
+        "New Grass Revival",
+        "Sam Bush",
+        "Béla Fleck"
+      ],
+      "why": "新草音乐把蓝草从“守旧曲目”变成开放即兴的乐手音乐：它让班卓与曼陀林可以弹爵士、放克与摇滚，也让八十年代后的原声跨界与即兴乐队场景有了可靠的祖先。",
+      "track": {
+        "title": "Doin' My Time",
+        "artist": "New Grass Revival",
+        "year": 1975,
+        "note": "一首老囚歌被他们拉成六分钟的长篇：前段还是蓝草和声，中段班卓与提琴开始即兴冲刺，摇滚鼓点和电贝斯从底下把速度顶起来。"
+      },
+      "also": [
+        {
+          "title": "These Days",
+          "artist": "New Grass Revival",
+          "year": 1975
+        },
+        {
+          "title": "Whitewater",
+          "artist": "Béla Fleck",
+          "year": 1988
+        }
+      ]
+    },
+    {
+      "id": "gothic-americana",
+      "name": "哥特美式",
+      "en": "Gothic Americana",
+      "branch": "美式根源与当代",
+      "branchEn": "Americana & Modern",
+      "era": "1990s–2000s",
+      "origin": "美国",
+      "bpm": "60–120",
+      "energy": 42,
+      "tagline": "教堂挽歌、谋杀歌谣与荒原上的暗影。",
+      "description": "九十年代，一批创作者把阿巴拉契亚的谋杀歌谣、南方哥特小说与福音挽歌翻出来，用缓慢班卓、大提琴与低沉嗓音唱死亡与罪。16 Horsepower 从丹佛崛起，Gillian Welch 与 Woven Hand 也常被归入这条暗线，把旧约式的恐惧放进现代录音。",
+      "traits": [
+        "谋杀歌谣",
+        "低音提琴",
+        "班卓",
+        "南方哥特"
+      ],
+      "artists": [
+        "16 Horsepower",
+        "Gillian Welch",
+        "Woven Hand"
+      ],
+      "why": "哥特美式把民谣中一直存在的死亡与信仰阴影推到台前：它提醒听众，阿巴拉契亚传统从来不只阳光明媚，也有旧约式的罪与罚，为暗色根源音乐提供了谱系。",
+      "track": {
+        "title": "Black Soul Choir",
+        "artist": "16 Horsepower",
+        "year": 1996,
+        "note": "David Eugene Edwards 嗓音像布道像诅咒，班卓与大提琴在身后压来；鼓点像钟声，把罪人自白敲成哥特挽歌。"
+      },
+      "also": [
+        {
+          "title": "Caleb Meyer",
+          "artist": "Gillian Welch",
+          "year": 1998
+        },
+        {
+          "title": "The Good Hand",
+          "artist": "Woven Hand",
+          "year": 2002
+        }
+      ]
+    },
+    {
+      "id": "folk-punk",
+      "name": "民谣朋克",
+      "en": "Folk Punk",
+      "branch": "美式根源与当代",
+      "branchEn": "Americana & Modern",
+      "era": "1990s–2000s",
+      "origin": "美国",
+      "bpm": "110–180",
+      "energy": 82,
+      "tagline": "一把走音木吉他，唱得比朋克还横。",
+      "description": "九十年代，美国地下场景把朋克与木吉他合在一起，Plan-It-X 厂牌的 DIY 巡演让它成形。Andrew Jackson Jihad、Defiance, Ohio 与 Days N' Daze 用手风琴和嘶吼唱流浪、贫困与无政府主义，把愤怒塞回营地歌。",
+      "traits": [
+        "原声朋克",
+        "嘶吼合唱",
+        "手风琴",
+        "DIY巡演"
+      ],
+      "artists": [
+        "Andrew Jackson Jihad",
+        "Defiance, Ohio",
+        "Days N' Daze"
+      ],
+      "why": "民谣朋克把朋克的能量从电吉他里抽出来，接回能在客厅与街头开唱的木吉他；它让无政府主义、流浪与青年沮丧重新有歌可唱，也守住了地下音乐的手工精神。",
+      "track": {
+        "title": "People II: The Reckoning",
+        "artist": "Andrew Jackson Jihad",
+        "year": 2007,
+        "note": "Sean Bonnette 用快崩溃的嗓音唱对人类的好意与失望，木吉他扫得像朋克；副歌合唱粗糙热血，像车库里的鼓劲。"
+      },
+      "also": [
+        {
+          "title": "The Best Ever Death Metal Band in Denton",
+          "artist": "The Mountain Goats",
+          "year": 2002
+        },
+        {
+          "title": "Oh, Susquehanna!",
+          "artist": "Defiance, Ohio",
+          "year": 2006
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "牛仔民谣",
+      "en": "Cowboy Songs",
+      "desc": "从赶牛人的营地歌到好莱坞西部片，牛仔民谣用吉他、口哨与套索把辽阔的西部唱成美国神话。",
+      "track": "Gene Autry — Back in the Saddle Again (1939)"
+    },
+    {
+      "name": "工人民谣",
+      "en": "Labor & Union Songs",
+      "desc": "矿难、罢工与工会集会催生的歌谣，一把班卓或木吉他就能带着整条街唱出诉求，是民谣复兴最直接的火种。",
+      "track": "Pete Seeger — Which Side Are You On? (1956)"
+    },
+    {
+      "name": "蓝草复兴",
+      "en": "Bluegrass Revival",
+      "desc": "六十年代，蓝草借电视、大学民谣节与新一代乐手重回大众视野，把山地里的高速合奏带进音乐厅和排行榜。",
+      "track": "The Osborne Brothers — Rocky Top (1967)"
+    },
+    {
+      "name": "前卫蓝草",
+      "en": "Progressive Bluegrass",
+      "desc": "在蓝草编制里加入爵士和声、古典训练与新曲目，乐手把班卓、曼陀林和提琴当成可以独奏的现代乐器。",
+      "track": "Punch Brothers — Rye Whiskey (2010)"
+    },
+    {
+      "name": "凯尔特朋克",
+      "en": "Celtic Punk",
+      "desc": "把锡口笛、班卓与凯尔特舞曲塞进朋克的失真与怒吼，八十年代由伦敦的 The Pogues 定型，后来传遍全球酒吧。",
+      "track": "The Pogues — Dirty Old Town (1985)"
+    },
+    {
+      "name": "谋杀歌谣",
+      "en": "Murder Ballads",
+      "desc": "英美民谣里最黑暗的一支：情杀、鬼魂与绞架被唱成琅琅上口的叙事歌，Nick Cave 在九十年代把它重新带回流行视野。",
+      "track": "Nick Cave & The Bad Seeds feat. Kylie Minogue — Where the Wild Roses Grow (1996)"
+    },
+    {
+      "name": "海民歌谣",
+      "en": "Sea Shanties",
+      "desc": "水手在拉缆绳与起锚时合唱的节拍歌，领唱与齐唱此起彼伏；2020 年代它又在短视频里意外翻红。",
+      "track": "The Longest Johns — Wellerman (2018)"
+    },
+    {
+      "name": "民谣复兴",
+      "en": "Folk Revival",
+      "desc": "五十年代末至六十年代，大学校园与咖啡馆里的年轻人重新拾起老民歌，把《Tom Dooley》唱成流行金曲并推向抗议运动。",
+      "track": "The Kingston Trio — Tom Dooley (1958)"
+    }
+  ]
+}

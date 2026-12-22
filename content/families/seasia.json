@@ -1,0 +1,1156 @@
+{
+  "id": "seasia",
+  "name": "东南亚音乐",
+  "en": "SOUTHEAST ASIAN MUSIC",
+  "epithet": "季风、铜锣与热带城市的节拍",
+  "tagline": "从湄公河畔的笙与铜锣，到马尼拉与雅加达的霓虹舞池，季风把节拍吹向每一座港口。",
+  "era": "1960s — 至今",
+  "origin": "泰国 · 印尼 · 越南 · 菲律宾 · 马来西亚",
+  "intro": "东南亚音乐是季风、铜锣与港口城市共同养出的声音：大陆一侧，笙与莫兰的对唱从湄公河畔一路唱进曼谷夜店；海岛一侧，甘美兰的青铜泛音托着皮影戏，当杜特与科普洛把婚礼和街头变成舞池。越南的波莱罗、菲律宾的乐队与偶像、马来西亚的多元语流行，在战争、移民与流媒体里不断换挡。它没有单一中心，只有无数条在岛屿与半岛之间摆渡的节奏。",
+  "manifesto": "季风一吹，整片群岛就开始打拍子。",
+  "history": [
+    {
+      "year": "16世纪–1930s",
+      "title": "铜锣、皮影与竹筒",
+      "text": "甘美兰的青铜锣与键板在爪哇和巴厘的宫廷、寺庙与稻田仪式里回响了几百年，常与皮影戏（wayang）、舞剧和成年礼共生，乐手靠肯当鼓的暗号与彼此呼吸同步，而不是依赖指挥。一套完整的甘美兰包括两套音阶的青铜键板、肯当鼓、竹笛与女声（sindhen），曲谱主要靠口传与记忆。十九世纪以后，日惹与梭罗的王宫各自发展出斯伦德罗与佩洛格两套音阶的曲目，巴厘则把甘美兰推向更快的切分与交错敲击。与此同时，西爪哇的竹制昂格隆在稻作仪式里代代相传；1938 年，Daeng Soetigna 把它调成十二平均律，让这件民间乐器能够合奏现代旋律。2010 年，昂格隆被列入联合国教科文组织人类非物质文化遗产名录；甘美兰也在 2021 年获得同样认定。"
+    },
+    {
+      "year": "1940s–1970s",
+      "title": "卢克通、莫兰与当杜特",
+      "text": "二战后，泰国中部出现卢克通，一九六四年电视节目为它定名。素拉蓬·颂巴查伦把乡间曲调、马来节奏与美国乡村乐揉进乐队编制，被尊为“卢克通之王”；七十年代末，蓬蓬·端占又用电声与舞步把它带进都市。东北伊桑的莫兰原本由笙（khaen）伴奏、歌者即兴对唱，七十年代末班延·拉甘把舞台与电声带进曼谷，让伊桑乡音进入全国电台。同一时期，印尼的克隆宗仍在城市客厅里轻轻摇摆，而 1973 年 Rhoma Irama 与 Soneta 乐队以《Begadang》把印度塔布拉鼓、电吉他与说教歌词熔成当杜特，Elvy Sukaesih 接棒成为“当杜特女王”，让这种草根舞曲在婚礼与夜市扎根。"
+    },
+    {
+      "year": "1970s–1980s",
+      "title": "马尼拉之声与 Pinoy Rock",
+      "text": "一九七二年马科斯宣布戒严，菲律宾乐手在审查与宵禁之间找到两条路。马尼拉之声选择轻快：Hotdog 把英语与他加禄语混着唱，1976 年的《Manila》成为城市颂歌；VST & Company 借迪斯科热潮，以 1978 年的《Awitin Mo at Isasayaw Ko》引爆 VST 狂热；APO Hiking Society 则用三人合唱与校园幽默唱出《Panalangin》。另一条路是摇滚：Juan de la Cruz Band 的《Himig Natin》被称作第一首菲律宾摇滚国歌，Freddie Aguilar 的《Anak》在 1978 年红遍亚洲，Asin 把民谣、环保与抗议写进歌里。两条路后来在 Eraserheads 与 Rivermaya 的九十年代乐队浪潮里汇合。"
+    },
+    {
+      "year": "1980s–1990s",
+      "title": "都市偶像与舞曲前夜",
+      "text": "一九八〇年代，泰国唱片工业在曼谷起飞：GMM Grammy 等厂牌把泰国旋律与合成器流行结合，Bird Thongchai 的《Sabai Sabai》成为国民金曲，Tata Young 后来以英语专辑闯进亚洲市场。印尼这边，Dewa 19 与 Sheila on 7 把摇滚乐队与都会情歌做成年青一代的共同记忆；马来西亚的 Siti Nurhaliza 在 1997 年以《Cindai》把传统马来旋律唱成流行经典，Sudirman 的《Merisik Khabar》则早已是八十年代的国民金曲。越南在革新开放后迎来港台与韩流卡带，My Tam 在二〇〇〇年代初成为国民天后；西贡与河内的夜店 DJ 把越南流行叠上高速四拍，孕育出后来的 Vinahouse。"
+    },
+    {
+      "year": "1990s–至今",
+      "title": "流媒体与偶像新浪潮",
+      "text": "二十一世纪，流媒体与短视频改写了东南亚的音乐版图。越南的 Sơn Tùng M-TP 用 R&B 与电子制作把 V-Pop 推向亿万点击，Hoàng Thùy Linh 的《See Tình》在 2022 年成为全亚洲的舞蹈挑战；Masew、K-ICM 与 Pháo 则让 Vinahouse 从夜店土嗨变成出口标签。印尼的 Rich Brian 与 NIKI 经 88rising 走向全球，Nadin Amizah、Hindia 的卧室独立与 Via Vallen、Nella Kharisma 的当杜特科普洛同时繁荣。菲律宾的 SB19、BINI 以刀群舞与全开麦掀起 P-Pop 热潮，Moira Dela Torre 与 Ben&Ben 守住原声抒情；泰国的 Phum Viphurit、HYBS 与 Polycat 则把曼谷的松弛感送上世界歌单。"
+    }
+  ],
+  "dna": {
+    "bpm": "70–150",
+    "energy": 68,
+    "groove": 82,
+    "acoustic": 60,
+    "experiment": 52,
+    "dance": 80
+  },
+  "instruments": [
+    "甘美兰铜锣",
+    "肯当鼓",
+    "安格隆竹筒",
+    "泰国木琴",
+    "笙（Khaen）",
+    "竹笛"
+  ],
+  "keywords": [
+    "季风",
+    "铜锣",
+    "对唱",
+    "舞池",
+    "混血"
+  ],
+  "didYouKnow": "甘美兰曲目《Ketawang: Puspawarna》在 1971 年由 Nonesuch 厂牌于日惹 Paku Alaman 王宫录下，1977 年随旅行者号探测器刻入金唱片，成为人类送往星际的少数东南亚录音之一；录制时王宫大厅里的麻雀叫声也被一并保留。",
+  "listenGuide": [
+    {
+      "title": "先听什么",
+      "text": "先跟着《Kaew Ro Phee》的泰国木琴与《Begadang》的塔布拉鼓摇起来，感受乡野与街头的两种热度；再听《Diễm Xưa》与《Bengawan Solo》，让慢拍把人带回西贡与梭罗的旧时光。"
+    },
+    {
+      "title": "再听什么",
+      "text": "再按地理走一圈：泰国的卢克通与莫兰、越南的波莱罗与 V-Pop、印尼的甘美兰与当杜特、菲律宾的摇滚与偶像、马来西亚的多元流行；最后听《GENTO》与《See Tình》，看流媒体时代的新一代如何把方言唱成全球节拍。"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "luk-thung",
+      "name": "卢克通",
+      "en": "Luk Thung",
+      "branch": "大陆东南亚",
+      "branchEn": "Mainland Southeast Asia",
+      "era": "1940s–至今",
+      "origin": "泰国中部",
+      "bpm": "90–130",
+      "energy": 58,
+      "tagline": "稻田、寺庙与城市霓虹，泰国乡下人的流行歌。",
+      "description": "卢克通意为“田野之子”，二战后在泰国中部成形，一九六四年随电视节目定名。它把泰国乡间曲调、马来与拉丁节奏、美国乡村乐揉进乐队编制，唱农民的迁徙、爱情与乡愁。素拉蓬被尊为“卢克通之王”，蓬蓬在八十年代把舞曲节拍带进都市；比起宫廷味的卢克格隆，它更草根直白。",
+      "traits": [
+        "乡野叙事",
+        "泰国曲调",
+        "铜管编制",
+        "草根舞步"
+      ],
+      "artists": [
+        "Suraphol Sombatcharoen",
+        "Pumpuang Duangjan",
+        "Jintara Poonlarp"
+      ],
+      "why": "卢克通是泰国最广大的草根声音：它把乡音、寺庙节庆与都市霓虹编成普通人的流行歌，也让东北移民在曼谷的卡带里听见故乡，并哺育了后来的莫兰辛与泰式流行。",
+      "track": {
+        "title": "แก้วรอพี่ (Kaew Ro Phee)",
+        "artist": "Pumpuang Duangjan",
+        "year": 1976,
+        "note": "蓬蓬的成名曲，泰国木琴与电吉他绕着“Kaew 啊，我在等你”打转；听她尾音那一点哭腔，把乡下姑娘的等待唱得又倔又软。"
+      },
+      "also": [
+        {
+          "title": "Sip Hok Pi Haeng Khwam Lang (สิบหกปีแห่งความหลัง)",
+          "artist": "Suraphol Sombatcharoen",
+          "year": 1968
+        },
+        {
+          "title": "Sao Na Sang Fan (สาวนาสั่งแฟน)",
+          "artist": "Pumpuang Duangjan",
+          "year": 1983
+        }
+      ]
+    },
+    {
+      "id": "mor-lam",
+      "name": "莫兰",
+      "en": "Mor Lam",
+      "branch": "大陆东南亚",
+      "branchEn": "Mainland Southeast Asia",
+      "era": "1950s–至今",
+      "origin": "泰国东北 · 老挝",
+      "bpm": "100–140",
+      "energy": 70,
+      "tagline": "一把笙、一张快嘴，把伊桑的乡愁唱成通宵。",
+      "description": "莫兰是泰国东北伊桑与老挝共有的说唱式歌唱传统，“莫”是师傅，“兰”是曲调。传统由笙伴奏，歌者按押韵即兴对答，讲爱情、贫苦与民间故事；七十年代末班延·拉甘把电声与舞台带进曼谷，此后吉他、键盘和舞群加入，节奏越来越快，仍保留一唱一和的机锋。",
+      "traits": [
+        "笙伴奏",
+        "即兴对答",
+        "伊桑方言",
+        "叙事长歌"
+      ],
+      "artists": [
+        "Banyen Rakkaen",
+        "Jintara Poonlarp",
+        "Siriporn Ampaipong"
+      ],
+      "why": "莫兰把说唱、押韵与仪式聚在一场演出里，是东南亚最古老的“说唱对决”之一。它让被曼谷轻视的伊桑乡音成为全国主流，也证明方言与乡土经验足以撑起唱片工业。",
+      "track": {
+        "title": "รักสลายดอกฝ้ายบาน (Rak Salai Dokfai Ban)",
+        "artist": "Jintara Poonlarp",
+        "year": 1998,
+        "note": "吉他与笙一左一右撑开旋律，Jintara 的尾音轻轻上挑；听她把“花谢”唱得既泼辣又委屈，莫兰的现代面貌尽在其中。"
+      },
+      "also": [
+        {
+          "title": "Isan Lam Phloen (อีสานลำเพลิน)",
+          "artist": "Banyen Rakkaen",
+          "year": 2005
+        },
+        {
+          "title": "หน้าฮ้านประจานฮัก",
+          "artist": "Siriporn Ampaipong",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "thai-pop",
+      "name": "泰式流行",
+      "en": "Thai Pop",
+      "branch": "大陆东南亚",
+      "branchEn": "Mainland Southeast Asia",
+      "era": "1980s–至今",
+      "origin": "曼谷",
+      "bpm": "90–130",
+      "energy": 72,
+      "tagline": "曼谷霓虹下的甜歌与舞步，把泰语唱成主流。",
+      "description": "八十年代，泰国唱片工业在曼谷成熟：GMM Grammy 把泰国旋律、合成器流行与舞曲结合，Bird Thongchai 的《Sabai Sabai》把“轻松”唱成口头禅，Tata Young 闯进亚洲英语歌坛。它讲究抓耳副歌与明亮编曲，比卢克通更都市。",
+      "traits": [
+        "抓耳副歌",
+        "合成器",
+        "舞曲编制",
+        "偶像魅力"
+      ],
+      "artists": [
+        "Bird Thongchai McIntyre",
+        "Tata Young",
+        "Palmy"
+      ],
+      "why": "泰式流行把卢克通的旋律本能带进现代唱片工业，证明泰语歌不必靠翻唱也能成为区域流行，也养成了泰国听众对好听、好跳、好看的胃口。",
+      "track": {
+        "title": "สบาย สบาย (Sabai Sabai)",
+        "artist": "Bird Thongchai McIntyre",
+        "year": 1987,
+        "note": "Bird 懒洋洋地念着“Sabai Sabai”，铜管与合成器跟上；听副歌合唱团跳步的节拍，是八十年代曼谷的声音广告。"
+      },
+      "also": [
+        {
+          "title": "I Believe",
+          "artist": "Tata Young",
+          "year": 2004
+        },
+        {
+          "title": "Yak Rong Dang Dang (อยากร้องดังดัง)",
+          "artist": "Palmy",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "thai-indie",
+      "name": "泰国独立",
+      "en": "Thai Indie",
+      "branch": "大陆东南亚",
+      "branchEn": "Mainland Southeast Asia",
+      "era": "2000s–至今",
+      "origin": "曼谷 · 清迈",
+      "bpm": "80–150",
+      "energy": 62,
+      "tagline": "小厂牌、卧室吉他，把曼谷的潮湿唱成全球歌单。",
+      "description": "二〇〇〇年代后，Smallroom 等独立厂牌让泰国乐队直接面对听众：Slot Machine 把另类摇滚做进体育馆；2018 年 Phum Viphurit 的《Lover Boy》在 YouTube 爆红，HYBS 的卧室放克接棒，泰国独立走向亚洲。",
+      "traits": [
+        "独立厂牌",
+        "卧室录音",
+        "放克吉他",
+        "双语歌词"
+      ],
+      "artists": [
+        "Phum Viphurit",
+        "HYBS",
+        "Slot Machine"
+      ],
+      "why": "泰国独立把“松弛感”变成出口商品：它没有照搬英美摇滚的愤怒，而是把热带午后的慵懒、放克吉他与泰语咬字混在一起，借网络让曼谷与清迈的小乐队被亚洲听见。",
+      "track": {
+        "title": "Lover Boy",
+        "artist": "Phum Viphurit",
+        "year": 2018,
+        "note": "放克吉他干净得像刚洗过，Phum 半唱半念着“Lover Boy”；听贝斯与鼓轻轻往后拖，像曼谷午后三点的一阵热风。"
+      },
+      "also": [
+        {
+          "title": "Ride",
+          "artist": "HYBS",
+          "year": 2021
+        },
+        {
+          "title": "Phan (ผ่าน)",
+          "artist": "Slot Machine",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "v-pop",
+      "name": "越南流行",
+      "en": "V-Pop",
+      "branch": "大陆东南亚",
+      "branchEn": "Mainland Southeast Asia",
+      "era": "1990s–至今",
+      "origin": "河内 · 胡志明市",
+      "bpm": "85–140",
+      "energy": 74,
+      "tagline": "从革新歌厅到短视频神曲，越南流行一路加速。",
+      "description": "一九九〇年代越南革新开放后，歌手开始用越南语原创；My Tam 在 2000 年代初走红，2010 年代 Sơn Tùng M-TP 用电子制作把 V-Pop 推向亿万点击，Hoàng Thùy Linh 的《See Tình》在 2022 年红遍亚洲。",
+      "traits": [
+        "越南语演唱",
+        "电子舞曲",
+        "青春叙事",
+        "网络爆红"
+      ],
+      "artists": [
+        "Hoàng Thùy Linh",
+        "Sơn Tùng M-TP",
+        "Mỹ Tâm"
+      ],
+      "why": "V-Pop 是越南年轻一代的自信：它从翻唱起步，却在三十年内长成能反向输出短视频与舞蹈挑战的工业，把越南语声调、民歌旋律与全球流行制作缝在一起。",
+      "track": {
+        "title": "See Tình",
+        "artist": "Hoàng Thùy Linh",
+        "year": 2022,
+        "note": "竹笛合成器响起，Hoàng Thùy Linh 用戏腔唱“See Tình”；副歌上头的切分，成了短视频通用节拍。"
+      },
+      "also": [
+        {
+          "title": "Hãy Trao Cho Anh (feat. Snoop Dogg)",
+          "artist": "Sơn Tùng M-TP",
+          "year": 2019
+        },
+        {
+          "title": "Ước Gì",
+          "artist": "Mỹ Tâm",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "id": "bolero-vietnam",
+      "name": "越南波莱罗",
+      "en": "Vietnamese Bolero",
+      "branch": "大陆东南亚",
+      "branchEn": "Mainland Southeast Asia",
+      "era": "1960s–至今",
+      "origin": "西贡 · 湄公河三角洲",
+      "bpm": "60–95",
+      "energy": 34,
+      "tagline": "西贡夜雨里的慢四拍，把离别唱成一代人的乡愁。",
+      "description": "越南波莱罗六十年代在西贡成形，把法国慢舞曲、古巴波莱罗与越南民谣混成慢板情歌。Trịnh Công Sơn 写下《Diễm Xưa》，Khánh Ly 唱红；Lệ Thu 以《Xin Còn Gọi Tên Nhau》封后。1975 年后随移民流亡海外。",
+      "traits": [
+        "慢四拍",
+        "颤音",
+        "诗意歌词",
+        "西贡怀旧"
+      ],
+      "artists": [
+        "Khánh Ly",
+        "Trịnh Công Sơn",
+        "Lệ Thu"
+      ],
+      "why": "越南波莱罗把战争的阴影收进私人的失恋与雨季：它不喊口号，只用慢拍、颤音与诗一样的词记录西贡的黄昏，让这种“旧时代”的音乐被几代人传唱。",
+      "track": {
+        "title": "Diễm Xưa",
+        "artist": "Khánh Ly",
+        "year": 1974,
+        "note": "1974 年版里，Khánh Ly 贴着话筒唱出“Diễm ơi”；钢琴与吉他在她换气处留白，像西贡午后一场不停的雨。"
+      },
+      "also": [
+        {
+          "title": "Xin Còn Gọi Tên Nhau",
+          "artist": "Lệ Thu",
+          "year": 1969
+        },
+        {
+          "title": "Tôi Ơi Đừng Tuyệt Vọng",
+          "artist": "Trịnh Công Sơn",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "id": "dangdut",
+      "name": "当杜特",
+      "en": "Dangdut",
+      "branch": "海岛东南亚",
+      "branchEn": "Maritime Southeast Asia",
+      "era": "1970s–至今",
+      "origin": "雅加达",
+      "bpm": "100–130",
+      "energy": 78,
+      "tagline": "塔布拉鼓一压，印尼的街头、婚礼与夜市一起摇。",
+      "description": "当杜特得名于“dang-dut”的鼓声，源自印尼马来管弦乐。Rhoma Irama 与 Soneta 乐队把塔布拉鼓、电吉他与说教结合，1973 年的《Begadang》让它成为国民舞曲；Elvy Sukaesih 被封“当杜特女王”，此后长成庞大的娱乐工业。",
+      "traits": [
+        "塔布拉鼓",
+        "电吉他",
+        "滑音笛",
+        "摇摆舞步"
+      ],
+      "artists": [
+        "Rhoma Irama",
+        "Elvy Sukaesih",
+        "Mansyur S."
+      ],
+      "why": "当杜特是印尼的国民心跳：它把印度鼓、马来旋律与摇滚乐队塞进婚礼、夜市和电视，让政治口号与男女调情共用同一种舞步，证明草根娱乐能把上亿人聚在一起。",
+      "track": {
+        "title": "Begadang",
+        "artist": "Rhoma Irama",
+        "year": 1973,
+        "note": "塔布拉鼓敲出“dang-dut”，Rhoma 用说教口吻劝人别熬夜；听电吉他与笛子中段一问一答，这是当杜特的原始配方。"
+      },
+      "also": [
+        {
+          "title": "Bisik-Bisik Tetangga",
+          "artist": "Elvy Sukaesih",
+          "year": 1996
+        },
+        {
+          "title": "Darah Muda",
+          "artist": "Rhoma Irama",
+          "year": 1976
+        }
+      ]
+    },
+    {
+      "id": "kroncong",
+      "name": "克隆宗",
+      "en": "Kroncong",
+      "branch": "海岛东南亚",
+      "branchEn": "Maritime Southeast Asia",
+      "era": "1920s–至今",
+      "origin": "雅加达 · 爪哇",
+      "bpm": "60–95",
+      "energy": 36,
+      "tagline": "尤克里里拨着葡萄牙的影子，唱出爪哇海的黄昏。",
+      "description": "克隆宗源于葡萄牙人留下的拨弦小吉他（cak、cuk），二十世纪初在雅加达定型：长笛、小提琴、大提琴围着柔和的切分摇摆。1940 年 Gesang 写下《Bengawan Solo》风靡亚洲；Waldjinah 等人又把“爪哇风格”唱进电台。",
+      "traits": [
+        "尤克里里",
+        "长笛",
+        "柔和摇摆",
+        "怀旧情歌"
+      ],
+      "artists": [
+        "Gesang Martohartono",
+        "Waldjinah",
+        "Hetty Koes Endang"
+      ],
+      "why": "克隆宗是东南亚温柔的城市混血：葡萄牙的弦、爪哇的旋律与荷兰时代的乐队编制，在雅加达的客厅里磨合。它提醒人们，殖民史留下了可以被本地人重新占有的声音。",
+      "track": {
+        "title": "Bengawan Solo",
+        "artist": "Gesang Martohartono",
+        "year": 1940,
+        "note": "Gesang 用轻柔的嗓音唱梭罗河；听 cak 与 cuk 的拨弦在长笛下摇摆，像河水绕过稻田，把忧伤唱成印尼的乡愁。"
+      },
+      "also": [
+        {
+          "title": "Kau Tercipta Bukan Untukku",
+          "artist": "Hetty Koes Endang",
+          "year": 1980
+        },
+        {
+          "title": "Kota Solo",
+          "artist": "Mus Mulyadi",
+          "year": 1990
+        }
+      ]
+    },
+    {
+      "id": "campursari",
+      "name": "坎普尔萨里",
+      "en": "Campursari",
+      "branch": "海岛东南亚",
+      "branchEn": "Maritime Southeast Asia",
+      "era": "1990s–至今",
+      "origin": "中爪哇 · 日惹",
+      "bpm": "95–130",
+      "energy": 66,
+      "tagline": "甘美兰遇上电吉他，爪哇的卡拉 OK 与乡愁。",
+      "description": "坎普尔萨里意为“混合精华”，1990 年代由日惹乐师 Manthous 定型：把甘美兰的锣、肯当鼓与电吉他混在一起，用爪哇语唱乡愁与打工生活。Didi Kempot 带进 1999 年专辑《Stasiun Balapan》，让“伤感”成为草根流行最卖座题材。",
+      "traits": [
+        "甘美兰锣",
+        "电吉他",
+        "爪哇语",
+        "伤感叙事"
+      ],
+      "artists": [
+        "Didi Kempot",
+        "Manthous",
+        "Waldjinah"
+      ],
+      "why": "坎普尔萨里把“传统”从博物馆拉回婚礼与夜市：用爪哇锣鼓托住电吉他和通俗情歌，让进城打工的人能在卡拉 OK 里唱出自己的失落，是地方文化最成功的活法。",
+      "track": {
+        "title": "Stasiun Balapan",
+        "artist": "Didi Kempot",
+        "year": 1999,
+        "note": "火车汽笛与甘美兰锣一响，Didi Kempot 沙哑地唱梭罗车站的别离；听电吉他在句尾一滑，把爪哇的忧伤弹成都市蓝调。"
+      },
+      "also": [
+        {
+          "title": "Yen Ing Tawang",
+          "artist": "Manthous",
+          "year": 1997
+        },
+        {
+          "title": "Sewu Kutho",
+          "artist": "Didi Kempot",
+          "year": 2000
+        }
+      ]
+    },
+    {
+      "id": "indonesian-pop",
+      "name": "印尼流行",
+      "en": "Indonesian Pop",
+      "branch": "海岛东南亚",
+      "branchEn": "Maritime Southeast Asia",
+      "era": "1990s–至今",
+      "origin": "雅加达 · 万隆",
+      "bpm": "80–140",
+      "energy": 64,
+      "tagline": "从爪哇摇滚到都市情歌，印尼电台的黄金年代。",
+      "description": "1990 年代，印尼流行进入黄金期：Dewa 19 把摇滚吉他、爵士和弦与情诗熔在一起，Sheila on 7 用校园摇滚唱青春；2000 年后，Tulus 用极简编曲把印尼流行带回轻声说话，2022 年凭《Hati-Hati di Jalan》席卷流媒体。",
+      "traits": [
+        "摇滚乐队",
+        "都会情歌",
+        "流畅旋律",
+        "青春记忆"
+      ],
+      "artists": [
+        "Dewa 19",
+        "Sheila on 7",
+        "Tulus"
+      ],
+      "why": "印尼流行把摇滚乐队的热度与情歌的黏性结合，养成了东南亚最大的流行市场。它让印尼语歌不必依赖英文或韩语也能填满体育场，为独立与嘻哈世代铺好听众基础。",
+      "track": {
+        "title": "Kangen",
+        "artist": "Dewa 19",
+        "year": 1992,
+        "note": "钢琴与吉他铺出空旷，Ari Lasso 从低处把嗓音推高；副歌“Kangen”把少年人的想念唱成一代人的集体记忆。"
+      },
+      "also": [
+        {
+          "title": "Dan...",
+          "artist": "Sheila on 7",
+          "year": 1999
+        },
+        {
+          "title": "Hati-Hati di Jalan",
+          "artist": "Tulus",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "id": "indo-indie",
+      "name": "印尼独立",
+      "en": "Indonesian Indie",
+      "branch": "海岛东南亚",
+      "branchEn": "Maritime Southeast Asia",
+      "era": "2010s–至今",
+      "origin": "雅加达 · 万隆 · 日惹",
+      "bpm": "70–120",
+      "energy": 42,
+      "tagline": "卧室吉他与呢喃，印尼 Z 世代的秘密日记。",
+      "description": "2010 年代，印尼独立音乐借 YouTube 与 Spotify 生长：Payung Teduh 把原声吉他民谣唱成婚礼金曲；Nadin Amizah 与 Hindia 在 2019 至 2020 年用私密的卧室录音，把焦虑、成长与家庭唱成千万播放。",
+      "traits": [
+        "卧室录音",
+        "原声吉他",
+        "私密歌词",
+        "呢喃唱腔"
+      ],
+      "artists": [
+        "Nadin Amizah",
+        "Hindia",
+        "Payung Teduh"
+      ],
+      "why": "印尼独立把“内向”变成公共语言：它不追求体育馆式的宏大，而是用原声乐器、口语歌词记录城市青年的焦虑与温柔，让雅加达与万隆的小房间成为流媒体时代的现场。",
+      "track": {
+        "title": "Bertaut",
+        "artist": "Nadin Amizah",
+        "year": 2020,
+        "note": "钢琴与弦乐铺开，Nadin 用带气声的嗓音唱与母亲的和解；听副歌前那次失控的换气，像把成长里说不出口的抱歉一次性说完。"
+      },
+      "also": [
+        {
+          "title": "Evaluasi",
+          "artist": "Hindia",
+          "year": 2019
+        },
+        {
+          "title": "Akad",
+          "artist": "Payung Teduh",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "pinoy-pop",
+      "name": "菲律宾流行",
+      "en": "Pinoy Pop",
+      "branch": "海岛东南亚",
+      "branchEn": "Maritime Southeast Asia",
+      "era": "2010s–至今",
+      "origin": "马尼拉",
+      "bpm": "85–135",
+      "energy": 76,
+      "tagline": "从宿舍翻唱到体育馆应援，菲律宾偶像二次爆发。",
+      "description": "菲律宾流行在 2010 年代末借练习生制度崛起：2018 年 SB19 以刀群舞和全开麦实力出道，2023 年的《GENTO》在短视频平台引爆挑战；BINI 用明亮和声与《Pantropiko》接棒。Moira Dela Torre 以原声情歌守住抒情传统。",
+      "traits": [
+        "偶像团体",
+        "刀群舞",
+        "全开麦",
+        "应援文化"
+      ],
+      "artists": [
+        "SB19",
+        "BINI",
+        "Moira Dela Torre"
+      ],
+      "why": "P-Pop 让菲律宾从“输出歌手”变成“输出团体”：它借韩流方法，却坚持用他加禄语与本地合唱本能填满体育馆，证明偶像不必模仿冷感，靠真诚也能赢得粉丝。",
+      "track": {
+        "title": "GENTO",
+        "artist": "SB19",
+        "year": 2023,
+        "note": "合成器一压，SB19 用他加禄语轮流上阵；听预副歌拔高的齐唱与落地鼓点，全员冲刺的狠劲正是 P-Pop 的成人礼。"
+      },
+      "also": [
+        {
+          "title": "Pantropiko",
+          "artist": "BINI",
+          "year": 2023
+        },
+        {
+          "title": "Tagpuan",
+          "artist": "Moira Dela Torre",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "gamelan",
+      "name": "甘美兰",
+      "en": "Gamelan",
+      "branch": "传统与舞台",
+      "branchEn": "Traditional & Stage",
+      "era": "16世纪–至今",
+      "origin": "爪哇 · 巴厘",
+      "bpm": "60–110",
+      "energy": 48,
+      "tagline": "铜锣一响，整座爪哇宫廷在金属的涟漪里呼吸。",
+      "description": "甘美兰是爪哇与巴厘的合奏传统，以青铜锣、键板、鼓与竹笛组成，常与皮影戏（wayang）、宫廷舞和仪式共生。它没有指挥，乐手靠肯当鼓的暗号与彼此呼吸同步；爪哇的斯伦德罗与佩洛格两套音阶、巴厘的快速交错敲击，让同一套乐器长出两种时间感。",
+      "traits": [
+        "青铜锣",
+        "键板合奏",
+        "无指挥",
+        "皮影戏伴奏"
+      ],
+      "artists": [
+        "K.R.T. Wasitodipuro",
+        "Tirta Sari",
+        "I Wayan Lotring"
+      ],
+      "why": "甘美兰是东南亚对世界音乐史重要贡献之一：它用金属的泛音、循环的结构与非西方音阶，启发了德彪西以来的作曲家与极简派。听它，是学习另一种组织时间的方式。",
+      "track": {
+        "title": "Ketawang: Puspawarna",
+        "artist": "K.R.T. Wasitodipuro",
+        "year": 1971,
+        "note": "1971 年在日惹 Paku Alaman 录下，后被刻进旅行者金唱片；听锣声层层退去，女声在键板上滑过，满室鸟鸣。"
+      },
+      "also": [
+        {
+          "title": "Kebyar Trompong",
+          "artist": "Tirta Sari",
+          "year": 1991
+        },
+        {
+          "title": "Bubaran: Nudan Mas",
+          "artist": "K.R.T. Wasitodipuro",
+          "year": 1971
+        }
+      ]
+    },
+    {
+      "id": "angklung",
+      "name": "昂格隆",
+      "en": "Angklung",
+      "branch": "传统与舞台",
+      "branchEn": "Traditional & Stage",
+      "era": "1930s–至今",
+      "origin": "西爪哇 · 万隆",
+      "bpm": "80–120",
+      "energy": 58,
+      "tagline": "一人一只竹筒，几十双手摇出同一片稻田的风。",
+      "description": "昂格隆是西爪哇巽他族的竹制摇筒乐器，原本用于稻作仪式；1938 年，Daeng Soetigna 把每只竹筒调成十二平均律，让整套昂格隆能合奏旋律。此后它进入学校与庆典，每名乐手只握一两个音，靠指挥手势与聆听拼出旋律；2010 年被列入人类非物质文化遗产。",
+      "traits": [
+        "竹制摇筒",
+        "一人一音",
+        "集体合奏",
+        "巽他传统"
+      ],
+      "artists": [
+        "Tjoek Soeparlan",
+        "Le groupe Angklung",
+        "Hans and His Angklung Ensemble"
+      ],
+      "why": "昂格隆把“合奏”变成字面上的互相依赖：没有人能独自吹出旋律，每个人都必须听见别人。它从稻田仪式走进音乐厅，证明最简单的竹器也能承载一个民族的听觉智慧。",
+      "track": {
+        "title": "Halo-Halo Bandung",
+        "artist": "Tjoek Soeparlan",
+        "year": 1991,
+        "note": "昂格隆合奏版把这首万隆名曲摇得轻快又绵密；听低音竹筒稳住节拍，高音竹筒像雨点一样在旋律上滚动，每一下都靠几十双手配合。"
+      },
+      "also": [
+        {
+          "title": "Angklung",
+          "artist": "Le groupe Angklung",
+          "year": 1991
+        },
+        {
+          "title": "Bengawan Solo",
+          "artist": "Hans and His Angklung Ensemble & Shanghai Philharmonic Orchestra",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "pinoy-rock",
+      "name": "菲律宾摇滚",
+      "en": "Pinoy Rock",
+      "branch": "传统与舞台",
+      "branchEn": "Traditional & Stage",
+      "era": "1970s–至今",
+      "origin": "马尼拉",
+      "bpm": "90–160",
+      "energy": 82,
+      "tagline": "从街头抗议到校园车库，吉他放大菲律宾的倔强。",
+      "description": "菲律宾摇滚生于 1970 年代初：Juan de la Cruz Band 的《Himig Natin》是首支摇滚国歌。1990 年代，Eraserheads 用披头士式旋律与幽默歌词掀起狂热，Rivermaya 等乐队接棒，让乐队文化成为青年共同语言。",
+      "traits": [
+        "失真吉他",
+        "他加禄语",
+        "乐队文化",
+        "抗议精神"
+      ],
+      "artists": [
+        "Eraserheads",
+        "Juan de la Cruz Band",
+        "Freddie Aguilar"
+      ],
+      "why": "菲律宾摇滚把吉他、方言与街头幽默焊在一起，证明摇滚不必用英语唱。它从反马科斯时代的现场出发，长成国民音乐，让每代菲律宾青年都在副歌里找到叛逆与温柔。",
+      "track": {
+        "title": "Ang Huling El Bimbo",
+        "artist": "Eraserheads",
+        "year": 1995,
+        "note": "钢琴与吉他像老电影片头，Ely Buendia 像说书人般讲校园舞会；听副歌拔高的和声，把青春里笨拙的告别唱成毕业歌。"
+      },
+      "also": [
+        {
+          "title": "Himig Natin",
+          "artist": "Juan de la Cruz Band",
+          "year": 1973
+        },
+        {
+          "title": "Anak",
+          "artist": "Freddie Aguilar",
+          "year": 1978
+        }
+      ]
+    },
+    {
+      "id": "manila-sound",
+      "name": "马尼拉之声",
+      "en": "Manila Sound",
+      "branch": "传统与舞台",
+      "branchEn": "Traditional & Stage",
+      "era": "1970s",
+      "origin": "马尼拉",
+      "bpm": "90–125",
+      "energy": 68,
+      "tagline": "戒严时代的轻快避风港，用他加禄语唱迪斯科。",
+      "description": "Manila Sound 是 1970 年代马尼拉流行：Hotdog 唱红《Manila》，VST & Company 用迪斯科《Awitin Mo at Isasayaw Ko》引爆狂热，APO Hiking Society 唱出《Panalangin》。",
+      "traits": [
+        "迪斯科节拍",
+        "他加禄语",
+        "城市颂歌",
+        "合唱和声"
+      ],
+      "artists": [
+        "Hotdog",
+        "VST & Company",
+        "APO Hiking Society"
+      ],
+      "why": "Manila Sound 是戒严年代的柔软飞地：它用迪斯科与双语歌词，让菲律宾人仍能跳舞，并证明他加禄语流行歌可以占领电台、舞厅与年轻的心。",
+      "track": {
+        "title": "Manila",
+        "artist": "Hotdog",
+        "year": 1976,
+        "note": "开场的贝斯与铜管像吉普尼穿过街口，主唱一声声喊着“Manila”；听中段合唱把城市噪音唱成乡愁，连堵车与喧闹都变得可爱。"
+      },
+      "also": [
+        {
+          "title": "Awitin Mo at Isasayaw Ko",
+          "artist": "VST & Company",
+          "year": 1978
+        },
+        {
+          "title": "Panalangin",
+          "artist": "APO Hiking Society",
+          "year": 1980
+        }
+      ]
+    },
+    {
+      "id": "morlam-sing",
+      "name": "莫兰辛",
+      "en": "Mor Lam Sing",
+      "branch": "传统与舞台",
+      "branchEn": "Traditional & Stage",
+      "era": "1980s–至今",
+      "origin": "泰国孔敬 · 伊桑",
+      "bpm": "130–170",
+      "energy": 90,
+      "tagline": "把莫兰踩到一百六十拍，伊桑的夜晚只剩鼓和舞。",
+      "description": "莫兰辛 1980 年代从孔敬莫兰普伦演化而来，“sing”取自 racing（飙车）。保留笙与对唱，换上失真吉他、鼓组与舞群，节奏推过 150 BPM；Chalermpol Malakham 与 Jintara Poonlarp 让它风靡伊桑庙会与曼谷夜店。",
+      "traits": [
+        "高速节奏",
+        "失真吉他",
+        "舞群",
+        "调情对唱"
+      ],
+      "artists": [
+        "Jintara Poonlarp",
+        "Chalermpol Malakham",
+        "Vieng Narumon"
+      ],
+      "why": "莫兰辛把乡土说唱变成东南亚最猛烈的现场：它不修饰粗糙，反而把速度、音量与身体感推到极限，让伊桑工人在通宵庙会上把疲惫甩掉，是理解泰国东北身份的钥匙。",
+      "track": {
+        "title": "เต่างอย (Tao Ngoi)",
+        "artist": "Jintara Poonlarp",
+        "year": 2017,
+        "note": "鼓点像摩托换挡冲出去，Jintara 用绕口令般的伊桑腔唱“Tao Ngoi”；副歌里笙与电吉他追逐，土气与电音不冲突。"
+      },
+      "also": [
+        {
+          "title": "Song San Nong Mia (สงสารน้องเมีย)",
+          "artist": "Chalermpol Malakham",
+          "year": 2002
+        },
+        {
+          "title": "Faen Kao Klap Chai (แฟนเก่ากลับใจ)",
+          "artist": "Vieng Narumon",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "id": "dangdut-koplo",
+      "name": "当杜特科普洛",
+      "en": "Dangdut Koplo",
+      "branch": "传统与舞台",
+      "branchEn": "Traditional & Stage",
+      "era": "2000s–至今",
+      "origin": "东爪哇",
+      "bpm": "130–160",
+      "energy": 88,
+      "tagline": "东爪哇把当杜特踩快，肯当鼓一滚全场晃肩。",
+      "description": "当杜特科普洛 2000 年代在东爪哇成形：它把当杜特的旋律提速，换上更密的肯当鼓与电子鼓机。2010 年代，Via Vallen 的《Sayang》与 Nella Kharisma 的《Jaran Goyang》借短视频扩散，让科普洛从婚礼舞台冲进全国夜店。",
+      "traits": [
+        "高速当杜特",
+        "肯当鼓",
+        "电子鼓机",
+        "短视频热舞"
+      ],
+      "artists": [
+        "Via Vallen",
+        "Nella Kharisma",
+        "Siti Badriah"
+      ],
+      "why": "科普洛是印尼草根舞曲在流媒体时代的胜利：它不靠电台，而是靠手机屏幕里重播的舞步与副歌，把婚礼乐队的声音推成全国潮流，证明最土的节奏往往最有穿透力。",
+      "track": {
+        "title": "Sayang",
+        "artist": "Via Vallen",
+        "year": 2017,
+        "note": "电子鼓与肯当鼓加速，Via Vallen 用哭腔唱“Sayang”；听副歌前停顿再砸下的鼓点，像被人推着往前跑。"
+      },
+      "also": [
+        {
+          "title": "Jaran Goyang",
+          "artist": "Nella Kharisma",
+          "year": 2017
+        },
+        {
+          "title": "Lagi Syantik",
+          "artist": "Siti Badriah",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "vina-house",
+      "name": "Vinahouse",
+      "en": "Vinahouse",
+      "branch": "当代与数字",
+      "branchEn": "Contemporary & Digital",
+      "era": "1990s–至今",
+      "origin": "胡志明市 · 河内",
+      "bpm": "130–150",
+      "energy": 92,
+      "tagline": "越南流行接上弹跳低音，摩托车般的四拍轰到底。",
+      "description": "Vinahouse 是越南对 house 的改造：九十年代末，夜店 DJ 把越南流行与民歌旋律叠上高速四拍与弹跳贝斯，DJ Hoàng Anh 被称为“Vinahouse 之王”。2020 年 Pháo 的《Hai Phút Hơn》混音版随短视频红遍全球。",
+      "traits": [
+        "弹跳贝斯",
+        "高速四拍",
+        "越南旋律",
+        "夜店混音"
+      ],
+      "artists": [
+        "DJ Hoàng Anh",
+        "K-ICM",
+        "Masew"
+      ],
+      "why": "Vinahouse 被乐评嫌弃“土”，却占据了越南的婚礼与夜店。它把本土流行旋律塞进直白的舞曲骨架，借短视频越过国界，证明草根的快乐也能成为声音出口。",
+      "track": {
+        "title": "2 Phút Hơn (KAIZ Remix)",
+        "artist": "Pháo",
+        "year": 2020,
+        "note": "KAIZ 把 Pháo 的唱段切碎，接上弹跳低音与念白；副歌“Hai phút hơn”拉成钩子，像午夜摩托后座的风。"
+      },
+      "also": [
+        {
+          "title": "Bạc Phận (feat. K-ICM)",
+          "artist": "ICM & Jack",
+          "year": 2019
+        },
+        {
+          "title": "Hồng Nhan (K-ICM Mix)",
+          "artist": "ICM & Jack",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "id": "pinoy-hip-hop",
+      "name": "菲律宾嘻哈",
+      "en": "Pinoy Hip-Hop",
+      "branch": "当代与数字",
+      "branchEn": "Contemporary & Digital",
+      "era": "1990s–至今",
+      "origin": "马尼拉",
+      "bpm": "80–150",
+      "energy": 80,
+      "tagline": "他加禄语押韵，把街头的愤怒与笑话塞进麦克风。",
+      "description": "菲律宾嘻哈在 1990 年由 Francis Magalona 的专辑《Yo!》打开大门，《Mga Kababayan》证明他加禄语也能押韵。2000 年代后，Gloc-9 以《Upuan》的社会批判闻名，Shanti Dope 用 trap 节拍接棒。",
+      "traits": [
+        "他加禄语",
+        "政治批判",
+        "街头幽默",
+        "暗色节拍"
+      ],
+      "artists": [
+        "Francis Magalona",
+        "Gloc-9",
+        "Shanti Dope"
+      ],
+      "why": "菲律宾嘻哈从 Francis M 的民族自豪出发，长成东南亚最敢谈政治的说唱场景之一。它用他加禄语双关与幽默，把贫富差距与街头生存写成能跟着喊的副歌。",
+      "track": {
+        "title": "Mga Kababayan",
+        "artist": "Francis Magalona",
+        "year": 1990,
+        "note": "Francis M 用鼓点与合唱喊出“Mga Kababayan”，唱出民族自豪；采样里是 1990 年少年的能量。"
+      },
+      "also": [
+        {
+          "title": "Upuan (feat. Jeazell Grutas)",
+          "artist": "Gloc-9",
+          "year": 2009
+        },
+        {
+          "title": "Nadarang",
+          "artist": "Shanti Dope",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "thai-hip-hop",
+      "name": "泰国嘻哈",
+      "en": "Thai Hip-Hop",
+      "branch": "当代与数字",
+      "branchEn": "Contemporary & Digital",
+      "era": "1990s–至今",
+      "origin": "曼谷",
+      "bpm": "80–160",
+      "energy": 82,
+      "tagline": "泰语说唱一路超车，从地下混音带冲上全球榜单。",
+      "description": "泰国嘻哈 1990 年代由 Joey Boy 开路，Thaitanium 把它带进主流；2010 年代后 F.HERO、Youngohm 与 MILLI 崛起，2021 年 F.HERO 与 MILLI 的《Mirror Mirror》走红国际。",
+      "traits": [
+        "泰语押韵",
+        "街头硬核",
+        "派对说唱",
+        "综艺推波"
+      ],
+      "artists": [
+        "Thaitanium",
+        "F.HERO",
+        "MILLI"
+      ],
+      "why": "泰国嘻哈用不到三十年从地下走到国际榜单：它既保留泰语声调的独特律动，又敢把传统乐器、摇滚与电子拼进来，让泰国年轻人能用自己的语言讲曼谷街头的野心。",
+      "track": {
+        "title": "Mirror Mirror (feat. Changbin)",
+        "artist": "F.HERO & MILLI",
+        "year": 2021,
+        "note": "F.HERO 与 MILLI 用泰语、英语加速，Changbin 的韩语切入副歌；鼓点加密砸下，像曼谷高架踩油门超车。"
+      },
+      "also": [
+        {
+          "title": "Just Holla",
+          "artist": "Thaitanium",
+          "year": 2004
+        },
+        {
+          "title": "Fire",
+          "artist": "Buddha Bless",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "id": "indonesian-hip-hop",
+      "name": "印尼嘻哈",
+      "en": "Indonesian Hip-Hop",
+      "branch": "当代与数字",
+      "branchEn": "Contemporary & Digital",
+      "era": "1990s–至今",
+      "origin": "雅加达",
+      "bpm": "80–150",
+      "energy": 80,
+      "tagline": "雅加达地下说唱，把群岛口音带向世界。",
+      "description": "印尼嘻哈 1990 年代由 Iwa K 用印尼语开路；2016 年，Rich Brian 以《Dat $tick》在 YouTube 爆红并签约 88rising，随后 NIKI 把 R&B 唱成国际流行，Ramengvrl 以女性视角接棒，让群岛说唱出海。",
+      "traits": [
+        "印尼语押韵",
+        "街头俚语",
+        "R&B 融合",
+        "松弛口音"
+      ],
+      "artists": [
+        "Rich Brian",
+        "NIKI",
+        "Iwa K"
+      ],
+      "why": "印尼嘻哈格外松弛：它不像美式说唱那样紧绷，而是把雅加达的堵车、夜市与网络梗写进押韵，也证明口音不必藏起来，反而能成为被世界记住的标志。",
+      "track": {
+        "title": "Dat $tick",
+        "artist": "Rich Brian",
+        "year": 2016,
+        "note": "低音一沉，Rich Brian 用慵懒冷漠的嗓音数着钞票与跑车；句尾拖长的印尼口音英语，少年式的挑衅让整首歌爆红。"
+      },
+      "also": [
+        {
+          "title": "lowkey",
+          "artist": "NIKI",
+          "year": 2019
+        },
+        {
+          "title": "Vaselina",
+          "artist": "Ramengvrl",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "id": "thai-city-pop",
+      "name": "泰式城市流行",
+      "en": "Thai City Pop",
+      "branch": "当代与数字",
+      "branchEn": "Contemporary & Digital",
+      "era": "2010s–至今",
+      "origin": "曼谷 · 清迈",
+      "bpm": "85–120",
+      "energy": 56,
+      "tagline": "曼谷高架的晚风，把八十年代合成器吹成泰语。",
+      "description": "泰式城市流行是 2010 年代泰国独立场景对八十年代日本 City Pop 的回应：清迈乐队 Polycat 以《พบกันใหม่ (So Long)》把合唱失真吉他、复古合成器与泰语旋律推到主流，TELEx TELEXs 把新浪潮做得更冷。",
+      "traits": [
+        "复古合成器",
+        "合唱吉他",
+        "都会松弛",
+        "泰语旋律"
+      ],
+      "artists": [
+        "Polycat",
+        "TELEx TELEXs",
+        "Whatcharawalee"
+      ],
+      "why": "泰式城市流行证明 City Pop 不是日本专利：他们把霓虹、海边公路与深夜兜风，换成曼谷的高架桥、雨季与泰语声调，让都会青年有不怀旧不愤怒的浪漫。",
+      "track": {
+        "title": "พบกันใหม่ (Phop Kan Mai / So Long)",
+        "artist": "Polycat",
+        "year": 2014,
+        "note": "合成器与合唱吉他铺出八十年代黄昏，主唱用泰语轻声道别；副歌那句“So Long”层层叠起，像曼谷高架上的车灯在雨里拉远。"
+      },
+      "also": [
+        {
+          "title": "Shibuya",
+          "artist": "TELEx TELEXs",
+          "year": 2016
+        },
+        {
+          "title": "Rom See Thao (ร่มสีเทา)",
+          "artist": "Whatcharawalee",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "malaysian-pop",
+      "name": "马来西亚流行",
+      "en": "Malaysian Pop",
+      "branch": "当代与数字",
+      "branchEn": "Contemporary & Digital",
+      "era": "1960s–至今",
+      "origin": "吉隆坡 · 槟城",
+      "bpm": "80–130",
+      "energy": 62,
+      "tagline": "从比南利到 Siti，马来西亚的多元合唱。",
+      "description": "马来西亚音乐在 1960 年代由 P. Ramlee 的电影歌曲奠基，八十年代 Sudirman 唱红马来语流行；1997 年 Siti Nurhaliza 以《Cindai》把传统马来旋律唱成流行，成为“亚洲天后”。近年 Yuna 把马来语创作带进国际市场。",
+      "traits": [
+        "马来语流行",
+        "传统旋律",
+        "多元族群",
+        "影视金曲"
+      ],
+      "artists": [
+        "Siti Nurhaliza",
+        "Sudirman",
+        "Yuna"
+      ],
+      "why": "马来西亚流行把马来与其他族群的声音放进同一个电台：既有比南利的金曲，也有 Siti 的高音与 Yuna 的独立，证明“多元”是唱出来的日常。",
+      "track": {
+        "title": "Cindai",
+        "artist": "Siti Nurhaliza",
+        "year": 1997,
+        "note": "马来传统鼓与笛子铺出宫廷般的空间，Siti 的嗓音从低处升起；副歌里她一口气拉长的颤音，把古典马来旋律唱成九十年代史诗。"
+      },
+      "also": [
+        {
+          "title": "Merisik Khabar",
+          "artist": "Sudirman",
+          "year": 1986
+        },
+        {
+          "title": "Getaran Jiwa",
+          "artist": "P. Ramlee",
+          "year": 1960
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "菲律宾昆迪曼",
+      "en": "Kundiman",
+      "desc": "菲律宾慢板情歌传统，旋律婉转，多唱忠贞与家国；二十世纪经 Nicanor Abelardo 艺术化。",
+      "track": "Mutya Ng Pasig — Conching Rosal (1994)"
+    },
+    {
+      "name": "印尼扎平甘",
+      "en": "Jaipongan",
+      "desc": "西爪哇舞曲，Gugum Gumbira 在七十年代把巽他甘美兰、民间舞与流行节奏结合，鼓手即兴如雨。",
+      "track": "Jaipongan Daun Pulus Keser Bojong — Euis Komariah (1992)"
+    },
+    {
+      "name": "柬埔寨摇滚",
+      "en": "Cambodian Rock",
+      "desc": "六七十年代金边的迷幻车库摇滚，Sinn Sisamouth 等把高棉旋律与失真吉他混在一起。",
+      "track": "Chnam Oun Dop-Pram Muy (I'm 16) — Ros Serey Sothea (1974)"
+    },
+    {
+      "name": "马来西亚扎平",
+      "en": "Zapin",
+      "desc": "马来群岛的阿拉伯—马来舞曲，手鼓与乌德琴推动双人舞步；Noraniza Idris 让它重新流行化。",
+      "track": "Zapin Pusaka — Noraniza Idris (1998)"
+    },
+    {
+      "name": "泰式生活民歌",
+      "en": "Phleng Phuea Chiwit",
+      "desc": "泰国“为人生而歌”的民谣摇滚，1973 年学生运动后由 Caravan 唱响，唱农民、贫穷与民主。",
+      "track": "Made in Thailand — Carabao (1984)"
+    },
+    {
+      "name": "老挝民谣",
+      "en": "Lao Folk",
+      "desc": "以笙与“兰”为核心的老挝传统，歌者编词；Nouthong Phimvilayphone 是当代传人。",
+      "track": "Lam Khonesavane — Nouthong Phimvilayphone (1995)"
+    },
+    {
+      "name": "缅甸流行",
+      "en": "Burmese Pop",
+      "desc": "缅甸地下卡带中长出的流行乐，把传统旋律、摇滚与嘻哈混合；Sai Sai Kham Leng 是代表。",
+      "track": "Yee Zar Sar — Sai Sai Kham Leng (2012)"
+    },
+    {
+      "name": "越南嘻哈",
+      "en": "Vietnamese Hip-Hop",
+      "desc": "越南说唱从地下走向主流，Suboi、Wowy 与 Karik 把越南语声调与街头议题押进节拍。",
+      "track": "Khu Tao Sống — Wowy & Karik (2012)"
+    }
+  ]
+}

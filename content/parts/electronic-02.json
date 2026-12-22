@@ -1,0 +1,1270 @@
+{
+  "family": "electronic",
+  "branches": [
+    {
+      "name": "回响贝斯与低音",
+      "en": "Dubstep & Bass"
+    },
+    {
+      "name": "硬核与硬派",
+      "en": "Hardcore & Hardstyle"
+    },
+    {
+      "name": "氛围与缓拍",
+      "en": "Ambient & Downtempo"
+    },
+    {
+      "name": "智能舞曲与故障",
+      "en": "IDM & Glitch"
+    }
+  ],
+  "subgenres": [
+    {
+      "id": "brostep",
+      "name": "重型回响贝斯",
+      "en": "Brostep",
+      "branch": "回响贝斯与低音",
+      "branchEn": "Dubstep & Bass",
+      "era": "2000s–2010s",
+      "origin": "英国伦敦 · 美国洛杉矶",
+      "bpm": "140–150",
+      "energy": 88,
+      "tagline": "把低音拧成电锯，让全场一起甩头。",
+      "description": "2000 年代末，Rusko、Caspa 把 Dubstep 的失真与攻击性放大；2010 年 Skrillex 让它席卷北美。它保留 140 BPM 半拍骨架，却用金属感 wobble、切分鼓点与巨型 Drop 取代留白，把英式克制变成体育场级的甩头狂欢。",
+      "traits": [
+        "金属感低音",
+        "切分鼓点",
+        "巨型重击",
+        "中频锯齿"
+      ],
+      "artists": [
+        "Skrillex",
+        "Caspa",
+        "Rusko"
+      ],
+      "why": "它把 dubstep 从地下低频实验室拽进北美体育场，用最直白的失真与爆炸让一代人为低音甩头；争议不断，却改写了 2010 年代电子音乐的音量。",
+      "track": {
+        "title": "Scary Monsters and Nice Sprites",
+        "artist": "Skrillex",
+        "year": 2010,
+        "note": "俏皮女声与上升音效之后，电锯般的 wobble 低音劈头落下；它让 Brostep 的声音在两年内传遍全球音乐节。"
+      },
+      "also": [
+        {
+          "title": "Cockney Thug",
+          "artist": "Caspa",
+          "year": 2007
+        },
+        {
+          "title": "Woo Boost",
+          "artist": "Rusko",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "riddim",
+      "name": "里迪姆回响贝斯",
+      "en": "Riddim",
+      "branch": "回响贝斯与低音",
+      "branchEn": "Dubstep & Bass",
+      "era": "2010s–present",
+      "origin": "英国 · 北美（网络）",
+      "bpm": "140–150",
+      "energy": 85,
+      "tagline": "一条低音循环反复碾压，直到全场点头。",
+      "description": "2010 年代中后期，Riddim 从 Jakes、Rusko 的极简 Dubstep 实验中成形。它砍掉旋律，把贝斯循环切片，配上三连音滚动、厚重 Sub 与稀疏鼓点；Virtual Riot、SVDDEN DEATH、HOL! 靠细微的音色变化撑起整场。",
+      "traits": [
+        "三连音滚动",
+        "极简循环",
+        "厚重 Sub",
+        "稀疏鼓点"
+      ],
+      "artists": [
+        "Virtual Riot",
+        "SVDDEN DEATH",
+        "HOL!"
+      ],
+      "why": "Riddim 把 dubstep 拆到只剩鼓与低音，用偏执的重复制造催眠；它证明舞池不需要宏大旋律，一条打磨好的低音 loop 就足以让全场点头。",
+      "track": {
+        "title": "Throwin' Elbows",
+        "artist": "Excision & Space Laces",
+        "year": 2016,
+        "note": "开场的金属刮擦声后，三连音贝斯像齿轮一样反复咬合；听它如何只靠一两个音色和鼓点空隙把重复变成催眠。"
+      },
+      "also": [
+        {
+          "title": "Jotaro",
+          "artist": "Phiso",
+          "year": 2016
+        },
+        {
+          "title": "Behemoth",
+          "artist": "SVDDEN DEATH",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "future-garage",
+      "name": "未来车库",
+      "en": "Future Garage",
+      "branch": "回响贝斯与低音",
+      "branchEn": "Dubstep & Bass",
+      "era": "2009–2010s",
+      "origin": "英国伦敦",
+      "bpm": "128–138",
+      "energy": 55,
+      "tagline": "雨夜车窗上的碎拍，低音在缝隙里呼吸。",
+      "description": "2000 年代末，Burial 把 Dubstep 放慢拆散，埋进雨声与灵魂乐女声；James Blake、Mount Kimbie 把 UK Garage 的切分鼓打碎重组，混入钢琴与环境录音。它不追求 Drop，鼓点像雨滴般错落，在幽闭与温暖间保持暧昧。",
+      "traits": [
+        "切分碎拍",
+        "人声切片",
+        "深潜 Sub",
+        "黑胶噪点"
+      ],
+      "artists": [
+        "Burial",
+        "James Blake",
+        "Mount Kimbie"
+      ],
+      "why": "它把 Dubstep 的黑暗低音与 UK Garage 的摇摆拆开重组，证明低音音乐也能在卧室里独自聆听，并为 2010 年代的情绪化电子定下模板。",
+      "track": {
+        "title": "CMYK",
+        "artist": "James Blake",
+        "year": 2010,
+        "note": "被反复折叠的 R&B 女声切片悬在上方，沉重贝斯脉冲与切碎的碎拍在底下滚动；它把温柔与地下低音的重量压进同一首歌。"
+      },
+      "also": [
+        {
+          "title": "Hyph Mngo",
+          "artist": "Joy Orbison",
+          "year": 2009
+        },
+        {
+          "title": "Blind Night Errand",
+          "artist": "Mount Kimbie",
+          "year": 2010
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "name": "波形低音",
+      "en": "Wave",
+      "branch": "回响贝斯与低音",
+      "branchEn": "Dubstep & Bass",
+      "era": "2015–present",
+      "origin": "英国伦敦 · 网络社群",
+      "bpm": "130–150",
+      "energy": 60,
+      "tagline": "霓虹在雨里融化，低音像潮水漫过耳机。",
+      "description": "Wave 于 2015 年前后在 SoundCloud 等网络社群成形，Kareful 与 Plastician 的电台节目是推手。它借来 Future Garage 的半速鼓型，用大混响、失真合成器、冰冷铃声与若隐若现的人声填满空间，像被拉长的深夜独白。",
+      "traits": [
+        "大混响合成器",
+        "冰冷铃声",
+        "半速鼓点",
+        "人声残影"
+      ],
+      "artists": [
+        "Kareful",
+        "Skeler",
+        "Plastician"
+      ],
+      "why": "Wave 几乎在网络社群与播放列表里长大：它把 dubstep 的骨架交给氛围与旋律，用忧郁和留白接住午夜耳机的听众，也让独立制作人绕开传统厂牌。",
+      "track": {
+        "title": "Calling",
+        "artist": "Kareful",
+        "year": 2016,
+        "note": "鼓点稀疏得像远处的路灯，一条失真低音在雾气般的合成器下缓慢涌动；这是 Wave 刚有名字时的模样，冷冽而温柔。"
+      },
+      "also": [
+        {
+          "title": "I Loved a Witch Once",
+          "artist": "Kareful",
+          "year": 2018
+        },
+        {
+          "title": "Iridescence",
+          "artist": "Kareful & Deadcrow",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "id": "colour-bass",
+      "name": "色彩贝斯",
+      "en": "Colour Bass",
+      "branch": "回响贝斯与低音",
+      "branchEn": "Dubstep & Bass",
+      "era": "2010s–present",
+      "origin": "英国 · 北美（网络）",
+      "bpm": "140–150",
+      "energy": 82,
+      "tagline": "把低音调成糖果色，让旋律和失真一起发光。",
+      "description": "2016 年，Chime 提出 Colour Bass 一词并创办 Rushdown 厂牌，Ace Aura、Skybreak 等人把它推向台前。它在 Brostep 的 Drop 里加入明亮主音、欢快和弦与游戏感旋律，让失真贝斯演奏和弦，高饱和却沉重。",
+      "traits": [
+        "明亮主音",
+        "欢快和弦",
+        "游戏感旋律",
+        "饱和失真"
+      ],
+      "artists": [
+        "Chime",
+        "Ace Aura",
+        "Skybreak"
+      ],
+      "why": "它让 2010 年代末的低音音乐重新把旋律放回中心：失真与重型 drop 不必等于愤怒，也可以像动画配乐般明亮纤细，并催生了跨越大洋的年轻社群。",
+      "track": {
+        "title": "From Atoms To Pixels",
+        "artist": "Chime & Sekai",
+        "year": 2023,
+        "note": "清亮的琶音与和弦先铺出星空般的开场，Drop 里调过音的贝斯像钟琴般逐个敲出和弦；留意每一次低音都带着明确的和声色彩。"
+      },
+      "also": [
+        {
+          "title": "Voidwalkers",
+          "artist": "Au5 & Chime",
+          "year": 2020
+        },
+        {
+          "title": "Sleepless",
+          "artist": "Pixel Terror, Chime & Teminite",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "melodic-bass",
+      "name": "旋律贝斯",
+      "en": "Melodic Bass",
+      "branch": "回响贝斯与低音",
+      "branchEn": "Dubstep & Bass",
+      "era": "2010s–present",
+      "origin": "美国 · 加拿大",
+      "bpm": "140–150",
+      "energy": 68,
+      "tagline": "先用钢琴把你弄哭，再用低音把你托起。",
+      "description": "Melodic Bass 于 2010 年代后期从 Brostep 与 Future Bass 交界处长出，Seven Lions、Illenium 是代表。它保留 140 BPM 半速鼓组，把重心放在钢琴、弦乐、人声与催泪旋律上，像披着舞曲外衣的情歌。",
+      "traits": [
+        "情绪化人声",
+        "钢琴前奏",
+        "半速重击",
+        "史诗铺陈"
+      ],
+      "artists": [
+        "Illenium",
+        "Seven Lions",
+        "MitiS"
+      ],
+      "why": "它把 Dubstep 的物理冲击与流行情歌的催泪结构缝合，让低音音乐走进万人合唱的体育场，也为主流音乐节带来最容易被全场唱出的歌。",
+      "track": {
+        "title": "Fractures",
+        "artist": "Illenium",
+        "year": 2017,
+        "note": "Nevve 的嗓音在钢琴与上升音效里层层堆叠，Drop 一到，失真贝斯与宽广和弦炸开；情绪铺垫与释放的比例堪称教科书。"
+      },
+      "also": [
+        {
+          "title": "Rush Over Me",
+          "artist": "Seven Lions, Illenium & Said The Sky",
+          "year": 2016
+        },
+        {
+          "title": "Freesol",
+          "artist": "Seven Lions",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "id": "midtempo-bass",
+      "name": "中速贝斯",
+      "en": "Midtempo Bass",
+      "branch": "回响贝斯与低音",
+      "branchEn": "Dubstep & Bass",
+      "era": "2010s–present",
+      "origin": "加拿大 · 美国 · 法国",
+      "bpm": "100–115",
+      "energy": 80,
+      "tagline": "把速度降到一百一，让每一下鼓都像重锤。",
+      "description": "Midtempo Bass 在 2010 年代中后期由 REZZ、1788-L 与 Gesaffelstein 推向台前。它把节拍钉在 100–115 BPM，用直拍或半速鼓组托起失真贝斯、冰冷人声切片与暗色合成器，靠持续压迫的机械律动让人一路点头。",
+      "traits": [
+        "中速直拍",
+        "失真贝斯",
+        "暗色合成器",
+        "人声切片"
+      ],
+      "artists": [
+        "REZZ",
+        "1788-L",
+        "Gesaffelstein"
+      ],
+      "why": "低音不必依赖 140 的碎拍：Techno 的稳定加 Dubstep 的重量，造就 2010 年代末的暗黑低音美学，也把 REZZ 推上大型音乐节。",
+      "track": {
+        "title": "Relax",
+        "artist": "REZZ",
+        "year": 2016,
+        "note": "速度压在 110 BPM 上下，扭曲的低音与冰冷合成器一下下推过来；没有炫技的 Drop，只有稳稳压住舞池的机械律动。"
+      },
+      "also": [
+        {
+          "title": "H E X",
+          "artist": "1788-L & REZZ",
+          "year": 2018
+        },
+        {
+          "title": "Pursuit",
+          "artist": "Gesaffelstein",
+          "year": 2013
+        }
+      ]
+    },
+    {
+      "id": "gabber",
+      "name": "加伯",
+      "en": "Gabber",
+      "branch": "硬核与硬派",
+      "branchEn": "Hardcore & Hardstyle",
+      "era": "1990s–present",
+      "origin": "荷兰鹿特丹",
+      "bpm": "150–190",
+      "energy": 94,
+      "tagline": "鹿特丹的失真鼓点，把舞池踩成工地。",
+      "description": "1990 年代初，鹿特丹的 Paul Elstak、Neophyte 把 Techno 加速并把底鼓推到失真，做出 Gabber。带着足球看台般的粗粝呐喊，180 BPM 上下的重拍配上扭曲人声；Thunderdome 合辑与派对把它变成荷兰最著名的地下出口。",
+      "traits": [
+        "失真底鼓",
+        "超快节拍",
+        "粗粝采样",
+        "硬派口号"
+      ],
+      "artists": [
+        "Rotterdam Termination Source",
+        "Neophyte",
+        "Paul Elstak"
+      ],
+      "why": "作为硬核原点：把速度与攻击性推到极致，创造反叛与社群认同的亚文化；Hardstyle、Frenchcore 与 Uptempo 皆源自这套失真底鼓。",
+      "track": {
+        "title": "Poing!",
+        "artist": "Rotterdam Termination Source",
+        "year": 1992,
+        "note": "一声弹簧音效配上下坠的合成器与 170 多 BPM 的失真鼓点；这首荷兰冠军单曲让 Gabber 首次闯进主流榜单。"
+      },
+      "also": [
+        {
+          "title": "Luv U More",
+          "artist": "Paul Elstak",
+          "year": 1995
+        },
+        {
+          "title": "Always Hardcore",
+          "artist": "Bodylotion",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "id": "frenchcore",
+      "name": "法核",
+      "en": "Frenchcore",
+      "branch": "硬核与硬派",
+      "branchEn": "Hardcore & Hardstyle",
+      "era": "1990s–present",
+      "origin": "法国布列塔尼 · 巴黎",
+      "bpm": "180–240",
+      "energy": 97,
+      "tagline": "布列塔尼的疯癫快板，失真底鼓一路狂飙。",
+      "description": "Frenchcore 于 1990 年代末由布列塔尼的 Micropoint、Radium 在自由派对中开创。它把底鼓推到 200 BPM 以上，加入滚动贝斯、工业噪音与戏谑采样；2010 年代 Dr. Peacock、Sefa 以明亮旋律把它带进音乐节。",
+      "traits": [
+        "超速底鼓",
+        "滚动贝斯",
+        "工业噪音",
+        "法式戏谑"
+      ],
+      "artists": [
+        "Micropoint",
+        "Radium",
+        "Dr. Peacock"
+      ],
+      "why": "它把硬核推到速度极限，却保留法国式的顽皮与旋律性；从自由派对的卡车音响到 Defqon.1 主舞台，Frenchcore 证明最野蛮的节拍也可以浪漫。",
+      "track": {
+        "title": "Trip to Ireland",
+        "artist": "Dr. Peacock",
+        "year": 2016,
+        "note": "风笛般的民谣旋律把你带进凯尔特高地，随后 200 BPM 的失真底鼓砸下；Frenchcore 把民谣与极速缝在了一起。"
+      },
+      "also": [
+        {
+          "title": "In De Hemel",
+          "artist": "Sefa",
+          "year": 2018
+        },
+        {
+          "title": "The Beat Is Coming",
+          "artist": "Radium",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "uptempo-hardcore",
+      "name": "极速硬核",
+      "en": "Uptempo Hardcore",
+      "branch": "硬核与硬派",
+      "branchEn": "Hardcore & Hardstyle",
+      "era": "2010s–present",
+      "origin": "荷兰",
+      "bpm": "200–300",
+      "energy": 99,
+      "tagline": "两百四十拍起步，底鼓连成一条火线。",
+      "description": "2010 年代，Partyraiser 与 Deadly Guns 把 Rawstyle 再往上推：底鼓飙到 200–300 BPM，失真近乎噪音，配上尖叫采样与 MC 嘶吼。Uptempo 取消旋律与留白，只留速度与冲击，是硬核音乐节最疯狂的压轴。",
+      "traits": [
+        "极限速度",
+        "连续底鼓",
+        "失真噪音",
+        "嘶吼采样"
+      ],
+      "artists": [
+        "Partyraiser",
+        "Deadly Guns",
+        "Dimitri K"
+      ],
+      "why": "Uptempo 把硬核的“更快更重”推到物理极限，也把荷兰硬核带向全球狂热；它像一场十分钟的冲刺，让年轻听众在极限底鼓里体验最原始的肾上腺素。",
+      "track": {
+        "title": "La Bomba",
+        "artist": "Partyraiser & F. Noize",
+        "year": 2013,
+        "note": "拉丁人声与号角先热场，随后两百多 BPM 的底鼓连成一片；Rawstyle 提速成 Uptempo 的一刻就此定格。"
+      },
+      "also": [
+        {
+          "title": "Game Over",
+          "artist": "Deadly Guns & Dimitri K",
+          "year": 2021
+        },
+        {
+          "title": "Middle Fingers Up",
+          "artist": "Partyraiser & Cryogenic",
+          "year": 2016
+        }
+      ]
+    },
+    {
+      "id": "happy-hardcore",
+      "name": "快乐硬核",
+      "en": "Happy Hardcore",
+      "branch": "硬核与硬派",
+      "branchEn": "Hardcore & Hardstyle",
+      "era": "1990s–present",
+      "origin": "英国伦敦 · 苏格兰",
+      "bpm": "165–180",
+      "energy": 89,
+      "tagline": "快得喘不过气，却甜得像一颗水果糖。",
+      "description": "1990 年代初，英国 Rave 把 Breakbeat Hardcore 的阴暗抽走，只留加速鼓点、明亮钢琴与甜美女声，形成 Happy Hardcore。Force & Styles 以 170 BPM 童话旋律统治舞池，与 Gabber 同速却像白天。",
+      "traits": [
+        "高亢女声",
+        "明亮钢琴",
+        "超快鼓点",
+        "卡通采样"
+      ],
+      "artists": [
+        "Hixxy",
+        "Force & Styles",
+        "Dougal"
+      ],
+      "why": "它是 Rave 最天真的一面：不把速度变成愤怒，用童话般的旋律和高亢女声把 170 BPM 变成拥抱；没有它，就没有后来的 UK Hardcore。",
+      "track": {
+        "title": "Pretty Green Eyes",
+        "artist": "Force & Styles",
+        "year": 1997,
+        "note": "长笛般的钢琴勾出忧伤前奏，170 BPM 的鼓点与高亢人声随后冲入；它是 Happy Hardcore 最著名的国歌。"
+      },
+      "also": [
+        {
+          "title": "Heart of Gold",
+          "artist": "Force & Styles feat. Jenna",
+          "year": 1996
+        },
+        {
+          "title": "Shooting Star",
+          "artist": "Bang!",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "uk-hardcore",
+      "name": "英式硬核",
+      "en": "UK Hardcore",
+      "branch": "硬核与硬派",
+      "branchEn": "Hardcore & Hardstyle",
+      "era": "late 1990s–present",
+      "origin": "英国",
+      "bpm": "170–180",
+      "energy": 87,
+      "tagline": "把快乐硬核打磨抛光，开进千禧年的夜店。",
+      "description": "1990 年代末，Happy Hardcore 在英国升级为 UK Hardcore。Darren Styles、Gammer 把鼓点做得更干净，旋律靠近 Trance 与流行舞曲，却保留 170 BPM 的奔跑感；《Clubland》合辑把它带进千禧年夜店。",
+      "traits": [
+        "流行化旋律",
+        "明亮合成器",
+        "奔跑鼓点",
+        "高能副歌"
+      ],
+      "artists": [
+        "Darren Styles",
+        "Gammer",
+        "Hixxy"
+      ],
+      "why": "它令快乐硬核活过千禧年：精良制作把 170 BPM 的甜美旋律带进夜店与音乐节，也培养出 Darren Styles、Gammer 等跨界的制作人。",
+      "track": {
+        "title": "Save Me",
+        "artist": "Darren Styles",
+        "year": 2007,
+        "note": "钢琴与女声先铺出情歌般的副歌，170 BPM 的鼓点随后推高；它是 UK Hardcore 最成功的流行化样本。"
+      },
+      "also": [
+        {
+          "title": "Come Running",
+          "artist": "Darren Styles",
+          "year": 2006
+        },
+        {
+          "title": "More & More",
+          "artist": "Hixxy",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "hardstyle",
+      "name": "硬派",
+      "en": "Hardstyle",
+      "branch": "硬核与硬派",
+      "branchEn": "Hardcore & Hardstyle",
+      "era": "2000s–present",
+      "origin": "荷兰",
+      "bpm": "150–160",
+      "energy": 91,
+      "tagline": "一记反拍底鼓，把整座体育场踢亮。",
+      "description": "2000 年代初，荷兰制作人把 Hardcore 放慢到 150 BPM，保留失真底鼓，加入旋律化主音与反拍贝斯，做出 Hardstyle。Headhunterz 与 Brennan Heart 把它推上 Defqon.1，让硬派成为荷兰最大的电子出口。",
+      "traits": [
+        "反拍贝斯",
+        "失真底鼓",
+        "英雄主旋律",
+        "万人合唱"
+      ],
+      "artists": [
+        "Headhunterz",
+        "Brennan Heart",
+        "Showtek"
+      ],
+      "why": "它把硬核的凶悍炼成万人齐跳的仪式：反拍贝斯与史诗旋律兼有硬度与感染力，Defqon.1 与 Qlimax 让它成为一代欧洲青年的成人礼。",
+      "track": {
+        "title": "Scrap Attack",
+        "artist": "Headhunterz",
+        "year": 2009,
+        "note": "2009 年 Defqon.1 主题曲先以军鼓般的敲击蓄力，再让反拍贝斯与史诗主旋律同时炸开；这是硬派黄金年代的标准像。"
+      },
+      "also": [
+        {
+          "title": "Scantraxx Rootz",
+          "artist": "Headhunterz & Wildstylez",
+          "year": 2006
+        },
+        {
+          "title": "Lose My Mind",
+          "artist": "Brennan Heart & Wildstylez",
+          "year": 2009
+        }
+      ]
+    },
+    {
+      "id": "rawstyle",
+      "name": "原始硬派",
+      "en": "Rawstyle",
+      "branch": "硬核与硬派",
+      "branchEn": "Hardcore & Hardstyle",
+      "era": "2000s–present",
+      "origin": "荷兰",
+      "bpm": "150–160",
+      "energy": 95,
+      "tagline": "剥掉旋律糖衣，只留下扭曲的底鼓与怒火。",
+      "description": "2000 年代末，Hardstyle 制作人厌倦甜腻旋律，把底鼓做得更干更硬，加入失真反拍贝斯、低沉男声与黑暗氛围。Radical Redemption、Ran-D 推动 Rawstyle 成形，2010 年代后期起统治 Defqon.1 主舞台。",
+      "traits": [
+        "干硬底鼓",
+        "暗黑反拍贝斯",
+        "低沉男声",
+        "极简旋律"
+      ],
+      "artists": [
+        "E-Force",
+        "Radical Redemption",
+        "Ran-D"
+      ],
+      "why": "它反扑 Hardstyle 的过度流行化，把硬派拉回地下与攻击性；当旋律削到最低，底鼓每一下都要独自撑起情绪，这正是 Rawstyle 最迷人之处。",
+      "track": {
+        "title": "The Spell of Sin",
+        "artist": "Radical Redemption feat. MC Tha Watcher",
+        "year": 2013,
+        "note": "低沉的男声念白与沉重底鼓反复施压，没有甜美旋律，只有越来越黑的推进；它是 Rawstyle 早期最典型的阴暗宣言。"
+      },
+      "also": [
+        {
+          "title": "Seven",
+          "artist": "E-Force",
+          "year": 2013
+        },
+        {
+          "title": "Bolivia",
+          "artist": "Gunz For Hire",
+          "year": 2012
+        }
+      ]
+    },
+    {
+      "id": "speedcore",
+      "name": "速核",
+      "en": "Speedcore",
+      "branch": "硬核与硬派",
+      "branchEn": "Hardcore & Hardstyle",
+      "era": "1990s–present",
+      "origin": "德国 · 澳大利亚 · 日本",
+      "bpm": "250–400",
+      "energy": 100,
+      "tagline": "每分钟三百拍，把鼓点打成一场暴风雪。",
+      "description": "1990 年代初，The Speed Freak、Nasenbluten 与 m1dy 把 Hardcore 推过 250 BPM，甚至挑战 1000 BPM；Speedcore 几乎放弃旋律，只剩失真底鼓、碎拍与噪音采样，是电子乐最接近极限运动的一支。",
+      "traits": [
+        "极速底鼓",
+        "噪音采样",
+        "日式花哨",
+        "极限耐力"
+      ],
+      "artists": [
+        "m1dy",
+        "The Speed Freak",
+        "DJ Sharpnel"
+      ],
+      "why": "它是电子乐最接近失控的边界实验：把节拍推到几乎无法分辨的密度，逼人重新思考节奏与噪音的界线；德国与日本的接力，让它成为硬核里最极端的分支。",
+      "track": {
+        "title": "Speedcore Dandy",
+        "artist": "m1dy",
+        "year": 2003,
+        "note": "密集到连成白噪音的底鼓与花哨旋律切片交替出现，速度飞快却带着戏谑；m1dy 把速核做成了街机厅里的极限挑战。"
+      },
+      "also": [
+        {
+          "title": "Reality",
+          "artist": "The Berzerker",
+          "year": 2000
+        },
+        {
+          "title": "Speed Disco",
+          "artist": "DJ Sharpnel",
+          "year": 2005
+        }
+      ]
+    },
+    {
+      "id": "dark-ambient",
+      "name": "暗黑氛围",
+      "en": "Dark Ambient",
+      "branch": "氛围与缓拍",
+      "branchEn": "Ambient & Downtempo",
+      "era": "1980s–present",
+      "origin": "英国 · 德国 · 挪威",
+      "bpm": "45–80",
+      "energy": 20,
+      "tagline": "把灯全部关掉，让低频在黑暗里爬行。",
+      "description": "Dark Ambient 在 1980 年代从工业与实验电子中浮现，Lustmord 的地下空间录音与 Coil 的阴森氛围是奠基者，Raison d'être 与挪威黑金属圈加入。它没有节拍与旋律，只靠极低频嗡鸣、混响与金属摩擦，把空间压成令人不安的黑暗。",
+      "traits": [
+        "极低频嗡鸣",
+        "深渊混响",
+        "金属摩擦",
+        "无节拍"
+      ],
+      "artists": [
+        "Lustmord",
+        "Coil",
+        "Raison d'être"
+      ],
+      "why": "Dark Ambient 把氛围音乐的空间观推向阴暗面：没有节拍与旋律的声音同样能让人心跳加速、后背发凉，并为恐怖配乐与无数地下实验提供了语汇。",
+      "track": {
+        "title": "Black Star",
+        "artist": "Lustmord",
+        "year": 1994,
+        "note": "十多分钟里几乎没有旋律，只有层层下沉的轰鸣与远处金属般的回响，空间被一点点压黑，像站在巨大洞穴的入口。"
+      },
+      "also": [
+        {
+          "title": "The Dreamer Is Still Asleep",
+          "artist": "Coil",
+          "year": 1991
+        },
+        {
+          "title": "The Piano Drop",
+          "artist": "Tim Hecker",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "drone",
+      "name": "持续音",
+      "en": "Drone",
+      "branch": "氛围与缓拍",
+      "branchEn": "Ambient & Downtempo",
+      "era": "1960s–present",
+      "origin": "美国 · 法国 · 英国",
+      "bpm": "无固定节拍",
+      "energy": 14,
+      "tagline": "一个音可以持续十分钟，时间在泛音里融化。",
+      "description": "Drone 把音乐削减到一两个持续的音：La Monte Young 在 1960 年代以长音实验挑战时间观，Éliane Radigue 写出缓慢漂移的《Adnos》；Stars of the Lid 与 Basinski 则用弦乐和衰败磁带把长音铺成风景。",
+      "traits": [
+        "持续长音",
+        "泛音叠加",
+        "缓慢漂移",
+        "时间感"
+      ],
+      "artists": [
+        "Éliane Radigue",
+        "Stars of the Lid",
+        "William Basinski"
+      ],
+      "why": "Drone 是电子乐最接近冥想与雕塑的一支：不靠事件推进，而让你在近乎静止的声音里听见泛音变化；它教会人专注地听一个音，也影响极简、氛围与实验金属。",
+      "track": {
+        "title": "dlp 1.1",
+        "artist": "William Basinski",
+        "year": 2002,
+        "note": "老磁带上的管乐循环在播放中慢慢剥落、氧化，旋律一点点碎成噪音；漫长的时间里几乎什么都没发生，却像看着沙堡被潮水带走。"
+      },
+      "also": [
+        {
+          "title": "The Daughters of Quiet Minds",
+          "artist": "Stars of the Lid",
+          "year": 2007
+        },
+        {
+          "title": "It Took the Night to Believe",
+          "artist": "Sunn O)))",
+          "year": 2005
+        }
+      ]
+    },
+    {
+      "id": "berlin-school",
+      "name": "柏林学派",
+      "en": "Berlin School",
+      "branch": "氛围与缓拍",
+      "branchEn": "Ambient & Downtempo",
+      "era": "1970s–1980s",
+      "origin": "德国柏林 · 杜塞尔多夫",
+      "bpm": "90–130",
+      "energy": 46,
+      "tagline": "音序器一圈圈转动，合成器在夜里起飞。",
+      "description": "1970 年代初，柏林的 Tangerine Dream 与 Klaus Schulze 用模拟合成器与音序器做出循环叠加的电子长曲；1974 年的《Phaedra》打入英国专辑榜，也确立了 Berlin School 滚动音序与太空感铺底的美学。",
+      "traits": [
+        "滚动音序",
+        "模拟合成器",
+        "太空感铺底",
+        "长篇结构"
+      ],
+      "artists": [
+        "Tangerine Dream",
+        "Klaus Schulze",
+        "Manuel Göttsching"
+      ],
+      "why": "柏林学派证明合成器不只是音效机器，也能像交响乐般展开长篇叙事；那种循环上升、不断演化的音序语言，后被 Ambient、Trance 等无数音乐人沿用。",
+      "track": {
+        "title": "Phaedra",
+        "artist": "Tangerine Dream",
+        "year": 1974,
+        "note": "开头是幽暗的合成器涡流，十几分钟里音序器逐渐成形、加速、盘旋上升；听它如何用一台台机器搭出一片没有边界的太空。"
+      },
+      "also": [
+        {
+          "title": "Bayreuth Return",
+          "artist": "Klaus Schulze",
+          "year": 1975
+        },
+        {
+          "title": "E2-E4",
+          "artist": "Manuel Göttsching",
+          "year": 1984
+        }
+      ]
+    },
+    {
+      "id": "psybient",
+      "name": "迷幻氛围",
+      "en": "Psybient",
+      "branch": "氛围与缓拍",
+      "branchEn": "Ambient & Downtempo",
+      "era": "1990s–present",
+      "origin": "英国 · 瑞典 · 以色列",
+      "bpm": "70–110",
+      "energy": 38,
+      "tagline": "在迷幻的柔光里，低音像海浪一样起伏。",
+      "description": "1990 年代中后期，Shpongle、Ott 与 Carbon Based Lifeforms 把 Psytrance 的迷幻语汇搬进 Chill-out 房间：慢速 Dub 低音、东方采样、层叠混响与飘忽人声，让迷幻体验变成可以躺着听的旅程。",
+      "traits": [
+        "迷幻采样",
+        "慢速低音",
+        "东方乐器",
+        "层叠混响"
+      ],
+      "artists": [
+        "Shpongle",
+        "Ott",
+        "Carbon Based Lifeforms"
+      ],
+      "why": "Psybient 把迷幻舞曲的宇宙感放慢摊平，变成可以躺着听的旅程；它连接俱乐部文化与冥想文化，也证明迷幻体验不一定需要 145 BPM 的鼓点。",
+      "track": {
+        "title": "Divine Moments of Truth",
+        "artist": "Shpongle",
+        "year": 1998,
+        "note": "滑稽的采样与东方拨弦先把你逗笑，随后厚重的 Dub 低音与迷幻合成器缓缓铺开；十分钟里像做完一场清醒的梦。"
+      },
+      "also": [
+        {
+          "title": "Around the World in a Tea Daze",
+          "artist": "Shpongle",
+          "year": 2001
+        },
+        {
+          "title": "Photosynthesis",
+          "artist": "Carbon Based Lifeforms",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "id": "downtempo",
+      "name": "缓拍",
+      "en": "Downtempo",
+      "branch": "氛围与缓拍",
+      "branchEn": "Ambient & Downtempo",
+      "era": "1990s–present",
+      "origin": "英国利兹 · 奥地利维也纳 · 美国华盛顿",
+      "bpm": "80–110",
+      "energy": 45,
+      "tagline": "鼓点退到身后，让沙发和夜色接管身体。",
+      "description": "Downtempo 兴起于 1990 年代初。它把节拍降到 90–110 BPM，配上温暖电钢、Dub 贝斯、灵魂乐采样与慵懒人声；Nightmares on Wax 与 Kruder & Dorfmeister 把它做成 1990 年代沙发音乐的黄金标准。",
+      "traits": [
+        "中板律动",
+        "电钢和弦",
+        "Dub 贝斯",
+        "慵懒人声"
+      ],
+      "artists": [
+        "Nightmares on Wax",
+        "Kruder & Dorfmeister",
+        "Thievery Corporation"
+      ],
+      "why": "Downtempo 把电子乐的律动从四四拍舞池里解放出来，让它可以在沙发上、咖啡馆里与深夜公路上发生；它证明电子乐不必让人跳舞，也能让身体轻轻摇晃。",
+      "track": {
+        "title": "You Wish",
+        "artist": "Nightmares on Wax",
+        "year": 1995,
+        "note": "温暖的 Rhodes 和弦与缓慢鼓点像烟雾散开，Dub 低音在底下轻轻滚动；它定义了 1990 年代沙发音乐的慵懒质感。"
+      },
+      "also": [
+        {
+          "title": "Lebanese Blonde",
+          "artist": "Thievery Corporation",
+          "year": 1998
+        },
+        {
+          "title": "High Noon",
+          "artist": "Kruder & Dorfmeister",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "id": "trip-hop",
+      "name": "神游舞曲",
+      "en": "Trip-Hop",
+      "branch": "氛围与缓拍",
+      "branchEn": "Ambient & Downtempo",
+      "era": "1990s–early 2000s",
+      "origin": "英国布里斯托尔",
+      "bpm": "75–105",
+      "energy": 50,
+      "tagline": "布里斯托尔的雨夜，鼓点拖着阴影慢慢走。",
+      "description": "1990 年代初，布里斯托尔的 Massive Attack、Portishead 与 Tricky 把嘻哈慢鼓、Dub 低音、电影弦乐与神经质女声拼成 Trip-Hop。它得名于 1994 年《Mixmag》的乐评，精准概括了这种像跳舞又像发呆的音乐。",
+      "traits": [
+        "慢速碎拍",
+        "阴郁弦乐",
+        "气声女声",
+        "电影质感"
+      ],
+      "artists": [
+        "Massive Attack",
+        "Portishead",
+        "Tricky"
+      ],
+      "why": "它让布里斯托尔成为 1990 年代最电影化的音乐城市：把嘻哈、Dub 与哥特式忧郁混成全新的夜间美学，影响了无数电影配乐、广告与电子流行。",
+      "track": {
+        "title": "Unfinished Sympathy",
+        "artist": "Massive Attack",
+        "year": 1991,
+        "note": "弦乐一进，Shara Nelson 的嗓音像在阴云密布的城市上空盘旋，鼓点始终不紧不慢；它证明俱乐部节奏可以如此电影化。"
+      },
+      "also": [
+        {
+          "title": "Glory Box",
+          "artist": "Portishead",
+          "year": 1994
+        },
+        {
+          "title": "Hell Is Round the Corner",
+          "artist": "Tricky",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "id": "chillout",
+      "name": "驰放",
+      "en": "Chillout",
+      "branch": "氛围与缓拍",
+      "branchEn": "Ambient & Downtempo",
+      "era": "1990s–present",
+      "origin": "西班牙伊维萨 · 英国伦敦",
+      "bpm": "80–110",
+      "energy": 30,
+      "tagline": "伊维萨的日落时分，合成器替你呼出一口气。",
+      "description": "Chillout 在 1990 年代初从伊维萨日出沙滩与俱乐部 Chill-out 房间中成形，José Padilla 驻场的 Café del Mar 合辑是名片。它没有固定节奏，把氛围、缓拍、吉他与环境采样混成柔和晚风，专为日落而设。",
+      "traits": [
+        "无固定鼓型",
+        "海边氛围",
+        "柔钢琴",
+        "日落情绪"
+      ],
+      "artists": [
+        "José Padilla",
+        "The KLF",
+        "Air"
+      ],
+      "why": "Chillout 为电子乐开辟日出之后的聆听场景，让海滩、酒店与客厅成为俱乐部文化的延长线；它把放松变成音乐，也让伊维萨日落成为全球生活方式品牌。",
+      "track": {
+        "title": "La Femme d'Argent",
+        "artist": "Air",
+        "year": 1998,
+        "note": "没有鼓点的贝斯律动、电钢与弦乐铺成一片海，像晨光里的慢镜头；它让 Chillout 从合辑背景升为可被认真聆听的音乐。"
+      },
+      "also": [
+        {
+          "title": "Porcelain",
+          "artist": "Moby",
+          "year": 1999
+        },
+        {
+          "title": "Little Fluffy Clouds",
+          "artist": "The Orb",
+          "year": 1990
+        }
+      ]
+    },
+    {
+      "id": "braindance",
+      "name": "脑舞",
+      "en": "Braindance",
+      "branch": "智能舞曲与故障",
+      "branchEn": "IDM & Glitch",
+      "era": "1990s–present",
+      "origin": "英国康沃尔 · 谢菲尔德",
+      "bpm": "90–180",
+      "energy": 70,
+      "tagline": "节拍在颅骨里打转，旋律却突然温柔。",
+      "description": "1990 年代初，Aphex Twin 与 Squarepusher 把鼓机节拍切碎错位，塞进扭曲旋律与粗糙幽默；Rephlex 用 Braindance 称呼它，调侃 IDM 标签。它比 IDM 更顽皮吵闹，充满声音恶作剧，也保留了那一代最怪诞的卡通感。",
+      "traits": [
+        "复杂鼓型",
+        "俏皮旋律",
+        "怪诞合成器",
+        "恶作剧采样"
+      ],
+      "artists": [
+        "Aphex Twin",
+        "Squarepusher",
+        "µ-Ziq"
+      ],
+      "why": "它是 IDM 最顽皮的一面：拒绝把实验电子做成严肃室内乐，用恶作剧般的音色与失控鼓点让人边困惑边发笑；Rephlex 的态度至今影响无数卧室制作人。",
+      "track": {
+        "title": "On",
+        "artist": "Aphex Twin",
+        "year": 1993,
+        "note": "温暖而略带忧伤的合成器旋律下，碎鼓像坏掉的玩具一样错位；它示范了 Braindance 如何在温柔与古怪间自由切换。"
+      },
+      "also": [
+        {
+          "title": "My Red Hot Car",
+          "artist": "Squarepusher",
+          "year": 2001
+        },
+        {
+          "title": "Hasty Boom Alert",
+          "artist": "µ-Ziq",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "glitch",
+      "name": "故障",
+      "en": "Glitch",
+      "branch": "智能舞曲与故障",
+      "branchEn": "IDM & Glitch",
+      "era": "1990s–present",
+      "origin": "德国柏林 · 奥地利维也纳 · 日本",
+      "bpm": "90–140",
+      "energy": 58,
+      "tagline": "把跳针、电流与错误，剪成一首精确的舞。",
+      "description": "1990 年代中期，Oval 故意在 CD 上划出伤痕，让跳针与卡顿变成节奏；Mille Plateaux 的《Clicks & Cuts》系列把它推成潮流。Alva Noto 以正弦波与点击声建立极简美学，Fennesz 把故障铺成温暖音景，错误成为乐器。",
+      "traits": [
+        "跳针循环",
+        "点击噪点",
+        "正弦波",
+        "错误美学"
+      ],
+      "artists": [
+        "Oval",
+        "Alva Noto",
+        "Ryoji Ikeda"
+      ],
+      "why": "Glitch 把技术故障从意外变成美学：让音乐人意识到卡顿、爆音、跳针与电流声同样能承载情绪与结构，后来从实验电子渗透到流行制作、广告与电影音效。",
+      "track": {
+        "title": "Do While",
+        "artist": "Oval",
+        "year": 1995,
+        "note": "温暖的合成器循环下，CD 跳针的咔哒声不断打断节拍，却让人安心；Oval 证明故障不一定是噪音，也可以像摇篮曲一样柔软。"
+      },
+      "also": [
+        {
+          "title": "data.matrix",
+          "artist": "Ryoji Ikeda",
+          "year": 2005
+        },
+        {
+          "title": "Endless Summer",
+          "artist": "Fennesz",
+          "year": 2001
+        }
+      ]
+    },
+    {
+      "id": "glitch-hop",
+      "name": "故障嘻哈",
+      "en": "Glitch Hop",
+      "branch": "智能舞曲与故障",
+      "branchEn": "IDM & Glitch",
+      "era": "2000s–present",
+      "origin": "美国旧金山 · 洛杉矶 · 英国",
+      "bpm": "90–110",
+      "energy": 72,
+      "tagline": "嘻哈的懒骨头，被剪成无数闪亮的碎片。",
+      "description": "2000 年代初，Prefuse 73 把嘻哈鼓点切成细碎片段；edIT 与 The Glitch Mob 把这种剪切美学接上放克贝斯与重型低音。Glitch Hop 保留嘻哈约 100 BPM 的摇摆，却让每个鼓点都像被剪刀重新拼过，既适合点头也适合起舞。",
+      "traits": [
+        "切碎鼓点",
+        "放克贝斯",
+        "摇摆律动",
+        "故障采样"
+      ],
+      "artists": [
+        "The Glitch Mob",
+        "KOAN Sound",
+        "edIT"
+      ],
+      "why": "Glitch Hop 把嘻哈的律动与故障音乐的细节控缝合：能让人跟着点头，也让耳机里的每一秒都藏着新切片，是 2000 年代聪明好玩的电子舞曲。",
+      "track": {
+        "title": "Fortune Days",
+        "artist": "The Glitch Mob",
+        "year": 2010,
+        "note": "像老式街机启动，随后粗粝的合成器贝斯与切碎的鼓点推进；它把 glitch hop 的机械感做得宏大又热血，是音乐节常客。"
+      },
+      "also": [
+        {
+          "title": "Drive It Like You Stole It",
+          "artist": "The Glitch Mob",
+          "year": 2010
+        },
+        {
+          "title": "Ants",
+          "artist": "edIT",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "id": "breakcore",
+      "name": "碎核",
+      "en": "Breakcore",
+      "branch": "智能舞曲与故障",
+      "branchEn": "IDM & Glitch",
+      "era": "1990s–present",
+      "origin": "德国 · 英国 · 美国",
+      "bpm": "160–220",
+      "energy": 93,
+      "tagline": "鼓点碎成玻璃渣，旋律从裂缝里流出来。",
+      "description": "Breakcore 于 1990 年代中期从 Jungle 与 Hardcore 中长出来，Venetian Snares 是代表。它把碎拍切片叠成几十层，混入古典弦乐与金属采样；2005 年他更把匈牙利小提琴塞进混乱鼓点，暴烈与凄美并存。",
+      "traits": [
+        "超密碎拍",
+        "朋克采样",
+        "古典拼贴",
+        "暴力剪辑"
+      ],
+      "artists": [
+        "Venetian Snares",
+        "Alec Empire",
+        "Kid606"
+      ],
+      "why": "它是 Jungle 最失控的后代：鼓点切到无法计数，却又在最混乱处塞进美得离谱的旋律；暴力与优美的并置，影响了 Hyperpop 与网络世代制作人。",
+      "track": {
+        "title": "Szamár Madár",
+        "artist": "Venetian Snares",
+        "year": 2005,
+        "note": "匈牙利小提琴与管弦乐采样先奏出凄美旋律，随后鼓点像碎玻璃一样砸下来；它证明最暴烈的碎拍也可以承载最古典的悲伤。"
+      },
+      "also": [
+        {
+          "title": "Hajnal",
+          "artist": "Venetian Snares",
+          "year": 2005
+        },
+        {
+          "title": "Come On My Selector",
+          "artist": "Squarepusher",
+          "year": 1997
+        }
+      ]
+    },
+    {
+      "id": "drill-n-bass",
+      "name": "钻头贝斯",
+      "en": "Drill 'n' Bass",
+      "branch": "智能舞曲与故障",
+      "branchEn": "IDM & Glitch",
+      "era": "1995–1998",
+      "origin": "英国伦敦",
+      "bpm": "160–180",
+      "energy": 90,
+      "tagline": "机关枪一样的军鼓，把丛林扫射成抽象画。",
+      "description": "1995 年前后，Aphex Twin、Squarepusher 与 Plug 把 Jungle 碎拍放进电脑反复切割：军鼓变成机关枪般的连击，贝斯像橡皮筋般伸缩。它在 1996 至 1997 年短暂走红后便退回地下，却催生了 Breakcore。",
+      "traits": [
+        "机枪鼓点",
+        "碎拍切片",
+        "橡皮贝斯",
+        "超频编程"
+      ],
+      "artists": [
+        "Aphex Twin",
+        "Squarepusher",
+        "Plug"
+      ],
+      "why": "Drill 'n' Bass 把 Jungle 的碎拍推进显微镜：它把鼓点当成可任意拉伸、折叠的素材，为日后的实验电子与碎核打开了近乎无限的技术空间。",
+      "track": {
+        "title": "Cornish Acid",
+        "artist": "Aphex Twin",
+        "year": 1996,
+        "note": "三分钟内，酸性合成器像触电般抽搐，军鼓以失控的速度滚动、停顿、再冲刺；它是 Drill 'n' Bass 最躁动的样本。"
+      },
+      "also": [
+        {
+          "title": "Theme from Ernest Borgnine",
+          "artist": "Squarepusher",
+          "year": 1996
+        },
+        {
+          "title": "Me & Mr. Jones",
+          "artist": "Plug",
+          "year": 1996
+        }
+      ]
+    },
+    {
+      "id": "folktronica",
+      "name": "民谣电子",
+      "en": "Folktronica",
+      "branch": "智能舞曲与故障",
+      "branchEn": "IDM & Glitch",
+      "era": "late 1990s–2000s",
+      "origin": "英国伦敦 · 威尔士",
+      "bpm": "80–110",
+      "energy": 42,
+      "tagline": "木吉他与故障节拍，坐在同一条长椅上。",
+      "description": "Folktronica 在 1990 年代末从英国崛起，乐评人形容 Four Tet 把原声吉他、竖琴与民谣采样放进节拍。2003 年《Rounds》与 The Books 的《The Lemon of Pink》是代表作，Tunng 等则把它变得更歌谣化。",
+      "traits": [
+        "指弹吉他",
+        "拾音采样",
+        "温暖循环",
+        "有机电子"
+      ],
+      "artists": [
+        "Four Tet",
+        "The Books",
+        "Tunng"
+      ],
+      "why": "Folktronica 证明电脑与木吉他并不对立：它把电子乐的细节控带进民谣的温暖里，为独立音乐与电子音乐的交汇提供了柔软又有人情味的可能。",
+      "track": {
+        "title": "My Angel Rocks Back and Forth",
+        "artist": "Four Tet",
+        "year": 2003,
+        "note": "拨弦、铃音与电子颗粒慢慢围成旋涡，像午后阳光下的八音盒；它让原声乐器与电子节拍听起来像同一双手做出来的。"
+      },
+      "also": [
+        {
+          "title": "Take Time",
+          "artist": "The Books",
+          "year": 2003
+        },
+        {
+          "title": "Bullets",
+          "artist": "Tunng",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "id": "generative-music",
+      "name": "生成音乐",
+      "en": "Generative Music",
+      "branch": "智能舞曲与故障",
+      "branchEn": "IDM & Glitch",
+      "era": "1960s–present",
+      "origin": "美国 · 英国",
+      "bpm": "无固定节拍",
+      "energy": 25,
+      "tagline": "设好规则然后退后，让音乐自己生长。",
+      "description": "Generative Music 指由规则或算法自行生成、而非逐音写定的音乐。从 Terry Riley 的《In C》到 Brian Eno 用 Koan 软件推出作品，“设定规则、让声音自行展开”成了潮流；今天它已延伸到实时编码与 AI。",
+      "traits": [
+        "规则系统",
+        "实时演化",
+        "永不重复",
+        "算法作曲"
+      ],
+      "artists": [
+        "Brian Eno",
+        "Terry Riley",
+        "Steve Reich"
+      ],
+      "why": "生成音乐改写作品定义：音乐不再是固定录音，而是一套无限运行的规则。它上承古典偶然与过程音乐，下接算法、实时编码与 AI，是电子乐最富未来感的根。",
+      "track": {
+        "title": "In C",
+        "artist": "Terry Riley",
+        "year": 1968,
+        "note": "五十三个短乐句由乐手自行决定重复次数与进入时机，没有指挥也没有固定结尾；每次演出都不同，却总能汇成明亮奔腾的洪流。"
+      },
+      "also": [
+        {
+          "title": "Thursday Afternoon",
+          "artist": "Brian Eno",
+          "year": 1985
+        },
+        {
+          "title": "It's Gonna Rain, Part I",
+          "artist": "Steve Reich",
+          "year": 1965
+        }
+      ]
+    }
+  ]
+}
