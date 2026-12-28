@@ -181,6 +181,7 @@
 .world-card.tall { min-height: 544px; }
 .world-card.reveal.is-in:hover { transform: translateY(-7px); box-shadow: 0 36px 84px rgba(0, 0, 0, 0.52); }
 .wc-art { position: absolute; inset: 0; z-index: 0; overflow: hidden; transition: transform 0.7s var(--ease); pointer-events: none; }
+.wc-art > .ca-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .world-card:hover .wc-art { transform: scale(1.035); }
 .wc-content {
   position: relative; z-index: 4; min-height: inherit; height: 100%; display: flex; flex-direction: column;
@@ -254,7 +255,7 @@
 /* 03 SOUL — velvet sunburst */
 .world-card[data-world='soul'] { background: linear-gradient(145deg, #2a1119 0%, #1b0d12 55%, #24102f 100%); color: #f8e8cd; border-color: rgba(240, 161, 58, 0.36); border-radius: 30px; font-family: 'Noto Sans SC', sans-serif; }
 .world-card[data-world='soul'] .wc-art { background: radial-gradient(90% 80% at 80% 20%, rgba(232, 80, 91, 0.2), transparent 60%); }
-.world-card[data-world='soul'] .wc-content { background: linear-gradient(to top, rgba(27, 13, 18, 0.8), transparent 56%); border-radius: inherit; }
+.world-card[data-world='soul'] .wc-content { background: linear-gradient(to top, rgba(27, 13, 18, 0.96) 0%, rgba(27, 13, 18, 0.68) 34%, rgba(27, 13, 18, 0.16) 56%, transparent 68%); border-radius: inherit; }
 .world-card[data-world='soul'] .wc-en { font-family: 'Shrikhand', cursive; font-weight: 400; color: #f0a13a; text-shadow: 3px 3px 0 #7a2530, 6px 6px 0 rgba(139, 92, 246, 0.55); font-size: clamp(2.2rem, 3.9vw, 4rem); line-height: 0.96; }
 .world-card[data-world='soul'] .wc-cn { font-family: 'ZCOOL QingKe HuangYou', 'Noto Sans SC', sans-serif; font-weight: 400; letter-spacing: 0.05em; }
 .world-card[data-world='soul'] .wc-index { font-family: 'Righteous', sans-serif; color: #f0a13a; }
@@ -427,6 +428,7 @@
 /* 10 CLASSICAL — gilded archive */
 .world-card[data-world='classical'] { background: #17110e; color: #f3ebdc; border-color: rgba(201, 164, 92, 0.56); border-radius: 4px; font-family: 'Noto Serif SC', serif; }
 .world-card[data-world='classical'] .wc-art::after { content: ''; position: absolute; inset: 12px; border: 1px solid rgba(201, 164, 92, 0.56); pointer-events: none; box-shadow: inset 0 0 0 3px #17110e, inset 0 0 0 4px rgba(201, 164, 92, 0.3); }
+.world-card[data-world='classical'] .wc-content { background: linear-gradient(to top, #17110e 0%, rgba(23, 17, 14, 0.86) 30%, rgba(23, 17, 14, 0.3) 54%, transparent 68%); }
 .world-card[data-world='classical'] .wc-en { font-family: 'Bodoni Moda', serif; font-weight: 500; letter-spacing: 0.1em; color: #f3ebdc; font-size: clamp(1.9rem, 3.2vw, 3.2rem); }
 .world-card[data-world='classical'] .wc-cn { font-family: 'ZCOOL XiaoWei', 'Noto Serif SC', serif; font-weight: 400; color: #c9a45c; letter-spacing: 0.2em; }
 .world-card[data-world='classical'] .wc-index { font-family: 'Bodoni Moda', serif; font-style: italic; color: #c9a45c; }
@@ -551,7 +553,7 @@
 /* 16 MENA — arabesque star */
 .world-card[data-world='mena'] { background: #0b1f2a; color: #f6ead2; border-color: rgba(224, 178, 90, 0.45); border-radius: 10px; font-family: 'Noto Serif SC', serif; }
 .world-card[data-world='mena'] .wc-art { background: radial-gradient(circle at 1px 1px, rgba(224, 178, 90, 0.12) 1px, transparent 0) 0 0 / 16px 16px, radial-gradient(100% 90% at 72% 40%, rgba(42, 157, 143, 0.22), transparent 60%), #0b1f2a; }
-.world-card[data-world='mena'] .wc-content { background: linear-gradient(to top, rgba(11, 31, 42, 0.94) 0%, rgba(11, 31, 42, 0.36) 38%, transparent 56%); }
+.world-card[data-world='mena'] .wc-content { background: linear-gradient(to top, rgba(11, 31, 42, 0.97) 0%, rgba(11, 31, 42, 0.82) 36%, rgba(11, 31, 42, 0.26) 58%, transparent 72%); }
 .world-card[data-world='mena'] .wc-en { font-family: 'Playfair Display', 'ZCOOL XiaoWei', serif; font-weight: 700; color: #e0b25a; letter-spacing: 0.04em; font-size: clamp(1.35rem, 2.05vw, 2.05rem); line-height: 0.95; text-shadow: 2px 2px 0 rgba(11, 31, 42, 0.9); }
 .world-card[data-world='mena'] .wc-cn { font-family: 'ZCOOL XiaoWei', 'Noto Serif SC', serif; font-weight: 400; color: #f6ead2; letter-spacing: 0.1em; }
 .world-card[data-world='mena'] .wc-index { color: #e0b25a; font-family: 'Bodoni Moda', serif; font-style: italic; }
@@ -583,7 +585,7 @@
 /* 18 GOSPEL — stained glass */
 .world-card[data-world='gospel'] { background: #150e2e; color: #fbf3e4; border-color: rgba(242, 193, 78, 0.45); border-radius: 12px; font-family: 'Noto Serif SC', serif; }
 .world-card[data-world='gospel'] .wc-art { background: radial-gradient(100% 90% at 72% 36%, rgba(58, 134, 255, 0.2), transparent 60%), #150e2e; }
-.world-card[data-world='gospel'] .wc-content { background: linear-gradient(to top, rgba(21, 14, 46, 0.94) 0%, rgba(21, 14, 46, 0.34) 38%, transparent 56%); }
+.world-card[data-world='gospel'] .wc-content { background: linear-gradient(to top, rgba(21, 14, 46, 0.97) 0%, rgba(21, 14, 46, 0.82) 36%, rgba(21, 14, 46, 0.24) 58%, transparent 72%); }
 .world-card[data-world='gospel'] .wc-en { font-family: 'Bodoni Moda', 'ZCOOL XiaoWei', serif; font-weight: 700; color: #f2c14e; letter-spacing: 0.03em; font-size: clamp(1.3rem, 2.35vw, 2.35rem); text-shadow: 2px 2px 0 rgba(21, 14, 46, 0.9); }
 .world-card[data-world='gospel'] .wc-cn { font-family: 'ZCOOL XiaoWei', 'Noto Serif SC', serif; font-weight: 400; color: #fbf3e4; letter-spacing: 0.1em; }
 .world-card[data-world='gospel'] .wc-index { color: #f2c14e; font-family: 'Bodoni Moda', serif; }

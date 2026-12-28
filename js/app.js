@@ -6,6 +6,7 @@
 
   const DATA = window.MUSIVERSE;
   const ART = window.MUSIVERSE_ART || {};
+  const CARD_ART = window.MUSIVERSE_CARD_ART || {};
   const Player = window.MusiversePlayer;
   const view = document.getElementById('view');
   if (!DATA || !Player) {
@@ -222,7 +223,7 @@
     const chips = f.subgenres.slice(0, 4).map((s) => `<span>${esc(s.name)}</span>`).join('') + `<span class="wc-chip-more">+${f.subgenres.length - 4}</span>`;
     return `
       <article class="world-card reveal ${CARD_LAYOUT[f.id] || 'span-4'}" data-world="${f.id}" style="--d:${(i % 3) * 80}ms">
-        <div class="wc-art" aria-hidden="true">${ART[f.id] || ''}</div>
+        <div class="wc-art" aria-hidden="true">${CARD_ART[f.id] || ART[f.id] || ''}</div>
         <div class="wc-content">
           <header class="wc-top">
             <span class="wc-index">${f.index}</span>

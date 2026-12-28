@@ -1,5 +1,5 @@
-/* Bespoke decorative art for each of the 12 worlds.
-   Every string is injected inside a [data-world="<id>"] container; CSS in worlds.css + home.css styles it. */
+/* Bespoke decorative art for each of the 20 worlds (world heroes + subgenre modals),
+   plus simpler graphic cover art for the home gallery cards. */
 window.MUSIVERSE_ART = {
   blues: `
     <div class="blues-art">
@@ -1381,4 +1381,320 @@ window.MUSIVERSE_ART = {
       <div class="ex-label">SCORE 001 · 4′33″ · SIGNAL / NOISE</div>
       <div class="ex-rec"><i></i>REC</div>
     </div>`,
+};
+
+/* Simplified, graphic cover art for the home gallery cards (section 01).
+   The richer MUSIVERSE_ART above stays for world-page heroes and subgenre modals. */
+window.MUSIVERSE_CARD_ART = {
+  blues: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <path d="M 50 560 L 500 60" stroke="#f3e7cf" stroke-width="14" opacity=".1"/>
+      <path d="M 600 520 L 190 60" stroke="#4f8fa8" stroke-width="12" opacity=".28"/>
+      <circle cx="435" cy="248" r="142" fill="#e08a3c"/>
+      <circle cx="435" cy="248" r="104" fill="none" stroke="#0f151d" stroke-width="4" opacity=".75"/>
+      <circle cx="435" cy="248" r="62" fill="#b34a3a"/>
+      <circle cx="435" cy="248" r="12" fill="#0f151d"/>
+      <g stroke="#e08a3c" stroke-width="5" stroke-linecap="round" opacity=".85">
+        <path d="M 435 78 v 24"/><path d="M 310 118 l 16 16"/><path d="M 560 118 l -16 16"/>
+      </g>
+    </svg>`,
+
+  jazz: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g stroke="#d4a84f" stroke-width="2.5" opacity=".55">
+        <path d="M 435 300 L 262 130"/><path d="M 435 300 L 326 86"/><path d="M 435 300 L 435 64"/><path d="M 435 300 L 544 86"/><path d="M 435 300 L 608 130"/>
+      </g>
+      <circle cx="435" cy="300" r="126" fill="none" stroke="#d4a84f" stroke-width="2" opacity=".5"/>
+      <circle cx="435" cy="300" r="96" fill="#d4a84f"/>
+      <clipPath id="ca-jazz-clip"><circle cx="435" cy="300" r="96"/></clipPath>
+      <g clip-path="url(#ca-jazz-clip)" fill="#091221">
+        <rect x="330" y="264" width="210" height="14"/><rect x="330" y="298" width="210" height="14"/><rect x="330" y="332" width="210" height="14"/>
+      </g>
+      <path d="M 300 164 l 18 22 l -18 22 l -18 -22 Z" fill="none" stroke="#2f8f96" stroke-width="3"/>
+    </svg>`,
+
+  soul: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g stroke="#f0a13a" stroke-width="6" stroke-linecap="round" opacity=".75">
+        <path d="M 452 58 v 20"/><path d="M 538 82 l -13 15"/><path d="M 366 82 l 13 15"/>
+      </g>
+      <circle cx="452" cy="150" r="82" fill="none" stroke="#e8505b" stroke-width="8" opacity=".9"/>
+      <circle cx="452" cy="150" r="60" fill="#f0a13a"/>
+      <clipPath id="ca-soul-clip"><circle cx="452" cy="150" r="60"/></clipPath>
+      <g clip-path="url(#ca-soul-clip)" fill="#1b0d12">
+        <rect x="380" y="128" width="150" height="10"/><rect x="380" y="150" width="150" height="10"/><rect x="380" y="172" width="150" height="10"/>
+      </g>
+    </svg>`,
+
+  rock: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <circle cx="440" cy="245" r="132" fill="#ef3e2f"/>
+      <circle cx="440" cy="245" r="132" fill="none" stroke="#111" stroke-width="3"/>
+      <path d="M 458 74 L 326 262 L 424 252 L 390 438 L 566 218 L 466 230 L 512 74 Z" fill="#111"/>
+      <path d="M 300 146 l 8 22 l 22 8 l -22 8 l -8 22 l -8 -22 l -22 -8 l 22 -8 Z" fill="#f7c948"/>
+      <rect x="520" y="350" width="34" height="34" fill="#2f5bd8" transform="rotate(14 537 367)"/>
+      <g fill="#111"><circle cx="270" cy="360" r="5"/><circle cx="300" cy="380" r="4"/><circle cx="255" cy="392" r="3"/></g>
+    </svg>`,
+
+  hiphop: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g transform="translate(28 -30)">
+        <path d="M 330 220 C 308 136 386 86 470 102 C 562 120 598 212 566 300 C 534 384 434 404 366 350 C 336 326 340 262 330 220 Z" fill="#2ec4b6" opacity=".9"/>
+        <g transform="rotate(-6 445 252)">
+          <rect x="340" y="186" width="210" height="124" rx="16" fill="#f5b82e" stroke="#151618" stroke-width="5"/>
+          <circle cx="392" cy="248" r="34" fill="#151618"/><circle cx="392" cy="248" r="12" fill="#f5b82e"/>
+          <circle cx="498" cy="248" r="34" fill="#151618"/><circle cx="498" cy="248" r="12" fill="#f5b82e"/>
+          <rect x="434" y="206" width="22" height="50" rx="4" fill="#151618"/>
+          <path d="M 556 192 l 42 -34" stroke="#151618" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <circle cx="304" cy="118" r="20" fill="#ff5a36"/>
+      </g>
+    </svg>`,
+
+  electronic: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="ca-electronic-orb" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#b8ff2c"/><stop offset=".5" stop-color="#29e3ff"/><stop offset="1" stop-color="#ff3bd4"/>
+        </linearGradient>
+      </defs>
+      <circle cx="450" cy="205" r="140" fill="none" stroke="#29e3ff" stroke-width="2" opacity=".45"/>
+      <circle cx="450" cy="205" r="112" fill="url(#ca-electronic-orb)"/>
+      <g stroke="#04070f" stroke-width="3" opacity=".35">
+        <path d="M 358 176 H 542"/><path d="M 342 205 H 558"/><path d="M 358 234 H 542"/>
+      </g>
+      <circle cx="304" cy="138" r="11" fill="none" stroke="#ff3bd4" stroke-width="3"/>
+    </svg>`,
+
+  metal: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <circle cx="432" cy="246" r="146" fill="none" stroke="#c9cbd4" stroke-width="2" opacity=".28"/>
+      <circle cx="432" cy="246" r="112" fill="#b32626"/>
+      <circle cx="462" cy="222" r="96" fill="#070708"/>
+      <path d="M 512 74 L 524 110 L 524 420 L 500 420 L 500 110 Z" fill="#c9cbd4"/>
+      <rect x="474" y="420" width="76" height="10" fill="#c9cbd4"/>
+      <rect x="504" y="430" width="16" height="42" fill="#8c6a3f"/>
+      <circle cx="512" cy="480" r="10" fill="#c9cbd4"/>
+    </svg>`,
+
+  folk: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <circle cx="446" cy="178" r="88" fill="none" stroke="#c99a4b" stroke-width="2" opacity=".5"/>
+      <circle cx="446" cy="178" r="62" fill="#c99a4b"/>
+      <path d="M 326 348 L 414 242 L 480 300 L 544 236 L 630 348 Z" fill="#5c7350" opacity=".9"/>
+      <path d="M 350 380 L 452 280 L 520 340 L 580 294 L 650 380 Z" fill="#a84f2f" opacity=".85"/>
+      <path d="M 310 380 H 620" stroke="#2a241c" stroke-width="3" opacity=".55"/>
+      <g stroke="#2a241c" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7">
+        <path d="M 520 116 q 10 -12 20 0 q 10 -12 20 0"/><path d="M 562 150 q 8 -9 16 0 q 8 -9 16 0"/>
+      </g>
+    </svg>`,
+
+  latin: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g transform="translate(48 42)">
+        <g fill="#e94f37">
+          <path d="M 435 92 L 455 128 L 415 128 Z"/><path d="M 548 132 L 540 174 L 502 152 Z"/><path d="M 322 132 L 368 152 L 330 174 Z"/><path d="M 578 244 L 538 250 L 548 206 Z"/><path d="M 292 244 L 332 250 L 322 206 Z"/>
+        </g>
+        <circle cx="435" cy="256" r="106" fill="#f6b73c"/>
+        <circle cx="435" cy="256" r="68" fill="none" stroke="#e94f37" stroke-width="8" opacity=".85"/>
+        <circle cx="435" cy="256" r="26" fill="#0e3b4a"/>
+      </g>
+      <g fill="none" stroke="#0fa3a3" stroke-width="7" stroke-linecap="round">
+        <path d="M 270 420 q 42 -24 84 0 t 84 0 t 84 0"/>
+        <path d="M 300 458 q 42 -24 84 0 t 84 0 t 84 0" opacity=".6"/>
+      </g>
+    </svg>`,
+
+  classical: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g transform="translate(468 172) scale(.74) translate(-438 -256)">
+        <circle cx="438" cy="256" r="150" fill="none" stroke="#c9a45c" stroke-width="2.5" opacity=".45"/>
+        <circle cx="438" cy="256" r="118" fill="#8a2b38" opacity=".55"/>
+        <g fill="none" stroke="#c9a45c" stroke-linecap="round">
+          <path d="M 388 150 C 350 196 352 292 398 354" stroke-width="9"/>
+          <path d="M 488 150 C 526 196 524 292 478 354" stroke-width="9"/>
+          <path d="M 370 150 H 406" stroke-width="9"/><path d="M 470 150 H 506" stroke-width="9"/><path d="M 388 354 H 488" stroke-width="9"/>
+          <path d="M 418 168 V 350 M 438 162 V 350 M 458 168 V 350" stroke-width="3" opacity=".85"/>
+        </g>
+        <circle cx="438" cy="256" r="12" fill="#c9a45c"/>
+        <path d="M 300 390 H 576" stroke="#c9a45c" stroke-width="2" opacity=".4"/>
+      </g>
+    </svg>`,
+
+  pop: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="ca-pop-disc" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#4fd6ff"/><stop offset=".5" stop-color="#ff8fc7"/><stop offset="1" stop-color="#6c5ce7"/>
+        </linearGradient>
+      </defs>
+      <circle cx="438" cy="246" r="124" fill="url(#ca-pop-disc)" stroke="#2a1238" stroke-width="4"/>
+      <circle cx="438" cy="246" r="78" fill="none" stroke="#2a1238" stroke-width="2" opacity=".5"/>
+      <circle cx="438" cy="246" r="44" fill="#fff4fb" stroke="#2a1238" stroke-width="4"/>
+      <circle cx="438" cy="246" r="14" fill="#2a1238"/>
+      <path d="M 392 182 q 20 -34 56 -42" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+      <g transform="translate(300 160) scale(.8)">
+        <path d="M 0 34 C -18 6 -58 22 -58 54 C -58 86 -10 108 0 120 C 10 108 58 86 58 54 C 58 22 18 6 0 34 Z" fill="#ff3d8b" stroke="#2a1238" stroke-width="4"/>
+      </g>
+      <path d="M 552 360 l 9 24 l 24 9 l -24 9 l -9 24 l -9 -24 l -24 -9 l 24 -9 Z" fill="#ff3d8b"/>
+      <circle cx="300" cy="300" r="12" fill="#4fd6ff" stroke="#2a1238" stroke-width="3"/>
+    </svg>`,
+
+  eastasia: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <circle cx="456" cy="196" r="98" fill="#ffb347"/>
+      <clipPath id="ca-ea-clip"><circle cx="456" cy="196" r="98"/></clipPath>
+      <g clip-path="url(#ca-ea-clip)" fill="#4b1d63">
+        <rect x="340" y="202" width="232" height="9"/><rect x="340" y="228" width="232" height="13"/><rect x="340" y="258" width="232" height="18"/>
+      </g>
+      <g fill="#171034">
+        <rect x="286" y="410" width="38" height="80"/><rect x="334" y="382" width="46" height="108"/><rect x="390" y="426" width="34" height="64"/><rect x="434" y="366" width="52" height="124"/><rect x="496" y="404" width="40" height="86"/><rect x="546" y="430" width="54" height="60"/>
+      </g>
+      <path d="M 560 470 C 556 400 562 350 590 318" fill="none" stroke="#171034" stroke-width="6" stroke-linecap="round"/>
+      <g fill="#171034">
+        <path d="M 590 318 C 566 302 548 300 530 310 C 550 316 566 324 584 334 Z"/>
+        <path d="M 590 318 C 600 290 618 276 642 276 C 632 300 616 318 596 332 Z"/>
+        <path d="M 590 318 C 612 316 634 326 648 348 C 624 346 604 338 588 330 Z"/>
+      </g>
+      <g fill="#fff3e0"><circle cx="326" cy="152" r="3"/><circle cx="585" cy="128" r="2.5"/><circle cx="575" cy="238" r="2"/></g>
+    </svg>`,
+
+  reggae: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <circle cx="432" cy="242" r="142" fill="#0c1c15" stroke="#ffc72c" stroke-width="6"/>
+      <circle cx="432" cy="242" r="112" fill="none" stroke="#ffc72c" stroke-width="2.5" opacity=".4"/>
+      <circle cx="432" cy="242" r="86" fill="none" stroke="#ffc72c" stroke-width="2.5" opacity=".65"/>
+      <circle cx="432" cy="242" r="54" fill="#ffc72c"/>
+      <circle cx="432" cy="242" r="14" fill="#07130f"/>
+      <g transform="rotate(-20 300 500)">
+        <rect x="40" y="486" width="600" height="20" rx="4" fill="#1faa59"/>
+        <rect x="40" y="512" width="600" height="20" rx="4" fill="#ffc72c"/>
+        <rect x="40" y="538" width="600" height="20" rx="4" fill="#e63946"/>
+      </g>
+    </svg>`,
+
+  african: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <circle cx="438" cy="250" r="136" fill="none" stroke="#f2b134" stroke-width="2" opacity=".45" stroke-dasharray="2 10"/>
+      <g fill="#f2b134">
+        <path d="M 596 250 L 560 272 L 560 228 Z"/><path d="M 280 250 L 316 272 L 316 228 Z"/><path d="M 540 382 L 500 358 L 538 336 Z"/><path d="M 336 382 L 376 358 L 338 336 Z"/>
+      </g>
+      <circle cx="438" cy="250" r="112" fill="#d9622b"/>
+      <circle cx="438" cy="250" r="74" fill="none" stroke="#f8ecd4" stroke-width="3" opacity=".55"/>
+      <circle cx="438" cy="250" r="48" fill="#f2b134"/>
+      <path d="M 438 224 L 454 250 L 438 276 L 422 250 Z" fill="#1a1008"/>
+    </svg>`,
+
+  southasia: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g transform="translate(482 190) scale(.72)">
+        <circle cx="0" cy="0" r="162" fill="none" stroke="#ff9f1c" stroke-width="2.5" opacity=".45"/>
+        <g fill="#e6397a">
+          <path d="M 0 -150 C 36 -108 36 -48 0 -20 C -36 -48 -36 -108 0 -150 Z"/>
+          <path d="M 0 -150 C 36 -108 36 -48 0 -20 C -36 -48 -36 -108 0 -150 Z" transform="rotate(90)"/>
+          <path d="M 0 -150 C 36 -108 36 -48 0 -20 C -36 -48 -36 -108 0 -150 Z" transform="rotate(180)"/>
+          <path d="M 0 -150 C 36 -108 36 -48 0 -20 C -36 -48 -36 -108 0 -150 Z" transform="rotate(270)"/>
+        </g>
+        <g fill="#ff9f1c">
+          <path d="M 0 -150 C 36 -108 36 -48 0 -20 C -36 -48 -36 -108 0 -150 Z" transform="rotate(45)"/>
+          <path d="M 0 -150 C 36 -108 36 -48 0 -20 C -36 -48 -36 -108 0 -150 Z" transform="rotate(135)"/>
+          <path d="M 0 -150 C 36 -108 36 -48 0 -20 C -36 -48 -36 -108 0 -150 Z" transform="rotate(225)"/>
+          <path d="M 0 -150 C 36 -108 36 -48 0 -20 C -36 -48 -36 -108 0 -150 Z" transform="rotate(315)"/>
+        </g>
+        <circle cx="0" cy="0" r="48" fill="#19a7a0"/>
+        <circle cx="0" cy="0" r="34" fill="#ff9f1c"/>
+        <circle cx="0" cy="0" r="13" fill="#1c0f2e"/>
+      </g>
+    </svg>`,
+
+  mena: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g transform="translate(460 205)">
+        <g fill="none" stroke="#e0b25a" stroke-width="4">
+          <rect x="-96" y="-96" width="192" height="192"/>
+          <rect x="-96" y="-96" width="192" height="192" transform="rotate(45)"/>
+          <circle cx="0" cy="0" r="64" stroke="#2a9d8f"/>
+        </g>
+        <circle cx="0" cy="0" r="36" fill="#c8553d"/>
+        <circle cx="0" cy="0" r="11" fill="#e0b25a"/>
+      </g>
+      <path d="M 324 100 A 47 47 0 1 0 360 180 A 37 37 0 1 1 324 100 Z" fill="#e0b25a"/>
+      <g fill="#e0b25a" opacity=".7"><circle cx="566" cy="116" r="4"/><circle cx="310" cy="356" r="3"/></g>
+    </svg>`,
+
+  seasia: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#e8b54a" stroke-width="3" opacity=".5">
+        <path d="M 420 130 C 408 92 446 68 488 76 C 464 92 452 110 448 134"/>
+        <path d="M 528 110 C 550 84 584 88 598 112 C 576 110 556 116 540 134"/>
+      </g>
+      <g opacity=".9">
+        <rect x="300" y="222" width="20" height="160" rx="10" fill="#17a589"/>
+        <rect x="328" y="168" width="20" height="214" rx="10" fill="#ff6f61"/>
+        <rect x="356" y="206" width="20" height="176" rx="10" fill="#e8b54a"/>
+      </g>
+      <circle cx="486" cy="246" r="112" fill="#e8b54a"/>
+      <circle cx="486" cy="246" r="80" fill="none" stroke="#06231f" stroke-width="4" opacity=".5"/>
+      <circle cx="486" cy="246" r="44" fill="none" stroke="#06231f" stroke-width="4" opacity=".65"/>
+      <circle cx="486" cy="246" r="18" fill="#06231f"/>
+    </svg>`,
+
+  gospel: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g transform="translate(490 206) scale(.72) translate(-444 -268)">
+        <path d="M 318 438 V 252 Q 318 128 444 82 Q 570 128 570 252 V 438 Z" fill="none" stroke="#f2c14e" stroke-width="6"/>
+        <path d="M 342 438 V 262 Q 342 158 444 116 Q 546 158 546 262 V 438 Z" fill="#1d1440" opacity=".8"/>
+        <circle cx="444" cy="268" r="88" fill="#3a86ff"/>
+        <path d="M 444 180 A 88 88 0 0 1 532 268 L 444 268 Z" fill="#c9184a"/>
+        <path d="M 444 356 A 88 88 0 0 1 356 268 L 444 268 Z" fill="#f2c14e"/>
+        <circle cx="444" cy="268" r="44" fill="#c9184a" stroke="#150e2e" stroke-width="6"/>
+        <circle cx="444" cy="268" r="16" fill="#f2c14e"/>
+        <g stroke="#150e2e" stroke-width="5" opacity=".85"><path d="M 356 268 H 532"/><path d="M 444 180 V 356"/></g>
+      </g>
+    </svg>`,
+
+  europe: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <g transform="translate(438 224) rotate(5)">
+        <rect x="-82" y="-82" width="164" height="164" rx="10" fill="#fbf5e6" stroke="#1f4e8c" stroke-width="5"/>
+        <rect x="-62" y="-62" width="124" height="124" fill="none" stroke="#e3b23c" stroke-width="2.5"/>
+        <g fill="#1f4e8c">
+          <path d="M 0 -54 C 24 -30 24 0 0 16 C -24 0 -24 -30 0 -54 Z"/>
+          <path d="M 0 54 C 24 30 24 0 0 -16 C -24 0 -24 30 0 54 Z"/>
+          <path d="M -54 0 C -30 -24 0 -24 -16 0 C 0 24 -30 24 -54 0 Z"/>
+          <path d="M 54 0 C 30 -24 0 -24 16 0 C 0 24 30 24 54 0 Z"/>
+        </g>
+        <circle cx="0" cy="0" r="18" fill="#e3b23c"/>
+        <circle cx="0" cy="0" r="7" fill="#c8553d"/>
+      </g>
+      <g transform="translate(300 132) rotate(-8)">
+        <rect x="-46" y="-46" width="92" height="92" rx="6" fill="#fbf5e6" stroke="#1f4e8c" stroke-width="4"/>
+        <path d="M 0 -30 L 20 0 L 0 30 L -20 0 Z" fill="#1f4e8c"/>
+        <circle cx="0" cy="0" r="7" fill="#e3b23c"/>
+      </g>
+      <g fill="none" stroke="#5c7350" stroke-width="4" stroke-linecap="round">
+        <path d="M 376 470 C 420 414 500 380 580 368"/>
+      </g>
+      <g fill="#6b8f3a">
+        <ellipse cx="430" cy="408" rx="26" ry="10" transform="rotate(-38 430 408)"/>
+        <ellipse cx="482" cy="380" rx="28" ry="10" transform="rotate(-22 482 380)"/>
+        <ellipse cx="540" cy="366" rx="28" ry="10" transform="rotate(-8 540 366)"/>
+        <ellipse cx="462" cy="446" rx="24" ry="9" transform="rotate(24 462 446)"/>
+      </g>
+    </svg>`,
+
+  experimental: `
+    <svg class="ca-svg" viewBox="0 0 600 580" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <circle cx="466" cy="268" r="128" fill="none" stroke="#efede6" stroke-width="2.5" opacity=".3" stroke-dasharray="4 10"/>
+      <g>
+        <rect x="310" y="118" width="98" height="94" fill="#ff5a36"/>
+        <rect x="414" y="118" width="58" height="94" fill="#e8e4d8"/>
+        <rect x="478" y="118" width="110" height="94" fill="#4d7cff"/>
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path d="M 270 310 C 310 242 350 242 390 310 S 470 378 510 310 S 590 242 630 310" stroke="#ff5a36" stroke-width="5"/>
+        <path d="M 270 350 C 310 282 350 282 390 350 S 470 418 510 350 S 590 282 630 350" stroke="#4d7cff" stroke-width="5" opacity=".85"/>
+      </g>
+      <circle cx="466" cy="268" r="12" fill="#ff5a36"/>
+    </svg>`,
 };
