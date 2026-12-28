@@ -18,6 +18,7 @@
 <body data-world="">
   <a class="skip-link" href="#view">跳到主要内容</a>
   <div class="grain" aria-hidden="true"></div>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"><i></i></div>
 
   <div id="world-wipe" class="world-wipe" aria-hidden="true">
     <div class="wipe-inner">
@@ -116,6 +117,8 @@
         <button type="button" data-search-fill="失真">失真</button>
         <button type="button" data-search-fill="Nujabes">Nujabes</button>
         <button type="button" data-search-fill="蓝调音">蓝调音</button>
+        <button type="button" data-search-fill="雷鬼">雷鬼</button>
+        <button type="button" data-search-fill="甘美兰">甘美兰</button>
       </div>
       <div class="search-results" id="search-results" role="listbox"></div>
       <footer class="search-foot">
@@ -131,6 +134,7 @@
   <div id="modal-root" class="modal-root" hidden></div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <button id="to-top" class="to-top" type="button" aria-label="回到页面顶部" title="回到顶部"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 
   <noscript>
     <div class="noscript">MUSIVERSE 声域需要启用 JavaScript 才能播放试听与探索曲风星图。</div>

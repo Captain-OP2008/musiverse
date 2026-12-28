@@ -391,3 +391,37 @@
   .about-block { padding: 20px; }
   .notfound-actions .btn { flex: 1 1 100%; }
 }
+
+
+/* ==========================================================================
+   POLISH PASS · timeline jump nav + listen pills / quiz best records
+   ========================================================================== */
+.tl-eranav { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: clamp(26px, 3vw, 40px); }
+.tl-eranav-k { margin-right: 4px; font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.12em; color: rgba(27, 24, 19, 0.48); }
+.tl-era-chip { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(27, 24, 19, 0.2); background: rgba(255, 255, 255, 0.36); color: #1b1813; font-family: var(--font-sans); font-size: 0.74rem; cursor: pointer; transition: background 0.2s, color 0.2s, transform 0.2s, border-color 0.2s; }
+.tl-era-chip b { font-family: var(--font-mono); font-size: 0.58rem; color: #d4492d; }
+.tl-era-chip em { font-style: normal; font-family: var(--font-mono); font-size: 0.56rem; opacity: 0.52; }
+.tl-era-chip:hover { background: #1b1813; color: #f3efe4; border-color: #1b1813; transform: translateY(-1px); }
+.tl-era-chip:hover b, .tl-era-chip:hover em { color: inherit; opacity: 0.78; }
+.tl-listen-row { margin-top: 12px; }
+.tl-listen { display: inline-flex; align-items: center; gap: 9px; max-width: 100%; padding: 5px 12px 5px 6px; border-radius: 999px; border: 1px solid rgba(27, 24, 19, 0.16); background: rgba(27, 24, 19, 0.05); color: #1b1813; text-align: left; cursor: pointer; transition: border-color 0.2s, background 0.2s, transform 0.2s; }
+.tl-listen:hover { border-color: var(--listen); background: rgba(255, 255, 255, 0.82); transform: translateY(-1px); }
+.tl-listen-ico { width: 26px; height: 26px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--listen, #d4492d); color: var(--listen-ink, #fff); }
+.tl-listen-ico .p-icon { width: 12px; height: 12px; }
+.tl-listen-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.tl-listen-text em { font-style: normal; font-family: var(--font-mono); font-size: 0.53rem; letter-spacing: 0.05em; opacity: 0.55; }
+.tl-listen-text b { font-family: var(--font-sans); font-size: 0.72rem; font-weight: 600; max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.qm-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+.qm-best { font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 0.04em; color: rgba(243, 239, 228, 0.5); white-space: nowrap; }
+.quiz-streak.is-hot { color: var(--lime); text-shadow: 0 0 18px rgba(216, 255, 63, 0.35); }
+.quiz-keyhint { margin: 12px 0 0; font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.03em; color: rgba(243, 239, 228, 0.38); }
+.quiz-keyhint kbd { display: inline-block; min-width: 18px; padding: 1px 5px; margin: 0 1px; border-radius: 4px; border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(255, 255, 255, 0.06); font-family: inherit; font-size: 0.56rem; text-align: center; color: rgba(243, 239, 228, 0.7); }
+.quiz-keyhint i { font-style: normal; opacity: 0.5; margin: 0 4px; }
+.qr-newbest { display: inline-flex; align-items: center; vertical-align: middle; margin-left: 8px; padding: 3px 8px; border-radius: 999px; background: var(--lime); color: #0a0b0e; font-family: var(--font-mono); font-size: 0.56rem; font-weight: 700; letter-spacing: 0.06em; }
+@keyframes qr-pop { 0% { transform: scale(0.72); opacity: 0.3; } 60% { transform: scale(1.08); } 100% { transform: scale(1); opacity: 1; } }
+.qr-score strong { display: inline-block; animation: qr-pop 0.55s var(--ease) both; }
+@media (prefers-reduced-motion: reduce) {
+  .qr-score strong { animation: none; }
+  .ex-meter i, .scroll-progress { transition: none; }
+}

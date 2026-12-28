@@ -488,3 +488,31 @@ img.img-broken { opacity: 0; }
   .sm-actions .btn { flex: 1; }
   .sm-actions { flex-direction: column; }
 }
+
+
+/* ==========================================================================
+   POLISH PASS · scroll progress / back to top / small buttons
+   ========================================================================== */
+.scroll-progress {
+  position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 980; pointer-events: none;
+  transform-origin: 0 50%; transform: scaleX(0); will-change: transform;
+  background: linear-gradient(90deg, var(--lime) 0%, #7dffcf 45%, #ff9a5c 78%, #d8ff3f 100%);
+}
+.to-top {
+  position: fixed; right: 22px; bottom: 24px; z-index: 940; width: 44px; height: 44px;
+  display: grid; place-items: center; padding: 0; border-radius: 50%;
+  border: 1px solid rgba(243, 239, 228, 0.22); background: rgba(10, 11, 15, 0.84); color: #f3efe4;
+  cursor: pointer; opacity: 0; transform: translateY(10px); pointer-events: none;
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38);
+  transition: opacity 0.25s ease, transform 0.25s var(--ease), background 0.25s, color 0.25s, border-color 0.25s;
+}
+.to-top svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.to-top.is-on { opacity: 1; transform: none; pointer-events: auto; }
+.to-top:hover { background: var(--lime); color: #0a0b0e; border-color: transparent; transform: translateY(-2px); }
+body:has(#player-dock.is-visible) .to-top { bottom: 108px; }
+.btn-sm { padding: 9px 15px; font-size: 0.8rem; gap: 7px; }
+@media (max-width: 760px) {
+  .to-top { right: 14px; bottom: 16px; width: 40px; height: 40px; }
+  body:has(#player-dock.is-visible) .to-top { bottom: 104px; }
+}

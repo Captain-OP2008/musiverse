@@ -91,6 +91,42 @@
   };
   const randomItem = (arr) => arr[Math.floor(Math.random() * arr.length)];
 
+  const STORE_VISITED = 'musiverse-visited-v1';
+  const STORE_QUIZ_BEST = 'musiverse-quiz-best-v1';
+  function readVisited() {
+    try {
+      const list = JSON.parse(localStorage.getItem(STORE_VISITED) || '[]');
+      return new Set(Array.isArray(list) ? list.filter((id) => FAM[id]) : []);
+    } catch (_) { return new Set(); }
+  }
+  function writeVisited(set) {
+    try { localStorage.setItem(STORE_VISITED, JSON.stringify([...set])); } catch (_) {}
+  }
+  function markVisited(id) {
+    if (!FAM[id]) return readVisited();
+    const set = readVisited();
+    if (!set.has(id)) { set.add(id); writeVisited(set); }
+    return set;
+  }
+  function readQuizBest() {
+    try {
+      const v = JSON.parse(localStorage.getItem(STORE_QUIZ_BEST) || '{}');
+      return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+    } catch (_) { return {}; }
+  }
+  function writeQuizBest(data) {
+    try { localStorage.setItem(STORE_QUIZ_BEST, JSON.stringify(data)); } catch (_) {}
+  }
+  function dayInfo() {
+    const now = new Date();
+    const start = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    return {
+      dayNum: Math.floor(start / 86400000),
+      key: `${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`,
+      label: `${now.getMonth() + 1} 月 ${now.getDate()} 日`,
+    };
+  }
+
   const ICON = {
     play: '<span class="p-icon" aria-hidden="true"><svg class="ico-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7V5z"/></svg><svg class="ico-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></span>',
     arrow: '<svg class="arrow-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>',
@@ -218,15 +254,16 @@
   /* ------------------------------------------------------------------------
      HOME
      ------------------------------------------------------------------------ */
-  function worldCard(f, i) {
+  function worldCard(f, i, visited = readVisited()) {
     const t = f.theme;
+    const isVisited = visited.has(f.id);
     const chips = f.subgenres.slice(0, 4).map((s) => `<span>${esc(s.name)}</span>`).join('') + `<span class="wc-chip-more">+${f.subgenres.length - 4}</span>`;
     return `
-      <article class="world-card reveal ${CARD_LAYOUT[f.id] || 'span-4'}" data-world="${f.id}" style="--d:${(i % 3) * 80}ms">
+      <article class="world-card reveal ${CARD_LAYOUT[f.id] || 'span-4'}${isVisited ? ' is-visited' : ''}" data-world="${f.id}" style="--d:${(i % 3) * 80}ms">
         <div class="wc-art" aria-hidden="true">${CARD_ART[f.id] || ART[f.id] || ''}</div>
         <div class="wc-content">
           <header class="wc-top">
-            <span class="wc-index">${f.index}</span>
+            <span class="wc-index">${f.index}</span>${isVisited ? '<span class="wc-visited" title="已探索" aria-label="已探索">✓</span>' : ''}
             <span class="wc-art-label">${esc(t.art)}</span>
             <span class="wc-era">${esc(f.era)}</span>
           </header>
@@ -268,12 +305,20 @@
 
   function renderHome() {
     const orbitOuterCount = FAMS.length > 12 ? 12 : FAMS.length;
+    const visited = readVisited();
+    const visitedCount = visited.size;
+    const visitPct = Math.round((visitedCount / FAMS.length) * 100);
+    const nextUnvisited = FAMS.find((x) => !visited.has(x.id)) || null;
+    const day = dayInfo();
+    const dailyWorld = FAMS[((day.dayNum % FAMS.length) + FAMS.length) % FAMS.length];
+    const dailySub = dailyWorld.subgenres[(day.dayNum * 5 + 2) % dailyWorld.subgenres.length];
+    const dailyTrack = dailySub.track;
     const orbitNodes = FAMS.map((f, i) => `
-      <a class="orbit-node${i >= orbitOuterCount ? ' is-inner' : ''}" href="#/genre/${f.id}" data-world-link="${f.id}" data-orbit-node="${f.id}" style="--node-color:${f.theme.primary};--node-ink:${f.theme.chipInk};--d:${i * 40}ms" aria-label="进入${esc(f.name)}声域">
+      <a class="orbit-node${i >= orbitOuterCount ? ' is-inner' : ''}${visited.has(f.id) ? ' is-visited' : ''}" href="#/genre/${f.id}" data-world-link="${f.id}" data-orbit-node="${f.id}" style="--node-color:${f.theme.primary};--node-ink:${f.theme.chipInk};--d:${i * 40}ms" aria-label="进入${esc(f.name)}声域">
         <span class="on-idx">${f.index}</span><span class="on-name">${esc(ORBIT_SHORT_BY_ID[f.id] || orbitShort(f.name))}</span>
       </a>`).join('');
     const tickerItems = FAMS.map((f) => `<span class="ticker-item"><i style="background:${f.theme.primary}"></i>${esc(f.en)}<em>${esc(f.name)}</em></span><span class="ticker-star">✦</span>`).join('');
-    const cards = FAMS.map((f, i) => worldCard(f, i)).join('');
+    const cards = FAMS.map((f, i) => worldCard(f, i, visited)).join('');
     const eras = TIMELINE.eras.map((era, i) => `
       <a class="era-card reveal" href="#/timeline" style="--d:${i * 70}ms">
         <div class="era-card-top"><span class="era-card-num">0${i + 1}</span><span class="era-card-range">${esc(era.range)}</span></div>
@@ -336,6 +381,29 @@
           <div class="hero-ticker" aria-hidden="true"><div class="ticker-track">${tickerItems}${tickerItems}</div></div>
         </section>
 
+        <section class="daily-spin" aria-label="今日漫游">
+          <div class="container">
+            <div class="daily-inner reveal" style="--daily:${dailyWorld.theme.primary};--daily-ink:${dailyWorld.theme.chipInk}">
+              <button class="daily-cover" type="button" data-action="play" data-play-key="${esc(dailyTrack.key)}" aria-label="试听今日推荐：${esc(dailyTrack.title)}">
+                <img src="${esc(dailyTrack.cover)}" alt="" width="88" height="88" loading="lazy">
+                <span class="daily-cover-play">${ICON.play}</span>
+              </button>
+              <div class="daily-copy">
+                <p class="daily-kicker"><span class="daily-dot" aria-hidden="true"></span>TODAY'S SPIN · 今日漫游 <em>${esc(day.label)}</em></p>
+                <h2>${esc(dailySub.name)} <span>${esc(dailySub.en)}</span></h2>
+                <p>${esc(dailyWorld.name)} · ${esc(dailySub.tagline)}</p>
+              </div>
+              <div class="daily-meta">
+                <span class="daily-track">♪ ${esc(dailyTrack.title)} — ${esc(dailyTrack.artist)}</span>
+                <div class="daily-actions">
+                  <button class="btn btn-lime btn-sm" type="button" data-action="play" data-play-key="${esc(dailyTrack.key)}">${ICON.play}<span>试听今日推荐</span></button>
+                  <a class="daily-link" href="#/genre/${dailyWorld.id}" data-world-link="${dailyWorld.id}">降落 ${esc(dailyWorld.name)} ${ICON.arrow}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section class="manifesto">
           <div class="container">
             <div class="manifesto-grid">
@@ -366,6 +434,17 @@
                 <p>每一个大类都有自己的艺术风格、历史叙事与 4–16 条分支。别急着按顺序读——挑一张最顺眼的封面，先降落到那个世界。</p>
               </div>
             </header>
+            <div class="explore-strip reveal" style="--ex-pct:${visitPct}%">
+              <div class="ex-info">
+                <span class="ex-kicker">YOUR JOURNEY · 探索进度</span>
+                <p><strong>${visitedCount} / ${FAMS.length}</strong> 个声域已点亮<span>${visitedCount === 0 ? '从任意一张封面开始，点亮你的星图。' : visitedCount >= FAMS.length ? '二十个世界全部走完，了不起。' : `还有 ${FAMS.length - visitedCount} 个声域等待降落。`}</span></p>
+              </div>
+              <div class="ex-meter" role="progressbar" aria-valuemin="0" aria-valuemax="${FAMS.length}" aria-valuenow="${visitedCount}" aria-label="已探索声域进度"><i></i></div>
+              <div class="ex-actions">
+                <button class="btn btn-ghost btn-sm" type="button" data-action="continue-explore">${nextUnvisited ? (visitedCount === 0 ? '开始探索' : '继续探索') : '再逛一次'} ${ICON.arrow}</button>
+                ${visitedCount > 0 ? '<button class="ex-reset" type="button" data-action="reset-progress">重置进度</button>' : ''}
+              </div>
+            </div>
             <div class="worlds-grid">${cards}</div>
           </div>
         </section>
@@ -569,6 +648,12 @@
 
     return `
       <div class="world-page" data-world="${f.id}">
+        <nav class="world-rail" aria-label="本页目录">
+          <button class="world-rail-link is-active" type="button" data-action="scroll-to" data-target="#overview" data-rail="#overview"><i></i><span>档案</span></button>
+          <button class="world-rail-link" type="button" data-action="scroll-to" data-target="#history" data-rail="#history"><i></i><span>历史</span></button>
+          <button class="world-rail-link" type="button" data-action="scroll-to" data-target="#subgenres" data-rail="#subgenres"><i></i><span>图鉴</span></button>
+          <button class="world-rail-link" type="button" data-action="scroll-to" data-target="#extras" data-rail="#extras"><i></i><span>支流</span></button>
+        </nav>
         <section class="world-hero">
           <div class="world-hero-art" aria-hidden="true">${ART[f.id] || ''}</div>
           <div class="world-hero-shade" aria-hidden="true"></div>
@@ -595,14 +680,14 @@
 
         <div class="world-ticker" aria-hidden="true"><div class="world-ticker-track">${ticker}${ticker}</div></div>
 
-        <section class="world-section world-overview">
+        <section class="world-section world-overview" id="overview">
           <div class="container">
             <div class="wo-grid">
               <div class="wo-narrative">
                 <p class="eyebrow reveal">THE SOUND · 声域档案</p>
                 <p class="wo-intro reveal">${esc(f.intro)}</p>
                 <blockquote class="wo-manifesto reveal">“${esc(f.manifesto)}”</blockquote>
-                <div class="wo-history">
+                <div class="wo-history" id="history">
                   <header class="wo-subhead reveal"><span class="sh-index">A</span><h2>来龙去脉 <em>ORIGINS &amp; TURNING POINTS</em></h2></header>
                   <ol class="history-list">${history}</ol>
                 </div>
@@ -642,7 +727,10 @@
             </header>
             <div class="sg-toolbar reveal">
               <div class="filter-chips sg-branches" id="sg-branches" role="group" aria-label="按分支筛选">${branchChips}</div>
-              <label class="sg-search">${ICON.search}<input id="sg-search-input" type="search" placeholder="搜索 ${esc(f.name)} 子风格、艺人或曲目…" autocomplete="off" spellcheck="false" aria-label="在 ${esc(f.name)} 中搜索子风格"></label>
+              <div class="sg-tools">
+                <label class="sg-search">${ICON.search}<input id="sg-search-input" type="search" placeholder="搜索 ${esc(f.name)} 子风格、艺人或曲目…" autocomplete="off" spellcheck="false" aria-label="在 ${esc(f.name)} 中搜索子风格"></label>
+                <button class="sg-random" type="button" data-action="random-sub" aria-label="随机抽一种子风格并试听" title="随机抽一种并试听">${ICON.shuffle}<span>随机一种</span></button>
+              </div>
             </div>
             <div class="sg-result-row reveal">
               <p class="sg-result-count" id="sg-count">显示全部 ${f.subgenres.length} 种子风格 · ${branches.length} 条分支</p>
@@ -742,6 +830,24 @@
       });
     }
     applyWorldFilter();
+    const railLinks = $$('.world-rail-link', view);
+    let railCleanup = null;
+    if (railLinks.length) {
+      const targets = railLinks.map((link) => ({ link, target: $(link.getAttribute('data-rail'), view) })).filter((x) => x.target);
+      const onRailScroll = () => {
+        const marker = window.scrollY + Math.min(window.innerHeight * 0.42, 420);
+        let active = targets[0];
+        targets.forEach((x) => {
+          const top = x.target.getBoundingClientRect().top + window.scrollY;
+          if (top <= marker) active = x;
+        });
+        railLinks.forEach((l) => l.classList.toggle('is-active', !!active && l === active.link));
+      };
+      window.addEventListener('scroll', onRailScroll, { passive: true });
+      onRailScroll();
+      railCleanup = () => window.removeEventListener('scroll', onRailScroll);
+    }
+    state.cleanup = railCleanup;
     if (route.query && route.query.sub) {
       const sg = family.subgenres.find((s) => s.id === route.query.sub);
       if (sg) {
@@ -1050,6 +1156,8 @@
       if (pt && (e.key === 'Enter' || e.key === ' ')) {
         e.preventDefault();
         openSubgenre(pt.getAttribute('data-family'), pt.getAttribute('data-sub'));
+        const key = pt.getAttribute('data-key');
+        if (key) Player.playKey(key);
       }
     });
   }
@@ -1077,6 +1185,8 @@
           if (!ff) return '';
           return `<a class="tl-tag" href="#/genre/${ff.id}" data-world-link="${ff.id}" style="--tag:${ff.theme.primary};--tag-ink:${ff.theme.chipInk}"><i></i>${esc(ff.name)}</a>`;
         }).join('');
+        const feat = first.featured;
+        const listen = feat ? `<div class="tl-listen-row"><button class="tl-listen" type="button" data-action="play" data-play-key="${esc(feat.key)}" style="--listen:${first.theme.primary};--listen-ink:${first.theme.chipInk}"><span class="tl-listen-ico">${ICON.play}</span><span class="tl-listen-text"><em>试听 · ${esc(first.name)}代表作</em><b>${esc(feat.label || feat.title)}</b></span></button></div>` : '';
         return `
           <article class="tl-event reveal" data-families="${ev.families.join(' ')}" style="--d:${(i % 3) * 60}ms;--dot:${first.theme.primary}">
             <div class="tl-year">${esc(ev.yearLabel || ev.year)}</div>
@@ -1085,6 +1195,7 @@
               <h3>${esc(ev.title)}</h3>
               <p>${esc(ev.text)}</p>
               <div class="tl-tags">${tags}</div>
+              ${listen}
             </div>
           </article>`;
       }).join('');
@@ -1130,6 +1241,10 @@
 
         <section class="timeline-section">
           <div class="container">
+            <nav class="tl-eranav reveal" aria-label="按时代跳转">
+              <span class="tl-eranav-k">JUMP TO · 跳转时代</span>
+              ${TIMELINE.eras.map((era, i) => `<button class="tl-era-chip" type="button" data-action="scroll-to" data-target="#era-${era.id}"><b>0${i + 1}</b><span>${esc(era.name)}</span><em>${esc(era.range)}</em></button>`).join('')}
+            </nav>
             <div class="tl-eras" id="tl-eras">${erasHtml}</div>
             <div class="tl-empty" id="tl-empty" hidden>这个声域在所选时代里还没有登记转折点——试试“全部”，或者去它的声域主页看看。</div>
           </div>
@@ -1220,6 +1335,9 @@
 
   function renderQuizIdle() {
     const q = state.quiz;
+    const best = readQuizBest();
+    const bestF = best.family;
+    const bestS = best.subgenre;
     return `
       <div class="quiz-idle">
         <div class="quiz-intro-grid">
@@ -1228,10 +1346,12 @@
             <p class="quiz-lede">每道题会播放一段 30 秒的真实试听。在看不到歌名、看不到封面的情况下，判断它属于哪个声域——或者，它到底是哪种子风格。</p>
             <div class="quiz-modes" role="group" aria-label="选择难度">
               <button class="quiz-mode ${q.mode === 'family' ? 'is-active' : ''}" type="button" data-action="quiz-mode" data-mode="family">
-                <span class="qm-tag">入门 · 推荐</span><b>猜大类</b><em>从 ${META.familyCount} 个声域里选出正确答案。先听鼓点、音色与气质。</em>
+                <span class="qm-top"><span class="qm-tag">入门 · 推荐</span>${bestF ? `<span class="qm-best">最佳 ${bestF.score}/${bestF.total}</span>` : ''}</span>
+                <b>猜大类</b><em>从 ${META.familyCount} 个声域里选出正确答案。先听鼓点、音色与气质。</em>
               </button>
               <button class="quiz-mode ${q.mode === 'subgenre' ? 'is-active' : ''}" type="button" data-action="quiz-mode" data-mode="subgenre">
-                <span class="qm-tag">硬核</span><b>猜子风格</b><em>四种子风格只差一个名字。给已经逛完星图的你。</em>
+                <span class="qm-top"><span class="qm-tag">硬核</span>${bestS ? `<span class="qm-best">最佳 ${bestS.score}/${bestS.total}</span>` : ''}</span>
+                <b>猜子风格</b><em>四种子风格只差一个名字。给已经逛完星图的你。</em>
               </button>
             </div>
             <div class="quiz-start-row">
@@ -1301,7 +1421,7 @@
         <div class="quiz-progress-row">
           <span>第 <b>${q.round + 1}</b> / ${q.total} 题</span>
           <div class="quiz-dots" aria-hidden="true">${dots}</div>
-          <span>连对 ${q.streak} · 得分 ${q.score}</span>
+          <span class="quiz-streak${q.streak >= 2 ? ' is-hot' : ''}">连对 ${q.streak} · 得分 ${q.score}</span>
         </div>
         <div class="quiz-main">
           <div class="quiz-player ${q.answered ? 'is-revealed' : ''}">
@@ -1321,6 +1441,7 @@
             <p class="eyebrow">${q.mode === 'family' ? 'WHICH WORLD? · 这属于哪个声域？' : 'WHICH SUBGENRE? · 这是哪种曲风？'}</p>
             <h2>${q.answered ? (isCorrect ? '答对了，耳朵很灵。' : '差一点，记住这个声音。') : '竖起耳朵，选出你的答案。'}</h2>
             <div class="quiz-options">${optHtml}</div>
+            ${q.answered ? '' : '<p class="quiz-keyhint"><kbd>1</kbd>–<kbd>4</kbd> 快速作答 <i>·</i> <kbd>R</kbd> 再听一次</p>'}
             ${fb}
           </div>
         </div>
@@ -1330,6 +1451,7 @@
   function renderQuizResult() {
     const q = state.quiz;
     const rank = quizRank(q.score, q.total);
+    const best = readQuizBest()[q.mode] || null;
     const review = q.history.map((h, i) => `
       <div class="qr-item ${h.correct ? 'ok' : 'bad'}">
         <button class="qr-cover" type="button" data-action="play" data-play-key="${esc(h.track.key)}" aria-label="播放 ${esc(h.track.title)}">${ICON.play}<img src="${esc(h.track.cover)}" alt="${esc(h.track.title)} 封面" loading="lazy"></button>
@@ -1339,18 +1461,20 @@
     return `
       <div class="quiz-result">
         <div class="qr-hero">
-          <p class="eyebrow">RESULT · 本轮成绩</p>
+          <p class="eyebrow">RESULT · 本轮成绩 ${q.isNewBest ? `<span class="qr-newbest">${q.prevBest ? 'NEW BEST · 新纪录' : 'FIRST RUN · 首次成绩'}</span>` : ''}</p>
           <div class="qr-score"><strong>${q.score}</strong><span>/ ${q.total}</span></div>
           <h1>${esc(rank.title)}</h1>
           <p class="qr-text">${esc(rank.text)}</p>
           <div class="qr-stats">
             <div><b>${Math.round((q.score / q.total) * 100)}%</b><span>正确率</span></div>
             <div><b>${q.bestStreak}</b><span>最高连对</span></div>
+            <div><b>${best ? `${best.score}/${best.total}` : '—'}</b><span>历史最佳</span></div>
             <div><b>${q.mode === 'family' ? '大类模式' : '子风格模式'}</b><span>本轮难度</span></div>
           </div>
           <div class="qr-actions">
             <button class="btn btn-lime btn-lg" type="button" data-action="quiz-again">${ICON.shuffle}<span>再来一局</span></button>
             <button class="btn btn-ghost-light btn-lg" type="button" data-action="quiz-idle">换个难度</button>
+            <button class="btn btn-ghost-light btn-lg" type="button" data-action="quiz-share">复制成绩</button>
             <a class="btn btn-ghost-light btn-lg" href="#/atlas">去曲风罗盘补课 ${ICON.arrow}</a>
           </div>
         </div>
@@ -1444,6 +1568,15 @@
     const q = state.quiz;
     if (!q || !q.answered) return;
     if (q.round + 1 >= q.total) {
+      const bests = readQuizBest();
+      const prev = bests[q.mode] || null;
+      const isNewBest = !prev || q.score > prev.score || (q.score === prev.score && q.bestStreak > (prev.bestStreak || 0));
+      if (isNewBest) {
+        bests[q.mode] = { score: q.score, total: q.total, bestStreak: q.bestStreak, date: new Date().toISOString().slice(0, 10) };
+        writeQuizBest(bests);
+      }
+      q.isNewBest = isNewBest;
+      q.prevBest = prev;
       q.phase = 'result';
       try {
         q.audio.pause();
@@ -1946,6 +2079,7 @@
     if (route.name === 'atlas') state.atlas.filter = 'all';
     if (route.name === 'timeline') state.timeline.filter = 'all';
     const family = route.name === 'world' ? FAM[route.id] : null;
+    if (family) markVisited(family.id);
     updateChrome(route, family);
     window.scrollTo(0, 0);
 
@@ -2029,7 +2163,11 @@
       case 'scroll-to': {
         const sel = actionEl.getAttribute('data-target');
         const el = sel ? $(sel, view) : null;
-        if (el) el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+        if (el) {
+          const railLink = actionEl.closest('.world-rail-link');
+          if (railLink) $$('.world-rail-link', view).forEach((l) => l.classList.toggle('is-active', l === railLink));
+          el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+        }
         break;
       }
       case 'open-sub': {
@@ -2047,8 +2185,47 @@
         applyWorldFilter();
         break;
       }
+      case 'random-sub': {
+        const fid = state.route.name === 'world' ? state.route.id : (state.world && state.world.familyId);
+        const f = FAM[fid];
+        if (!f) break;
+        const grid = document.getElementById('sg-grid');
+        const visible = grid ? $$('.sg-card:not(.is-hidden)', grid) : [];
+        const pick = randomItem(visible.length ? visible : $$('.sg-card', view));
+        if (!pick) break;
+        const sg = f.subgenres.find((x) => x.id === pick.getAttribute('data-sub'));
+        if (!sg) break;
+        openSubgenre(f.id, sg.id);
+        if (sg.track && sg.track.key) Player.playKey(sg.track.key);
+        showToast(`随机抽中：${sg.name} · ${sg.en}`);
+        break;
+      }
+      case 'continue-explore': {
+        const visitedNow = readVisited();
+        const next = FAMS.find((x) => !visitedNow.has(x.id));
+        if (next) {
+          navigateWithWipe(`#/genre/${next.id}`, next.id);
+        } else {
+          const f = randomItem(FAMS);
+          showToast('二十个世界都走完了，再随机逛一个。');
+          navigateWithWipe(`#/genre/${f.id}`, f.id);
+        }
+        break;
+      }
+      case 'reset-progress': {
+        const keepY = window.scrollY;
+        try { localStorage.removeItem(STORE_VISITED); } catch (_) {}
+        showToast('探索进度已重置');
+        if (state.route.name === 'home') {
+          handleRoute();
+          requestAnimationFrame(() => window.scrollTo(0, keepY));
+        }
+        break;
+      }
       case 'atlas-open': {
         openSubgenre(actionEl.getAttribute('data-family'), actionEl.getAttribute('data-sub'));
+        const key = actionEl.getAttribute('data-key');
+        if (key) Player.playKey(key);
         break;
       }
       case 'close-modal': {
@@ -2143,6 +2320,19 @@
         } catch (_) {}
         q.phase = 'idle';
         renderQuiz();
+        break;
+      }
+      case 'quiz-share': {
+        const q = state.quiz;
+        if (!q) break;
+        const rank = quizRank(q.score, q.total);
+        const text = `我在 MUSIVERSE 声域「听歌识曲」${q.mode === 'family' ? '猜大类' : '猜子风格'}模式拿到 ${q.score}/${q.total}，称号「${rank.title}」！${location.href.split('#')[0]}`;
+        const done = () => showToast('成绩已复制，去分享给朋友吧');
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(() => showToast(text, 4000));
+        } else {
+          showToast(text, 4000);
+        }
         break;
       }
       default:
@@ -2267,11 +2457,23 @@
     });
   }
   const header = document.getElementById('site-header');
+  const scrollProgress = document.getElementById('scroll-progress');
+  const toTopBtn = document.getElementById('to-top');
   const onScroll = () => {
     if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+    if (scrollProgress) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      scrollProgress.style.transform = `scaleX(${ratio})`;
+    }
+    if (toTopBtn) toTopBtn.classList.toggle('is-on', window.scrollY > 700);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
   onScroll();
+  if (toTopBtn) {
+    toTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' }));
+  }
 
   // Image fallback
   document.addEventListener('error', (e) => {

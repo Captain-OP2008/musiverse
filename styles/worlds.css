@@ -1226,3 +1226,30 @@
 }
 
 @media (max-width: 359px) { .sg-grid { grid-template-columns: 1fr; } .sg-branch-tag { display: inline; } }
+
+
+/* ==========================================================================
+   POLISH PASS · world rail / random subgenre button / anchors
+   ========================================================================== */
+#overview, #history, #subgenres, #extras { scroll-margin-top: calc(var(--header-h) + 20px); }
+.world-rail { position: fixed; right: 7px; top: 50%; transform: translateY(-50%); z-index: 85; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.world-rail-link { display: inline-flex; align-items: center; gap: 8px; padding: 4px 0; border: 0; background: none; color: var(--w-ink); cursor: pointer; opacity: 0.42; transition: opacity 0.2s; }
+.world-rail-link i { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid currentColor; background: transparent; transition: background 0.2s, border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
+.world-rail-link span { order: -1; padding: 4px 9px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--w-ink) 16%, transparent); background: color-mix(in srgb, var(--w-bg) 86%, transparent); font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.08em; white-space: nowrap; opacity: 0; transform: translateX(6px); transition: opacity 0.2s, transform 0.2s; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.world-rail-link:hover, .world-rail-link.is-active, .world-rail-link:focus-visible { opacity: 1; }
+.world-rail-link:hover span, .world-rail-link:focus-visible span { opacity: 1; transform: none; }
+.world-rail-link.is-active i { background: var(--w-primary); border-color: var(--w-primary); box-shadow: 0 0 0 4px color-mix(in srgb, var(--w-primary) 20%, transparent); transform: scale(1.08); }
+.world-rail-link.is-active span { color: var(--w-primary); border-color: color-mix(in srgb, var(--w-primary) 45%, transparent); }
+@media (max-width: 1399px) { .world-rail { display: none; } }
+
+.sg-tools { display: flex; align-items: center; gap: 10px; flex: 0 1 470px; min-width: 0; }
+.sg-tools .sg-search { flex: 1 1 300px; min-width: 200px; }
+.sg-random { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 14px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--w-primary) 52%, transparent); background: color-mix(in srgb, var(--w-primary) 13%, transparent); color: var(--w-ink); font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.02em; white-space: nowrap; cursor: pointer; transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s; }
+.sg-random svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.sg-random:hover { background: var(--w-primary); color: var(--w-chip-ink); border-color: transparent; transform: translateY(-1px); }
+@media (max-width: 760px) {
+  .sg-tools { flex: 1 1 100%; }
+  .sg-tools .sg-search { min-width: 0; }
+  .sg-random { padding: 10px 13px; }
+  .sg-random span { display: none; }
+}
